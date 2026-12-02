@@ -1,0 +1,6 @@
+{
+  "name": "She Power – Legacy Archive & Previous Editions",
+  "description": "An editorial archive chronicling the previous editions of She Power (2020–2025), Channeliam's flagship women's leadership, entrepreneurship, and empowerment initiative.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
