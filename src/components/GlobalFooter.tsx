@@ -32,7 +32,7 @@ export const GlobalFooter: React.FC<GlobalFooterProps> = ({ onNavigateEdition })
   };
 
   return (
-    <footer className="bg-[#0B0F19] text-white border-t border-slate-800">
+    <footer className="bg-[#173B68] text-white border-t border-[#285A91]/50">
       {/* Approved Newsletter Strip */}
       <div className="border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -40,7 +40,7 @@ export const GlobalFooter: React.FC<GlobalFooterProps> = ({ onNavigateEdition })
             <h3 className="font-serif text-2xl sm:text-3xl font-semibold text-white">
               Join Our Newsletter
             </h3>
-            <p className="mt-2 text-sm text-slate-300">
+            <p className="mt-2 text-sm text-[#E8F1F8]/85">
               Free update article and insight about woman business.
             </p>
           </div>
@@ -64,7 +64,7 @@ export const GlobalFooter: React.FC<GlobalFooterProps> = ({ onNavigateEdition })
                     setName(e.target.value);
                     if (status === 'error') setStatus('idle');
                   }}
-                  className="w-full h-11 px-4 bg-white/5 border border-white/20 text-sm text-white placeholder:text-slate-400 focus:outline-none focus:border-[#007DFF]"
+                  className="w-full h-11 px-4 bg-white/5 border border-white/20 text-sm text-white placeholder:text-[#668BAF] focus:outline-none focus:border-[#A9C5DF]"
                 />
               </div>
               <div className="sm:col-span-5">
@@ -80,13 +80,13 @@ export const GlobalFooter: React.FC<GlobalFooterProps> = ({ onNavigateEdition })
                     setEmail(e.target.value);
                     if (status === 'error') setStatus('idle');
                   }}
-                  className="w-full h-11 px-4 bg-white/5 border border-white/20 text-sm text-white placeholder:text-slate-400 focus:outline-none focus:border-[#007DFF]"
+                  className="w-full h-11 px-4 bg-white/5 border border-white/20 text-sm text-white placeholder:text-[#668BAF] focus:outline-none focus:border-[#A9C5DF]"
                 />
               </div>
               <div className="sm:col-span-3">
                 <button
                   type="submit"
-                  className="w-full h-11 px-5 bg-[#002BFE] hover:bg-[#007DFF] text-white text-sm font-semibold transition-colors whitespace-nowrap cursor-pointer"
+                  className="w-full h-11 px-5 bg-[#173B68] hover:bg-[#285A91] text-white text-sm font-semibold transition-colors whitespace-nowrap cursor-pointer"
                 >
                   Sign Up
                 </button>
@@ -98,7 +98,7 @@ export const GlobalFooter: React.FC<GlobalFooterProps> = ({ onNavigateEdition })
               </p>
             )}
             {status === 'submitted' && (
-              <p role="status" className="mt-2 text-xs text-sky-300">
+              <p role="status" className="mt-2 text-xs text-[#A9C5DF]">
                 Thank you for subscribing to She Power insights and updates.
               </p>
             )}
@@ -112,13 +112,13 @@ export const GlobalFooter: React.FC<GlobalFooterProps> = ({ onNavigateEdition })
           <img
             src="/assets/archive/brand/she-power-logo.webp"
             alt="SHE POWER"
-            className="h-10 w-auto object-contain bg-white px-2.5 py-1.5"
+            className="h-10 w-auto object-contain bg-[#FAFCFE] px-2.5 py-1.5"
           />
-          <p className="text-sm leading-relaxed text-slate-300 max-w-md">
+          <p className="text-sm leading-relaxed text-[#E8F1F8]/85 max-w-md">
             Channeliam.com’s flagship platform empowering women with practical skills in money
             management, AI, Cyber Safety, Wellbeing, and Small-business launch.
           </p>
-          <ul className="flex flex-wrap items-center gap-5 text-xs font-medium tracking-wide text-slate-300 pt-1">
+          <ul className="flex flex-wrap items-center gap-5 text-xs font-medium tracking-wide text-[#E8F1F8]/85 pt-1">
             <li>
               <a
                 href="https://www.facebook.com/shepowersummit"
@@ -163,10 +163,10 @@ export const GlobalFooter: React.FC<GlobalFooterProps> = ({ onNavigateEdition })
         </div>
 
         <div className="md:col-span-3">
-          <h4 className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-4">
+          <h4 className="text-xs font-semibold uppercase tracking-widest text-[#668BAF] mb-4">
             Quick Links
           </h4>
-          <ul className="space-y-2.5 text-sm text-slate-300">
+          <ul className="space-y-2.5 text-sm text-[#E8F1F8]/85">
             <li>
               <button
                 type="button"
@@ -210,10 +210,10 @@ export const GlobalFooter: React.FC<GlobalFooterProps> = ({ onNavigateEdition })
         </div>
 
         <div className="md:col-span-4">
-          <h4 className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-4">
+          <h4 className="text-xs font-semibold uppercase tracking-widest text-[#668BAF] mb-4">
             Contact
           </h4>
-          <ul className="space-y-2.5 text-sm text-slate-300">
+          <ul className="space-y-2.5 text-sm text-[#E8F1F8]/85">
             <li>Likes &amp; Shares Pvt. Ltd.</li>
             <li>Kochi, Kerala</li>
             <li>
@@ -232,7 +232,7 @@ export const GlobalFooter: React.FC<GlobalFooterProps> = ({ onNavigateEdition })
 
       {/* Approved Bottom Legal Bar */}
       <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-xs text-slate-400">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-xs text-[#668BAF]">
           <p>
             © 2025 Likes and Shares Pvt Ltd. All rights reserved. She Power® is a trademark of
             Likes and Shares Pvt Ltd.

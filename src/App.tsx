@@ -57,7 +57,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#121212]">
+    <div className="min-h-screen flex flex-col bg-[#FAFCFE] text-[#173B68]">
       <GlobalHeader
         activeSlug={activeEdition.slug}
         onNavigateEdition={navigateEdition}

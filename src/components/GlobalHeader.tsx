@@ -39,7 +39,7 @@ export const GlobalHeader: React.FC<GlobalHeaderProps> = ({
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-slate-200">
+    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-[#A9C5DF]/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-[80px] flex items-center justify-between gap-8">
         {/* Zone 1: Brand Wordmark */}
         <a
@@ -48,7 +48,7 @@ export const GlobalHeader: React.FC<GlobalHeaderProps> = ({
             e.preventDefault();
             handleSelectEdition('she-power-1-0');
           }}
-          className="flex items-center shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#002BFE]"
+          className="flex items-center shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#285A91]"
           aria-label="She Power Editions — Go to She Power 1.0 (2020)"
         >
           <img
@@ -76,8 +76,8 @@ export const GlobalHeader: React.FC<GlobalHeaderProps> = ({
                 aria-current={isActive ? 'page' : undefined}
                 className={`py-1.5 border-b-2 transition-colors whitespace-nowrap shrink-0 ${
                   isActive
-                    ? 'border-[#002BFE] text-[#002BFE] font-semibold'
-                    : 'border-transparent text-slate-700 hover:text-[#002BFE]'
+                    ? 'border-[#173B68] text-[#285A91] font-semibold'
+                    : 'border-transparent text-[#173B68]/85 hover:text-[#285A91]'
                 }`}
               >
                 {NAV_LABELS[edition.slug]}
@@ -92,10 +92,10 @@ export const GlobalHeader: React.FC<GlobalHeaderProps> = ({
             type="button"
             onClick={onOpenSearch}
             aria-label="Search archive speakers and editions"
-            className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center gap-2 px-2 sm:px-3 text-slate-700 hover:text-[#002BFE] transition-colors focus-visible:outline-2 focus-visible:outline-[#002BFE] cursor-pointer whitespace-nowrap shrink-0"
+            className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center gap-2 px-2 sm:px-3 text-[#173B68]/85 hover:text-[#285A91] transition-colors focus-visible:outline-2 focus-visible:outline-[#285A91] cursor-pointer whitespace-nowrap shrink-0"
           >
             <Search className="w-4 h-4" />
-            <span className="hidden lg:inline text-xs font-mono uppercase tracking-wider">
+            <span className="hidden lg:inline text-xs uppercase tracking-wider">
               Speakers
             </span>
           </button>
@@ -105,7 +105,7 @@ export const GlobalHeader: React.FC<GlobalHeaderProps> = ({
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             aria-expanded={mobileMenuOpen}
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="md:hidden min-w-[44px] min-h-[44px] inline-flex items-center justify-center text-slate-800 hover:text-[#002BFE] transition-colors cursor-pointer"
+            className="md:hidden min-w-[44px] min-h-[44px] inline-flex items-center justify-center text-[#173B68] hover:text-[#285A91] transition-colors cursor-pointer"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -114,8 +114,8 @@ export const GlobalHeader: React.FC<GlobalHeaderProps> = ({
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-1.5">
-          <p className="text-[11px] font-mono uppercase tracking-widest text-slate-400 px-2 pb-1">
+        <div className="md:hidden border-t border-[#A9C5DF]/40 bg-[#FAFCFE] px-4 py-4 space-y-1.5">
+          <p className="text-[11px] uppercase tracking-widest text-[#668BAF] px-2 pb-1">
             Select Edition
           </p>
           {SHE_POWER_EDITIONS.map((edition) => {
@@ -128,17 +128,17 @@ export const GlobalHeader: React.FC<GlobalHeaderProps> = ({
                 aria-current={isActive ? 'page' : undefined}
                 className={`w-full text-left px-3 py-2.5 flex items-center justify-between transition-colors ${
                   isActive
-                    ? 'bg-[#002BFE]/5 text-[#002BFE] font-semibold'
-                    : 'text-slate-700 hover:bg-slate-50'
+                    ? 'bg-[#173B68]/5 text-[#285A91] font-semibold'
+                    : 'text-[#173B68]/85 hover:bg-[#E8F1F8]'
                 }`}
               >
                 <div>
                   <span className="text-sm block">
                     {edition.editionNumber}. {edition.title}
                   </span>
-                  <span className="text-xs text-slate-500 block">{edition.subtitle}</span>
+                  <span className="text-xs text-[#668BAF] block">{edition.subtitle}</span>
                 </div>
-                <span className="font-mono text-xs text-slate-500 tabular-nums shrink-0">
+                <span className="text-xs text-[#668BAF] tabular-nums shrink-0">
                   {edition.year}
                 </span>
               </button>

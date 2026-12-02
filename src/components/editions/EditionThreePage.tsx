@@ -23,9 +23,9 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
   const panelSession = edition.activities[3];
 
   return (
-    <div className="bg-white text-[#121212]">
+    <div className="bg-[#FAFCFE] text-[#173B68]">
       {/* 1. Immersive Full-Bleed Live Stage Hero — Concept: COLLECTIVE MOMENTUM */}
-      <section className="relative bg-[#0B0F19] text-white overflow-hidden">
+      <section className="relative bg-[#173B68] text-white overflow-hidden">
         <div className="relative min-h-[520px] lg:min-h-[600px] flex items-end">
           <img
             src={edition.heroImage}
@@ -38,7 +38,7 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
           />
 
           <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
-            <div className="flex flex-wrap items-center gap-3 text-xs font-mono uppercase tracking-[0.22em] text-[#007DFF]">
+            <div className="flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.22em] text-[#A9C5DF]">
               <span>Chapter 03</span>
               <span aria-hidden="true">·</span>
               <span>Collective Momentum</span>
@@ -50,22 +50,22 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
               {edition.title}: Evolution of Women Post-Pandemic
             </h1>
 
-            <p className="mt-4 text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
+            <p className="mt-4 text-base sm:text-lg text-[#E8F1F8]/90 max-w-2xl leading-relaxed">
               {edition.shortDescription}
             </p>
 
-            <div className="mt-8 pt-6 border-t border-white/20 flex flex-wrap items-center justify-between gap-6 text-sm text-slate-200">
+            <div className="mt-8 pt-6 border-t border-white/20 flex flex-wrap items-center justify-between gap-6 text-sm text-[#E8F1F8]/90">
               <div className="flex flex-wrap items-center gap-6">
                 <span className="inline-flex items-center gap-2">
-                  <Calendar className="w-4 h-4 text-[#007DFF]" />
+                  <Calendar className="w-4 h-4 text-[#A9C5DF]" />
                   <span>{edition.dates}</span>
                 </span>
                 <span className="inline-flex items-center gap-2">
-                  <MapPin className="w-4 h-4 text-[#007DFF]" />
+                  <MapPin className="w-4 h-4 text-[#A9C5DF]" />
                   <span>{edition.venue}</span>
                 </span>
               </div>
-              <span className="font-mono text-xs uppercase tracking-widest text-sky-300">
+              <span className="text-xs uppercase tracking-widest text-[#A9C5DF]">
                 Kerala Innovation Week · KSUM
               </span>
             </div>
@@ -74,35 +74,35 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
       </section>
 
       {/* 2. Inverted Story & Panel Documentary Spread */}
-      <section className="py-16 lg:py-24 bg-white border-b border-slate-200">
+      <section className="py-16 lg:py-24 bg-[#FAFCFE] border-b border-[#A9C5DF]/40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6">
-            <figure className="border border-slate-200 bg-[#F8FAFC] overflow-hidden">
+            <figure className="border border-[#A9C5DF]/40 bg-[#E8F1F8] overflow-hidden">
               <img
                 src={edition.storyImage}
                 alt={edition.storyImageCaption}
                 className="w-full aspect-video object-cover object-center"
               />
-              <figcaption className="px-4 py-3 text-xs font-serif italic text-slate-600 border-t border-slate-200 bg-white">
+              <figcaption className="px-4 py-3 text-xs font-serif italic text-[#173B68]/75 border-t border-[#A9C5DF]/40 bg-[#FAFCFE]">
                 {edition.storyImageCaption}
               </figcaption>
             </figure>
           </div>
 
           <div className="lg:col-span-6">
-            <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+            <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
               She Speaks Power · Kochi 2022
             </p>
-            <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-black leading-tight text-balance">
+            <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68] leading-tight text-balance">
               {edition.storyTitle}
             </h2>
-            <div className="mt-6 space-y-4 text-base text-slate-700 leading-[1.8]">
+            <div className="mt-6 space-y-4 text-base text-[#173B68]/85 leading-[1.8]">
               {edition.storyParagraphs.map((para, idx) => (
                 <p
                   key={para.slice(0, 24)}
                   className={
                     idx === 0
-                      ? 'first-letter:font-serif first-letter:text-5xl first-letter:font-semibold first-letter:text-[#002BFE] first-letter:float-left first-letter:mr-3 first-letter:leading-none'
+                      ? 'first-letter:font-serif first-letter:text-5xl first-letter:font-semibold first-letter:text-[#285A91] first-letter:float-left first-letter:mr-3 first-letter:leading-none'
                       : undefined
                   }
                 >
@@ -111,13 +111,13 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
               ))}
             </div>
 
-            <dl className="mt-8 pt-6 border-t border-slate-200 grid grid-cols-3 gap-5">
+            <dl className="mt-8 pt-6 border-t border-[#A9C5DF]/40 grid grid-cols-3 gap-5">
               {edition.highlights.slice(0, 3).map((stat) => (
                 <div key={stat.label}>
-                  <dt className="text-[11px] font-mono uppercase tracking-wider text-slate-500">
+                  <dt className="text-[11px] uppercase tracking-wider text-[#668BAF]">
                     {stat.label}
                   </dt>
-                  <dd className="mt-1 font-mono text-2xl font-semibold text-black tabular-nums">
+                  <dd className="mt-1 text-2xl font-semibold text-[#173B68] tabular-nums">
                     {stat.value}
                   </dd>
                 </div>
@@ -131,16 +131,16 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
       <section
         id="sessions"
         aria-labelledby="e3-sessions-heading"
-        className="py-16 lg:py-24 bg-[#F8FAFC] border-b border-slate-200"
+        className="py-16 lg:py-24 bg-[#E8F1F8] border-b border-[#A9C5DF]/40"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-12">
-            <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+            <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
               Discussions &amp; Stage Format
             </p>
             <h2
               id="e3-sessions-heading"
-              className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-black text-balance"
+              className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68] text-balance"
             >
               {edition.activitiesHeading}
             </h2>
@@ -152,18 +152,18 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
               {keynoteSessions.map((session) => (
                 <div
                   key={session.id}
-                  className="bg-white border border-slate-200 p-6 sm:p-7 flex flex-col justify-between"
+                  className="bg-[#FAFCFE] border border-[#A9C5DF]/40 p-6 sm:p-7 flex flex-col justify-between"
                 >
-                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
-                    <span className="text-[#002BFE] font-semibold">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs ">
+                    <span className="text-[#285A91] font-semibold">
                       SESSION {session.number}
                     </span>
-                    <span className="text-slate-500">{session.timeOrFormat}</span>
+                    <span className="text-[#668BAF]">{session.timeOrFormat}</span>
                   </div>
-                  <h3 className="mt-3 font-serif text-2xl font-semibold text-black">
+                  <h3 className="mt-3 font-serif text-2xl font-semibold text-[#173B68]">
                     {session.title}
                   </h3>
-                  <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                  <p className="mt-2 text-sm text-[#173B68]/75 leading-relaxed">
                     {session.description}
                   </p>
                 </div>
@@ -172,22 +172,22 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
 
             {/* Right Spotlight: She Speaks Power Live Social Enterprise Panel */}
             {panelSession && (
-              <div className="lg:col-span-5 bg-[#010080] text-white p-8 sm:p-10 flex flex-col justify-between">
+              <div className="lg:col-span-5 bg-[#173B68] text-white p-8 sm:p-10 flex flex-col justify-between">
                 <div>
-                  <p className="text-xs font-mono uppercase tracking-[0.2em] text-sky-300">
+                  <p className="text-xs uppercase tracking-[0.2em] text-[#A9C5DF]">
                     Stage Feature · {panelSession.number}
                   </p>
                   <h3 className="mt-4 font-serif text-3xl sm:text-4xl font-semibold text-white leading-tight text-balance">
                     {panelSession.title}
                   </h3>
-                  <p className="mt-3 font-mono text-xs text-sky-200">{panelSession.timeOrFormat}</p>
-                  <p className="mt-5 text-base text-sky-100 leading-relaxed">
+                  <p className="mt-3 text-xs text-[#A9C5DF]">{panelSession.timeOrFormat}</p>
+                  <p className="mt-5 text-base text-[#E8F1F8]/90 leading-relaxed">
                     {panelSession.description}
                   </p>
                 </div>
 
                 <div className="mt-8 pt-6 border-t border-white/20">
-                  <p className="text-xs font-mono uppercase tracking-wider text-sky-300">
+                  <p className="text-xs uppercase tracking-wider text-[#A9C5DF]">
                     Featured Panelists
                   </p>
                   <p className="mt-2 font-serif text-lg text-white">
@@ -215,22 +215,22 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
       <section
         id="photos"
         aria-labelledby="e3-photos-heading"
-        className="py-16 lg:py-24 border-t border-slate-200 bg-[#F8FAFC]"
+        className="py-16 lg:py-24 border-t border-[#A9C5DF]/40 bg-[#E8F1F8]"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
-              <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+              <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
                 Live Stage Photography
               </p>
               <h2
                 id="e3-photos-heading"
-                className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-black"
+                className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68]"
               >
                 Kochi Summit Photo Gallery
               </h2>
             </div>
-            <p className="text-xs text-slate-500">Click any photograph to view full screen.</p>
+            <p className="text-xs text-[#668BAF]">Click any photograph to view full screen.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
@@ -246,7 +246,7 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
               return (
                 <figure
                   key={photo.id}
-                  className={`${colSpan} group border border-slate-200 bg-white flex flex-col`}
+                  className={`${colSpan} group border border-[#A9C5DF]/40 bg-[#FAFCFE] flex flex-col`}
                 >
                   <button
                     type="button"
@@ -254,7 +254,7 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
                     aria-label={`Inspect photo: ${photo.alt}`}
                     className={`relative w-full ${
                       isFullBanner ? 'h-auto max-h-[420px]' : 'h-64 sm:h-72 lg:h-80'
-                    } bg-[#F8FAFC] overflow-hidden cursor-pointer text-left`}
+                    } bg-[#E8F1F8] overflow-hidden cursor-pointer text-left`}
                   >
                     <img
                       src={photo.src}
@@ -267,7 +267,7 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
                       <Expand className="w-4 h-4" />
                     </span>
                   </button>
-                  <figcaption className="px-4 py-3 text-xs font-serif italic text-slate-600 border-t border-slate-100">
+                  <figcaption className="px-4 py-3 text-xs font-serif italic text-[#173B68]/75 border-t border-[#A9C5DF]/30">
                     {photo.caption}
                   </figcaption>
                 </figure>
@@ -281,25 +281,25 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
       <section
         id="videos"
         aria-labelledby="e3-videos-heading"
-        className="py-16 lg:py-24 border-t border-slate-200 bg-white"
+        className="py-16 lg:py-24 border-t border-[#A9C5DF]/40 bg-[#FAFCFE]"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-slate-200">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-[#A9C5DF]/40">
             <div>
-              <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+              <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
                 Moving Image Record
               </p>
               <h2
                 id="e3-videos-heading"
-                className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-black"
+                className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68]"
               >
                 She Power 3.0 Video Archive
               </h2>
               {edition.videoSectionNote && (
-                <p className="mt-2 text-xs text-slate-500">{edition.videoSectionNote}</p>
+                <p className="mt-2 text-xs text-[#668BAF]">{edition.videoSectionNote}</p>
               )}
             </div>
-            <span className="font-mono text-xs text-slate-500 tabular-nums shrink-0">
+            <span className="text-xs text-[#668BAF] tabular-nums shrink-0">
               {edition.videos.length} Verified Videos
             </span>
           </div>

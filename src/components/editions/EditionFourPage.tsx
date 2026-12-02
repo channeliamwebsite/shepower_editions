@@ -29,52 +29,52 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
       : edition.activities.filter((item) => item.phase === agendaFilter);
 
   return (
-    <div className="bg-white text-[#121212]">
+    <div className="bg-[#FAFCFE] text-[#173B68]">
       {/* 1. National Flagship Summit Hero — Concept: THE NATIONAL STAGE */}
-      <section className="bg-white border-b border-slate-200">
-        <div className="h-1.5 w-full bg-[#002BFE]" aria-hidden="true" />
+      <section className="bg-[#FAFCFE] border-b border-[#A9C5DF]/40">
+        <div className="h-1.5 w-full bg-[#173B68]" aria-hidden="true" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-14 lg:pt-16 lg:pb-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-6 flex flex-col justify-between">
               <div>
-                <p className="text-xs font-mono uppercase tracking-[0.22em] text-[#002BFE]">
+                <p className="text-xs uppercase tracking-[0.22em] text-[#285A91]">
                   Chapter 04 · The National Stage · {edition.year}
                 </p>
-                <h1 className="mt-4 font-serif text-4xl sm:text-5xl lg:text-[62px] font-semibold text-black leading-[1.04] tracking-tight text-balance">
+                <h1 className="mt-4 font-serif text-4xl sm:text-5xl lg:text-[62px] font-semibold text-[#173B68] leading-[1.04] tracking-tight text-balance">
                   {edition.title}: {edition.subtitle}
                 </h1>
-                <p className="mt-4 font-serif italic text-xl sm:text-2xl text-[#0014CC]">
+                <p className="mt-4 font-serif italic text-xl sm:text-2xl text-[#285A91]">
                   {edition.theme}
                 </p>
-                <p className="mt-5 text-base text-slate-600 leading-relaxed max-w-xl">
+                <p className="mt-5 text-base text-[#173B68]/75 leading-relaxed max-w-xl">
                   {edition.shortDescription}
                 </p>
               </div>
 
-              <div className="mt-8 pt-6 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-12 gap-4 text-sm">
+              <div className="mt-8 pt-6 border-t border-[#A9C5DF]/40 grid grid-cols-1 sm:grid-cols-12 gap-4 text-sm">
                 <div className="sm:col-span-7 flex items-start gap-2.5">
-                  <Calendar className="w-4 h-4 text-[#002BFE] shrink-0 mt-0.5" />
+                  <Calendar className="w-4 h-4 text-[#285A91] shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-[11px] font-mono uppercase tracking-wider text-slate-400">
+                    <p className="text-[11px] uppercase tracking-wider text-[#668BAF]">
                       Summit Date
                     </p>
-                    <p className="mt-0.5 font-medium text-[#121212]">{edition.dates}</p>
+                    <p className="mt-0.5 font-medium text-[#173B68]">{edition.dates}</p>
                   </div>
                 </div>
                 <div className="sm:col-span-5 flex items-start gap-2.5">
-                  <MapPin className="w-4 h-4 text-[#002BFE] shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-[#285A91] shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-[11px] font-mono uppercase tracking-wider text-slate-400">
+                    <p className="text-[11px] uppercase tracking-wider text-[#668BAF]">
                       Venue
                     </p>
-                    <p className="mt-0.5 font-medium text-[#121212]">{edition.venue}</p>
+                    <p className="mt-0.5 font-medium text-[#173B68]">{edition.venue}</p>
                   </div>
                 </div>
               </div>
             </div>
 
             <div className="lg:col-span-6">
-              <div className="aspect-video border border-slate-200 bg-white overflow-hidden">
+              <div className="aspect-video border border-[#A9C5DF]/40 bg-[#FAFCFE] overflow-hidden">
                 <img
                   src={edition.heroImage}
                   alt={edition.heroImageAlt}
@@ -85,26 +85,26 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
           </div>
 
           {/* Balanced 5-Column Summit KPIs */}
-          <dl className="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-px bg-slate-200 border border-slate-200">
+          <dl className="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-px bg-[#A9C5DF]/40 border border-[#A9C5DF]/40">
             {edition.highlights.map((stat, idx) => (
               <div
                 key={stat.label}
-                className={`bg-[#F8FAFC] p-5 sm:p-6 flex flex-col justify-between ${
+                className={`bg-[#E8F1F8] p-5 sm:p-6 flex flex-col justify-between ${
                   idx === edition.highlights.length - 1 ? 'col-span-2 sm:col-span-1' : ''
                 }`}
               >
-                <dt className="text-[11px] font-mono uppercase tracking-wider text-slate-500">
+                <dt className="text-[11px] uppercase tracking-wider text-[#668BAF]">
                   {stat.label}
                 </dt>
                 <dd
-                  className={`mt-2 font-mono text-2xl sm:text-3xl font-semibold tabular-nums ${
-                    idx === 0 ? 'text-[#002BFE]' : 'text-black'
+                  className={`mt-2 text-2xl sm:text-3xl font-semibold tabular-nums ${
+                    idx === 0 ? 'text-[#285A91]' : 'text-[#173B68]'
                   }`}
                 >
                   {stat.value}
                 </dd>
                 {stat.note && (
-                  <p className="mt-1.5 text-[11px] text-slate-500 leading-snug">{stat.note}</p>
+                  <p className="mt-1.5 text-[11px] text-[#668BAF] leading-snug">{stat.note}</p>
                 )}
               </div>
             ))}
@@ -113,52 +113,52 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
       </section>
 
       {/* 2. Five Practical Skill Pillars + Podium Editorial Story */}
-      <section className="py-16 lg:py-24 bg-[#F8FAFC] border-b border-slate-200">
+      <section className="py-16 lg:py-24 bg-[#E8F1F8] border-b border-[#A9C5DF]/40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-10">
-            <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+            <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
               Core Curriculum Architecture
             </p>
-            <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-black text-balance">
+            <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68] text-balance">
               Five Actionable Pillars in One Summit Day
             </h2>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {SHE_POWER_2025_PILLARS.map((pillar) => (
-              <div key={pillar.number} className="bg-white border border-slate-200 p-6">
-                <span className="font-mono text-xs font-semibold text-[#002BFE]">
+              <div key={pillar.number} className="bg-[#FAFCFE] border border-[#A9C5DF]/40 p-6">
+                <span className="text-xs font-semibold text-[#285A91]">
                   PILLAR {pillar.number}
                 </span>
-                <h3 className="mt-2 font-serif text-xl font-semibold text-black">
+                <h3 className="mt-2 font-serif text-xl font-semibold text-[#173B68]">
                   {pillar.title}
                 </h3>
-                <p className="mt-2 text-xs text-slate-600 leading-relaxed">{pillar.summary}</p>
+                <p className="mt-2 text-xs text-[#173B68]/75 leading-relaxed">{pillar.summary}</p>
               </div>
             ))}
           </div>
 
-          <div className="mt-14 pt-14 border-t border-slate-200 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div className="mt-14 pt-14 border-t border-[#A9C5DF]/40 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-5">
-              <figure className="border border-slate-200 bg-white overflow-hidden">
+              <figure className="border border-[#A9C5DF]/40 bg-[#FAFCFE] overflow-hidden">
                 <img
                   src={edition.storyImage}
                   alt={edition.storyImageCaption}
                   className="w-full h-auto max-h-[480px] object-cover object-top"
                 />
-                <figcaption className="px-4 py-3 text-xs font-serif italic text-slate-600 border-t border-slate-200">
+                <figcaption className="px-4 py-3 text-xs font-serif italic text-[#173B68]/75 border-t border-[#A9C5DF]/40">
                   {edition.storyImageCaption}
                 </figcaption>
               </figure>
             </div>
             <div className="lg:col-span-7">
-              <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+              <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
                 The Kochi Flagship
               </p>
-              <h3 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-black text-balance">
+              <h3 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68] text-balance">
                 {edition.storyTitle}
               </h3>
-              <div className="mt-6 space-y-4 text-base text-slate-700 leading-[1.8]">
+              <div className="mt-6 space-y-4 text-base text-[#173B68]/85 leading-[1.8]">
                 {edition.storyParagraphs.map((para) => (
                   <p key={para.slice(0, 24)}>{para}</p>
                 ))}
@@ -172,17 +172,17 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
       <section
         id="sessions"
         aria-labelledby="agenda-heading"
-        className="py-16 lg:py-24 bg-white border-b border-slate-200"
+        className="py-16 lg:py-24 bg-[#FAFCFE] border-b border-[#A9C5DF]/40"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-slate-200">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[#A9C5DF]/40">
             <div>
-              <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+              <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
                 18 December 2025 · The Renai Cochin
               </p>
               <h2
                 id="agenda-heading"
-                className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-black"
+                className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68]"
               >
                 {edition.activitiesHeading}
               </h2>
@@ -192,7 +192,7 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
             <div
               role="group"
               aria-label="Filter summit agenda by time of day"
-              className="flex flex-wrap items-center gap-1 p-1 bg-slate-100 border border-slate-200 self-start lg:self-auto"
+              className="flex flex-wrap items-center gap-1 p-1 bg-[#E8F1F8] border border-[#A9C5DF]/40 self-start lg:self-auto"
             >
               {(
                 [
@@ -211,8 +211,8 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
                     aria-pressed={active}
                     className={`px-3 py-1.5 text-xs font-medium transition-colors whitespace-nowrap cursor-pointer ${
                       active
-                        ? 'bg-[#002BFE] text-white'
-                        : 'text-slate-700 hover:text-black hover:bg-white/60'
+                        ? 'bg-[#173B68] text-white'
+                        : 'text-[#173B68]/85 hover:text-[#173B68] hover:bg-white/60'
                     }`}
                   >
                     {tab.label}
@@ -222,35 +222,35 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
             </div>
           </div>
 
-          <div className="mt-8 border border-slate-200 divide-y divide-slate-200 bg-white">
+          <div className="mt-8 border border-[#A9C5DF]/40 divide-y divide-[#A9C5DF]/40 bg-[#FAFCFE]">
             {filteredAgenda.map((item) => (
               <div
                 key={item.id}
-                className="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-start hover:bg-[#F8FAFC]/80 transition-colors"
+                className="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-start hover:bg-[#E8F1F8]/80 transition-colors"
               >
                 <div className="lg:col-span-3 flex items-baseline gap-4">
-                  <span className="font-mono text-2xl font-medium text-[#002BFE] tabular-nums">
+                  <span className="text-2xl font-medium text-[#285A91] tabular-nums">
                     {item.number}
                   </span>
                   {item.timeOrFormat && (
-                    <p className="font-mono text-xs sm:text-sm font-semibold text-black tabular-nums">
+                    <p className="text-xs sm:text-sm font-semibold text-[#173B68] tabular-nums">
                       {item.timeOrFormat}
                     </p>
                   )}
                 </div>
 
                 <div className="lg:col-span-5">
-                  <h3 className="font-serif text-xl sm:text-2xl font-semibold text-black leading-snug">
+                  <h3 className="font-serif text-xl sm:text-2xl font-semibold text-[#173B68] leading-snug">
                     {item.title}
                   </h3>
                   {item.speakersLabel && (
-                    <p className="mt-2 text-xs sm:text-sm font-medium text-[#0014CC]">
+                    <p className="mt-2 text-xs sm:text-sm font-medium text-[#285A91]">
                       Speakers: {item.speakersLabel}
                     </p>
                   )}
                 </div>
 
-                <div className="lg:col-span-4 text-sm text-slate-600 leading-relaxed">
+                <div className="lg:col-span-4 text-sm text-[#173B68]/75 leading-relaxed">
                   {item.description}
                 </div>
               </div>
@@ -270,17 +270,17 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
         surface="tint"
       />
 
-      {/* 5. Summit Outcomes & Deliverables (#010080 Midnight Blue) */}
+      {/* 5. Summit Outcomes & Deliverables (Ocean Navy) */}
       {edition.achievements && edition.achievements.length > 0 && (
         <section
           id="achievements"
           aria-labelledby="e4-outcomes-heading"
-          className="py-16 lg:py-24 bg-[#010080] text-white"
+          className="py-16 lg:py-24 bg-[#173B68] text-white"
         >
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-white/15">
               <div className="max-w-2xl">
-                <p className="text-xs font-mono uppercase tracking-[0.2em] text-sky-300">
+                <p className="text-xs uppercase tracking-[0.2em] text-[#A9C5DF]">
                   Post-Summit Impact &amp; Takeaways
                 </p>
                 <h2
@@ -291,7 +291,7 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
                 </h2>
               </div>
               {edition.achievementsSummary && (
-                <p className="text-sm text-sky-100 max-w-md leading-relaxed">
+                <p className="text-sm text-[#E8F1F8]/90 max-w-md leading-relaxed">
                   {edition.achievementsSummary}
                 </p>
               )}
@@ -304,14 +304,14 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
                   className="border border-white/20 bg-white/5 p-6 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="flex items-center justify-between gap-2 text-xs font-mono uppercase tracking-widest text-sky-300">
+                    <div className="flex items-center justify-between gap-2 text-xs uppercase tracking-widest text-[#A9C5DF]">
                       <span>{item.rank}</span>
-                      <Award className="w-4 h-4 text-sky-300" />
+                      <Award className="w-4 h-4 text-[#A9C5DF]" />
                     </div>
                     <h3 className="mt-3 font-serif text-xl sm:text-2xl font-semibold text-white">
                       {item.recipient}
                     </h3>
-                    <p className="mt-3 text-sm text-sky-100 leading-relaxed">{item.detail}</p>
+                    <p className="mt-3 text-sm text-[#E8F1F8]/90 leading-relaxed">{item.detail}</p>
                   </div>
                 </div>
               ))}
@@ -324,24 +324,24 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
       <section
         id="photos"
         aria-labelledby="e4-media-heading"
-        className="py-16 lg:py-24 bg-white border-t border-slate-200"
+        className="py-16 lg:py-24 bg-[#FAFCFE] border-t border-[#A9C5DF]/40"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
           {/* Event Photography */}
           <div>
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
               <div>
-                <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+                <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
                   Stage &amp; Programme Plates
                 </p>
                 <h2
                   id="e4-media-heading"
-                  className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-black"
+                  className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68]"
                 >
                   Event Photography &amp; Key Visuals
                 </h2>
               </div>
-              <p className="text-xs text-slate-500">Click any visual to enlarge.</p>
+              <p className="text-xs text-[#668BAF]">Click any visual to enlarge.</p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
@@ -353,7 +353,7 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
                 return (
                   <figure
                     key={photo.id}
-                    className={`${colSpan} group border border-slate-200 bg-white flex flex-col`}
+                    className={`${colSpan} group border border-[#A9C5DF]/40 bg-[#FAFCFE] flex flex-col`}
                   >
                     <button
                       type="button"
@@ -361,7 +361,7 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
                       aria-label={`Inspect photo: ${photo.alt}`}
                       className={`relative w-full ${
                         index === 2 ? 'h-auto max-h-[420px]' : 'h-72 lg:h-80'
-                      } bg-[#F8FAFC] overflow-hidden cursor-pointer text-left`}
+                      } bg-[#E8F1F8] overflow-hidden cursor-pointer text-left`}
                     >
                       <img
                         src={photo.src}
@@ -374,7 +374,7 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
                         <Expand className="w-4 h-4" />
                       </span>
                     </button>
-                    <figcaption className="px-4 py-3 text-xs font-serif italic text-slate-600 border-t border-slate-100">
+                    <figcaption className="px-4 py-3 text-xs font-serif italic text-[#173B68]/75 border-t border-[#A9C5DF]/30">
                       {photo.caption}
                     </figcaption>
                   </figure>
@@ -385,19 +385,19 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
 
           {/* 2025 Official Video Gallery */}
           <div id="videos">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-slate-200">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-[#A9C5DF]/40">
               <div>
-                <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+                <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
                   Official Summit Films
                 </p>
-                <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-black">
+                <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68]">
                   She Power 2025 Video Showcase
                 </h2>
                 {edition.videoSectionNote && (
-                  <p className="mt-2 text-xs text-slate-500">{edition.videoSectionNote}</p>
+                  <p className="mt-2 text-xs text-[#668BAF]">{edition.videoSectionNote}</p>
                 )}
               </div>
-              <span className="font-mono text-xs text-slate-500 tabular-nums shrink-0">
+              <span className="text-xs text-[#668BAF] tabular-nums shrink-0">
                 {edition.videos.length} Verified 2025 Videos
               </span>
             </div>

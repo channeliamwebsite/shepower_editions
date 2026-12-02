@@ -28,12 +28,12 @@ export const VideoPlayerModal: React.FC<VideoModalProps> = ({ video, onClose }) 
       onClick={onClose}
     >
       <div
-        className="w-full max-w-4xl bg-[#0B0F19] border border-white/15 shadow-2xl overflow-hidden"
+        className="w-full max-w-4xl bg-[#173B68] border border-white/15 shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-white/10">
           <div className="min-w-0">
-            <p className="text-[11px] font-mono uppercase tracking-wider text-[#007DFF]">
+            <p className="text-[11px] uppercase tracking-wider text-[#A9C5DF]">
               {video.channel}
             </p>
             <h3 className="text-sm sm:text-base font-medium text-white truncate">
@@ -45,7 +45,7 @@ export const VideoPlayerModal: React.FC<VideoModalProps> = ({ video, onClose }) 
               href={video.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-slate-200 hover:text-white border border-white/20 hover:border-white/40 transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-[#E8F1F8]/90 hover:text-white border border-white/20 hover:border-white/40 transition-colors whitespace-nowrap"
             >
               <span>Open on YouTube</span>
               <ExternalLink className="w-3.5 h-3.5" />
@@ -54,7 +54,7 @@ export const VideoPlayerModal: React.FC<VideoModalProps> = ({ video, onClose }) 
               type="button"
               onClick={onClose}
               aria-label="Close video player"
-              className="min-w-[40px] min-h-[40px] inline-flex items-center justify-center text-slate-300 hover:text-white transition-colors cursor-pointer"
+              className="min-w-[40px] min-h-[40px] inline-flex items-center justify-center text-[#E8F1F8]/85 hover:text-white transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
@@ -100,21 +100,21 @@ export const PhotoLightboxModal: React.FC<LightboxModalProps> = ({ photo, onClos
       onClick={onClose}
     >
       <div
-        className="w-full max-w-5xl bg-white border border-slate-200 shadow-2xl overflow-hidden"
+        className="w-full max-w-5xl bg-[#FAFCFE] border border-[#A9C5DF]/40 shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between gap-4 px-5 py-3 border-b border-slate-200">
-          <p className="text-xs sm:text-sm text-slate-700 font-medium">{photo.caption}</p>
+        <div className="flex items-center justify-between gap-4 px-5 py-3 border-b border-[#A9C5DF]/40">
+          <p className="text-xs sm:text-sm text-[#173B68]/85 font-medium">{photo.caption}</p>
           <button
             type="button"
             onClick={onClose}
             aria-label="Close image preview"
-            className="min-w-[40px] min-h-[40px] inline-flex items-center justify-center text-slate-600 hover:text-black transition-colors cursor-pointer shrink-0"
+            className="min-w-[40px] min-h-[40px] inline-flex items-center justify-center text-[#173B68]/75 hover:text-[#173B68] transition-colors cursor-pointer shrink-0"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
-        <div className="bg-slate-100 flex items-center justify-center max-h-[78vh] overflow-hidden">
+        <div className="bg-[#E8F1F8] flex items-center justify-center max-h-[78vh] overflow-hidden">
           <img
             src={photo.src}
             alt={photo.alt}

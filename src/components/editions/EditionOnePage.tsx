@@ -17,25 +17,25 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
   const [activePhoto, setActivePhoto] = useState<GalleryPhoto | null>(null);
 
   return (
-    <div className="bg-white text-[#121212]">
+    <div className="bg-[#FAFCFE] text-[#173B68]">
       {/* 1. Editorial Broadsheet Hero — Concept: THE BEGINNING */}
-      <section className="bg-white border-b border-slate-200">
+      <section className="bg-[#FAFCFE] border-b border-[#A9C5DF]/40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 lg:pt-14 lg:pb-20">
-          <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-slate-200">
-            <div className="flex flex-wrap items-center gap-3 text-xs font-mono uppercase tracking-[0.22em] text-[#002BFE]">
+          <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-[#A9C5DF]/40">
+            <div className="flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.22em] text-[#285A91]">
               <span>Chapter 01</span>
               <span aria-hidden="true">·</span>
               <span>The Beginning</span>
               <span aria-hidden="true">·</span>
               <span>2020</span>
             </div>
-            <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-slate-600">
+            <div className="flex flex-wrap items-center gap-5 text-xs text-[#173B68]/75">
               <span className="inline-flex items-center gap-1.5">
-                <Calendar className="w-3.5 h-3.5 text-[#002BFE]" />
+                <Calendar className="w-3.5 h-3.5 text-[#285A91]" />
                 <span>{edition.dates}</span>
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5 text-[#002BFE]" />
+                <MapPin className="w-3.5 h-3.5 text-[#285A91]" />
                 <span>{edition.venue}</span>
               </span>
             </div>
@@ -44,30 +44,30 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
           <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             <div className="lg:col-span-6 flex flex-col justify-between">
               <div>
-                <p className="font-mono text-5xl sm:text-6xl font-light text-[#002BFE] tabular-nums leading-none">
+                <p className="text-5xl sm:text-6xl font-light text-[#285A91] tabular-nums leading-none">
                   01
                 </p>
-                <h1 className="mt-4 font-serif text-4xl sm:text-5xl lg:text-[62px] font-semibold text-black leading-[1.03] tracking-tight text-balance">
+                <h1 className="mt-4 font-serif text-4xl sm:text-5xl lg:text-[62px] font-semibold text-[#173B68] leading-[1.03] tracking-tight text-balance">
                   {edition.title}
                 </h1>
-                <p className="mt-3 font-serif italic text-xl sm:text-2xl text-[#0014CC]">
+                <p className="mt-3 font-serif italic text-xl sm:text-2xl text-[#285A91]">
                   {edition.subtitle} — {edition.theme}
                 </p>
-                <p className="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+                <p className="mt-6 text-base sm:text-lg text-[#173B68]/75 leading-relaxed max-w-xl">
                   {edition.shortDescription}
                 </p>
               </div>
 
               {/* Crisp Verified Dateline Figures Strip */}
-              <dl className="mt-10 pt-6 border-t border-slate-200 grid grid-cols-2 sm:grid-cols-3 gap-6">
+              <dl className="mt-10 pt-6 border-t border-[#A9C5DF]/40 grid grid-cols-2 sm:grid-cols-3 gap-6">
                 {edition.highlights.slice(0, 6).map((stat, idx) => (
                   <div key={stat.label}>
-                    <dt className="text-[11px] font-mono uppercase tracking-wider text-slate-500">
+                    <dt className="text-[11px] uppercase tracking-wider text-[#668BAF]">
                       {stat.label}
                     </dt>
                     <dd
-                      className={`mt-1 font-mono text-xl sm:text-2xl font-semibold tabular-nums ${
-                        idx === 0 ? 'text-[#002BFE]' : 'text-black'
+                      className={`mt-1 text-xl sm:text-2xl font-semibold tabular-nums ${
+                        idx === 0 ? 'text-[#285A91]' : 'text-[#173B68]'
                       }`}
                     >
                       {stat.value}
@@ -78,7 +78,7 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
             </div>
 
             <div className="lg:col-span-6">
-              <figure className="h-full border border-slate-200 bg-[#F8FAFC] flex flex-col overflow-hidden">
+              <figure className="h-full border border-[#A9C5DF]/40 bg-[#E8F1F8] flex flex-col overflow-hidden">
                 <div className="flex-1 overflow-hidden">
                   <img
                     src={edition.heroImage}
@@ -86,7 +86,7 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
                     className="w-full h-full min-h-[300px] lg:min-h-[420px] object-cover object-top"
                   />
                 </div>
-                <figcaption className="px-4 py-3 text-xs font-serif italic text-slate-500 border-t border-slate-200 bg-white">
+                <figcaption className="px-4 py-3 text-xs font-serif italic text-[#668BAF] border-t border-[#A9C5DF]/40 bg-[#FAFCFE]">
                   Fig. 01 — Inaugural She Power 1.0 digital summit artwork (December 2020).
                 </figcaption>
               </figure>
@@ -96,23 +96,23 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
       </section>
 
       {/* 2. Long-Form Editorial Feature + Archival Story Plate */}
-      <section className="py-16 lg:py-24 bg-white">
+      <section className="py-16 lg:py-24 bg-[#FAFCFE]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           <div className="lg:col-span-6">
-            <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+            <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
               Editorial Dispatch · December 2020
             </p>
-            <h2 className="mt-3 font-serif text-3xl sm:text-4xl font-semibold text-black leading-tight text-balance">
+            <h2 className="mt-3 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68] leading-tight text-balance">
               {edition.storyTitle}
             </h2>
 
-            <div className="mt-6 space-y-5 text-base text-slate-700 leading-[1.8]">
+            <div className="mt-6 space-y-5 text-base text-[#173B68]/85 leading-[1.8]">
               {edition.storyParagraphs.map((para, index) => (
                 <p
                   key={para.slice(0, 24)}
                   className={
                     index === 0
-                      ? 'first-letter:font-serif first-letter:text-5xl first-letter:font-semibold first-letter:text-[#002BFE] first-letter:float-left first-letter:mr-3 first-letter:leading-none'
+                      ? 'first-letter:font-serif first-letter:text-5xl first-letter:font-semibold first-letter:text-[#285A91] first-letter:float-left first-letter:mr-3 first-letter:leading-none'
                       : undefined
                   }
                 >
@@ -121,20 +121,20 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
               ))}
             </div>
 
-            <blockquote className="mt-8 pt-6 pb-6 border-y border-slate-200 font-serif italic text-xl sm:text-2xl text-[#121212] leading-snug">
+            <blockquote className="mt-8 pt-6 pb-6 border-y border-[#A9C5DF]/40 font-serif italic text-xl sm:text-2xl text-[#173B68] leading-snug">
               “A national digital conclave pairing diplomacy, law enforcement, and startup founders
               with Rs. 1 lakh in hackathon awards for women-led prototypes.”
             </blockquote>
           </div>
 
           <div className="lg:col-span-6">
-            <figure className="border border-slate-200 bg-[#F8FAFC] overflow-hidden">
+            <figure className="border border-[#A9C5DF]/40 bg-[#E8F1F8] overflow-hidden">
               <img
                 src={edition.storyImage}
                 alt={edition.storyTitle}
                 className="w-full aspect-video object-cover object-top"
               />
-              <figcaption className="px-4 py-3 text-xs font-serif italic text-slate-600 border-t border-slate-200 bg-white">
+              <figcaption className="px-4 py-3 text-xs font-serif italic text-[#173B68]/75 border-t border-[#A9C5DF]/40 bg-[#FAFCFE]">
                 {edition.storyImageCaption}
               </figcaption>
             </figure>
@@ -146,12 +146,12 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
       <section
         id="sessions"
         aria-labelledby="hackathon-heading"
-        className="py-16 lg:py-24 bg-[#121212] text-white border-t border-slate-800"
+        className="py-16 lg:py-24 bg-[#173B68] text-white border-t border-[#285A91]/50"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-white/15">
             <div className="max-w-2xl">
-              <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#007DFF]">
+              <p className="text-xs uppercase tracking-[0.2em] text-[#A9C5DF]">
                 National Virtual Hackathon Brief
               </p>
               <h2
@@ -161,7 +161,7 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
                 {edition.activitiesHeading}
               </h2>
             </div>
-            <p className="text-xs font-mono uppercase tracking-wider text-slate-400">
+            <p className="text-xs uppercase tracking-wider text-[#668BAF]">
               16–20 December 2020 · 3 Challenge Tracks + Finale
             </p>
           </div>
@@ -174,17 +174,17 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
               >
                 <div>
                   <div className="flex items-baseline justify-between gap-4">
-                    <span className="font-mono text-2xl font-medium text-[#007DFF] tabular-nums">
+                    <span className="text-2xl font-medium text-[#A9C5DF] tabular-nums">
                       {track.number}
                     </span>
                     {track.timeOrFormat && (
-                      <span className="font-mono text-xs text-slate-400">{track.timeOrFormat}</span>
+                      <span className="text-xs text-[#668BAF]">{track.timeOrFormat}</span>
                     )}
                   </div>
                   <h3 className="mt-4 font-serif text-2xl sm:text-3xl font-semibold text-white">
                     {track.title}
                   </h3>
-                  <p className="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+                  <p className="mt-3 text-sm sm:text-base text-[#E8F1F8]/85 leading-relaxed">
                     {track.description}
                   </p>
                 </div>
@@ -203,17 +203,17 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
         surface="white"
       />
 
-      {/* 5. Special Winners & Achievements Monolith (#010080 Midnight Blue) */}
+      {/* 5. Special Winners & Achievements Monolith (Ocean Navy) */}
       {edition.achievements && edition.achievements.length > 0 && (
         <section
           id="achievements"
           aria-labelledby="winners-heading"
-          className="py-16 lg:py-24 bg-[#010080] text-white border-t border-slate-200"
+          className="py-16 lg:py-24 bg-[#173B68] text-white border-t border-[#A9C5DF]/40"
         >
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
               <div className="lg:col-span-5 space-y-5">
-                <p className="text-xs font-mono uppercase tracking-[0.2em] text-sky-300">
+                <p className="text-xs uppercase tracking-[0.2em] text-[#A9C5DF]">
                   20 December 2020 · Finale Outcomes
                 </p>
                 <h2
@@ -223,7 +223,7 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
                   {edition.achievementsSectionTitle}
                 </h2>
                 {edition.achievementsSummary && (
-                  <p className="text-sm sm:text-base text-sky-100 leading-relaxed">
+                  <p className="text-sm sm:text-base text-[#E8F1F8]/90 leading-relaxed">
                     {edition.achievementsSummary}
                   </p>
                 )}
@@ -235,7 +235,7 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
                       alt="She Power 1.0 Hackathon official winners board"
                       className="w-full h-auto object-contain"
                     />
-                    <figcaption className="px-4 py-2.5 text-xs font-mono text-sky-200 border-t border-white/15">
+                    <figcaption className="px-4 py-2.5 text-xs text-[#A9C5DF] border-t border-white/15">
                       Official Rs. 1 Lakh Hackathon Winners Board
                     </figcaption>
                   </figure>
@@ -249,14 +249,14 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
                     className="border border-white/20 bg-white/5 p-6 sm:p-7 flex flex-col justify-between"
                   >
                     <div>
-                      <div className="flex items-center justify-between gap-2 text-xs font-mono uppercase tracking-widest text-sky-300">
+                      <div className="flex items-center justify-between gap-2 text-xs uppercase tracking-widest text-[#A9C5DF]">
                         <span>{item.rank}</span>
-                        <Award className="w-4 h-4 text-sky-300" />
+                        <Award className="w-4 h-4 text-[#A9C5DF]" />
                       </div>
                       <h3 className="mt-3 font-serif text-2xl font-semibold text-white">
                         {item.recipient}
                       </h3>
-                      <p className="mt-2 text-sm text-sky-100 leading-relaxed">{item.detail}</p>
+                      <p className="mt-2 text-sm text-[#E8F1F8]/90 leading-relaxed">{item.detail}</p>
                     </div>
                   </div>
                 ))}
@@ -270,25 +270,25 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
       <section
         id="videos"
         aria-labelledby="e1-videos-heading"
-        className="py-16 lg:py-24 border-t border-slate-200 bg-[#F8FAFC]"
+        className="py-16 lg:py-24 border-t border-[#A9C5DF]/40 bg-[#E8F1F8]"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-slate-200">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-[#A9C5DF]/40">
             <div>
-              <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+              <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
                 Moving Image Archive
               </p>
               <h2
                 id="e1-videos-heading"
-                className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-black"
+                className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68]"
               >
                 Summit &amp; Hackathon Video Archive
               </h2>
-              <p className="mt-2 text-sm text-slate-600">
+              <p className="mt-2 text-sm text-[#173B68]/75">
                 Complete multilingual broadcast recordings across English, Malayalam, and Hindi.
               </p>
             </div>
-            <span className="font-mono text-xs text-slate-500 tabular-nums shrink-0">
+            <span className="text-xs text-[#668BAF] tabular-nums shrink-0">
               {edition.videos.length} Verified Videos
             </span>
           </div>
@@ -305,22 +305,22 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
       <section
         id="photos"
         aria-labelledby="e1-photos-heading"
-        className="py-16 lg:py-20 border-t border-slate-200 bg-white"
+        className="py-16 lg:py-20 border-t border-[#A9C5DF]/40 bg-[#FAFCFE]"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
-              <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#002BFE]">
+              <p className="text-xs uppercase tracking-[0.2em] text-[#285A91]">
                 Photographic &amp; Visual Record
               </p>
               <h2
                 id="e1-photos-heading"
-                className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-black"
+                className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#173B68]"
               >
                 Archival Plates
               </h2>
             </div>
-            <p className="text-xs text-slate-500">Click any plate to inspect full resolution.</p>
+            <p className="text-xs text-[#668BAF]">Click any plate to inspect full resolution.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
@@ -330,13 +330,13 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
               return (
                 <figure
                   key={photo.id}
-                  className={`${colSpan} group border border-slate-200 bg-white flex flex-col`}
+                  className={`${colSpan} group border border-[#A9C5DF]/40 bg-[#FAFCFE] flex flex-col`}
                 >
                   <button
                     type="button"
                     onClick={() => setActivePhoto(photo)}
                     aria-label={`Inspect photo: ${photo.alt}`}
-                    className="relative w-full h-64 sm:h-72 lg:h-80 bg-[#F8FAFC] overflow-hidden cursor-pointer text-left"
+                    className="relative w-full h-64 sm:h-72 lg:h-80 bg-[#E8F1F8] overflow-hidden cursor-pointer text-left"
                   >
                     <img
                       src={photo.src}
@@ -349,7 +349,7 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
                       <Expand className="w-4 h-4" />
                     </span>
                   </button>
-                  <figcaption className="px-4 py-3 text-xs font-serif italic text-slate-600 border-t border-slate-100">
+                  <figcaption className="px-4 py-3 text-xs font-serif italic text-[#173B68]/75 border-t border-[#A9C5DF]/30">
                     {photo.caption}
                   </figcaption>
                 </figure>

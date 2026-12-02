@@ -48,11 +48,11 @@ export const ArchiveSearchModal: React.FC<ArchiveSearchModalProps> = ({
       onClick={onClose}
     >
       <div
-        className="w-full max-w-2xl bg-white border border-slate-200 shadow-2xl overflow-hidden"
+        className="w-full max-w-2xl bg-[#FAFCFE] border border-[#A9C5DF]/40 shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center gap-3 px-5 py-4 border-b border-slate-200">
-          <Search className="w-5 h-5 text-[#002BFE] shrink-0" />
+        <div className="flex items-center gap-3 px-5 py-4 border-b border-[#A9C5DF]/40">
+          <Search className="w-5 h-5 text-[#285A91] shrink-0" />
           <label htmlFor="archive-search-input" className="sr-only">
             Search speakers, organizations, or editions
           </label>
@@ -63,22 +63,22 @@ export const ArchiveSearchModal: React.FC<ArchiveSearchModalProps> = ({
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search 58 speakers, organizations, or editions (e.g. Shailaja, Balagopal, TCS)..."
-            className="w-full text-sm sm:text-base text-[#121212] placeholder:text-slate-400 focus:outline-none"
+            className="w-full text-sm sm:text-base text-[#173B68] placeholder:text-[#668BAF] focus:outline-none"
           />
           <button
             type="button"
             onClick={onClose}
             aria-label="Close search"
-            className="min-w-[40px] min-h-[40px] inline-flex items-center justify-center text-slate-500 hover:text-black transition-colors cursor-pointer"
+            className="min-w-[40px] min-h-[40px] inline-flex items-center justify-center text-[#668BAF] hover:text-[#173B68] transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
-        <div className="max-h-[60vh] overflow-y-auto divide-y divide-slate-100">
+        <div className="max-h-[60vh] overflow-y-auto divide-y divide-[#A9C5DF]/30">
           {!query.trim() ? (
             <div className="p-5">
-              <p className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-3">
+              <p className="text-xs font-semibold uppercase tracking-widest text-[#668BAF] mb-3">
                 Jump Directly to an Edition
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -90,22 +90,22 @@ export const ArchiveSearchModal: React.FC<ArchiveSearchModalProps> = ({
                       onSelectEdition(edition.slug);
                       onClose();
                     }}
-                    className="text-left p-3.5 border border-slate-200 hover:border-[#002BFE] hover:bg-[#002BFE]/[0.03] transition-colors cursor-pointer"
+                    className="text-left p-3.5 border border-[#A9C5DF]/40 hover:border-[#173B68] hover:bg-[#173B68]/[0.03] transition-colors cursor-pointer"
                   >
-                    <div className="flex items-center justify-between text-xs font-mono text-[#002BFE]">
+                    <div className="flex items-center justify-between text-xs text-[#285A91]">
                       <span>EDITION {edition.editionNumber}</span>
                       <span>{edition.year}</span>
                     </div>
-                    <div className="mt-1 font-semibold text-sm text-[#121212]">
+                    <div className="mt-1 font-semibold text-sm text-[#173B68]">
                       {edition.title}
                     </div>
-                    <div className="text-xs text-slate-500 mt-0.5">{edition.subtitle}</div>
+                    <div className="text-xs text-[#668BAF] mt-0.5">{edition.subtitle}</div>
                   </button>
                 ))}
               </div>
             </div>
           ) : speakerResults.length === 0 ? (
-            <div className="p-8 text-center text-sm text-slate-500">
+            <div className="p-8 text-center text-sm text-[#668BAF]">
               No speakers or sessions matched “{query}”. Try a speaker name, organization, or year.
             </div>
           ) : (
@@ -117,22 +117,22 @@ export const ArchiveSearchModal: React.FC<ArchiveSearchModalProps> = ({
                   onSelectEdition(item.editionSlug);
                   onClose();
                 }}
-                className="w-full text-left px-5 py-3.5 flex items-center gap-4 hover:bg-slate-50 transition-colors cursor-pointer"
+                className="w-full text-left px-5 py-3.5 flex items-center gap-4 hover:bg-[#E8F1F8] transition-colors cursor-pointer"
               >
                 <img
                   src={item.speaker.portrait}
                   alt={item.speaker.name}
-                  className="w-11 h-11 object-cover object-top bg-slate-100 shrink-0"
+                  className="w-11 h-11 object-cover object-top bg-[#E8F1F8] shrink-0"
                 />
                 <div className="min-w-0 flex-1">
-                  <div className="font-semibold text-sm text-[#121212] truncate">
+                  <div className="font-semibold text-sm text-[#173B68] truncate">
                     {item.speaker.name}
                   </div>
-                  <div className="text-xs text-slate-600 truncate">
+                  <div className="text-xs text-[#173B68]/75 truncate">
                     {item.speaker.designation} · {item.speaker.organization}
                   </div>
                 </div>
-                <div className="flex items-center gap-2 shrink-0 text-xs font-mono text-[#002BFE]">
+                <div className="flex items-center gap-2 shrink-0 text-xs text-[#285A91]">
                   <span>
                     {item.editionTitle} ({item.editionYear})
                   </span>
