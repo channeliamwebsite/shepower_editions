@@ -52,7 +52,7 @@ export const GlobalHeader: React.FC<GlobalHeaderProps> = ({
           aria-label="She Power Editions — Go to She Power 1.0 (2020)"
         >
           <img
-            src="/assets/archive/brand/she-power-logo.webp"
+            src="https://soft-limegreen-bee-31.hostingersite.com/wp-content/uploads/2026/12/she-power-logo.webp"
             alt="SHE POWER"
             className="h-9 md:h-11 w-auto object-contain"
           />

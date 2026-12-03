@@ -110,7 +110,7 @@ export const GlobalFooter: React.FC<GlobalFooterProps> = ({ onNavigateEdition })
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-14 grid grid-cols-1 md:grid-cols-12 gap-10">
         <div className="md:col-span-5 space-y-5">
           <img
-            src="/assets/archive/brand/she-power-logo.webp"
+            src="https://soft-limegreen-bee-31.hostingersite.com/wp-content/uploads/2026/12/she-power-logo.webp"
             alt="SHE POWER"
             className="h-10 w-auto object-contain bg-[#FAFCFE] px-2.5 py-1.5"
           />
