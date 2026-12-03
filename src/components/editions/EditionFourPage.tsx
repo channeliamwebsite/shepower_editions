@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
-import { Award, Calendar, Expand, MapPin } from 'lucide-react';
+import { Award, Expand } from 'lucide-react';
 import { SHE_POWER_2025_PILLARS } from '../../data/editions';
 import type { ArchiveVideo, EditionRecord, EditionSlug, GalleryPhoto } from '../../types/archive';
+import { EditionHero } from '../EditionHero';
 import { EditionNavigationFooter } from '../EditionNavigationFooter';
 import { PhotoLightboxModal, VideoPlayerModal } from '../MediaModals';
 import { PartnerShowcase } from '../PartnerShowcase';
@@ -30,62 +31,13 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
 
   return (
     <div className="bg-[#FAFCFE] text-[#173B68]">
-      {/* 1. National Flagship Summit Hero — Concept: THE NATIONAL STAGE */}
+      {/* 1. Standardized Hero (shared across all editions) */}
+      <EditionHero edition={edition} />
+
+      {/* Balanced 5-Column Summit KPIs — carried over from the previous hero */}
       <section className="bg-[#FAFCFE] border-b border-[#A9C5DF]/40">
-        <div className="h-1.5 w-full bg-[#173B68]" aria-hidden="true" />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-14 lg:pt-16 lg:pb-20">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <div className="lg:col-span-6 flex flex-col justify-between">
-              <div>
-                <p className="text-xs uppercase tracking-[0.22em] text-[#285A91]">
-                  Chapter 04 · The National Stage · {edition.year}
-                </p>
-                <h1 className="mt-4 font-serif text-4xl sm:text-5xl lg:text-[62px] font-semibold text-[#173B68] leading-[1.04] tracking-tight text-balance">
-                  {edition.title}: {edition.subtitle}
-                </h1>
-                <p className="mt-4 font-serif italic text-xl sm:text-2xl text-[#285A91]">
-                  {edition.theme}
-                </p>
-                <p className="mt-5 text-base text-[#173B68]/75 leading-relaxed max-w-xl">
-                  {edition.shortDescription}
-                </p>
-              </div>
-
-              <div className="mt-8 pt-6 border-t border-[#A9C5DF]/40 grid grid-cols-1 sm:grid-cols-12 gap-4 text-sm">
-                <div className="sm:col-span-7 flex items-start gap-2.5">
-                  <Calendar className="w-4 h-4 text-[#285A91] shrink-0 mt-0.5" />
-                  <div>
-                    <p className="text-[11px] uppercase tracking-wider text-[#668BAF]">
-                      Summit Date
-                    </p>
-                    <p className="mt-0.5 font-medium text-[#173B68]">{edition.dates}</p>
-                  </div>
-                </div>
-                <div className="sm:col-span-5 flex items-start gap-2.5">
-                  <MapPin className="w-4 h-4 text-[#285A91] shrink-0 mt-0.5" />
-                  <div>
-                    <p className="text-[11px] uppercase tracking-wider text-[#668BAF]">
-                      Venue
-                    </p>
-                    <p className="mt-0.5 font-medium text-[#173B68]">{edition.venue}</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="lg:col-span-6">
-              <div className="aspect-video border border-[#A9C5DF]/40 bg-[#FAFCFE] overflow-hidden">
-                <img
-                  src={edition.heroImage}
-                  alt={edition.heroImageAlt}
-                  className="w-full h-full object-cover object-center"
-                />
-              </div>
-            </div>
-          </div>
-
-          {/* Balanced 5-Column Summit KPIs */}
-          <dl className="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-px bg-[#A9C5DF]/40 border border-[#A9C5DF]/40">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <dl className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-px bg-[#A9C5DF]/40 border border-[#A9C5DF]/40">
             {edition.highlights.map((stat, idx) => (
               <div
                 key={stat.label}

@@ -9,6 +9,7 @@ export const SHE_POWER_EDITIONS: EditionRecord[] = [
     subtitle: 'Virtual Hackathon & Summit',
     archiveCardTagline: 'The First Circle · Virtual Hackathon & Summit',
     theme: 'Women’s Reskilling, Safety & Hygiene',
+    heroChapterLabel: 'The Beginning',
     dates: '16–18 December 2020 (Summit) · 20 December 2020 (Hackathon)',
     venue: 'Virtual / Pan-India Online Conclave',
     shortDescription:
@@ -397,6 +398,7 @@ export const SHE_POWER_EDITIONS: EditionRecord[] = [
     subtitle: 'Hybrid Training Program',
     archiveCardTagline: 'Voices Across Sectors · Hybrid Training Program',
     theme: 'A Digital Guide for Women Entrepreneurs',
+    heroChapterLabel: 'Knowledge in Motion',
     dates: '13, 20 & 27 November 2021',
     venue: 'Kozhikode, Ernakulam & Thiruvananthapuram (Hybrid: Offline + Online)',
     shortDescription:
@@ -729,6 +731,8 @@ export const SHE_POWER_EDITIONS: EditionRecord[] = [
     subtitle: 'Evolution of Women Post-Pandemic',
     archiveCardTagline: 'Collaborative Momentum · Post-Pandemic Leadership',
     theme: 'She Speaks Power · Evolution of Women Post-Pandemic',
+    heroChapterLabel: 'Collective Momentum',
+    heroTag: 'Kerala Innovation Week · KSUM',
     dates: '27 May 2022',
     venue: 'Integrated Startup Complex, Kinfra Hitech Park, Kochi',
     shortDescription:
@@ -967,10 +971,11 @@ export const SHE_POWER_EDITIONS: EditionRecord[] = [
     slug: 'she-power-2025',
     editionNumber: '04',
     year: '2025',
-    title: 'She Power 2025',
+    title: 'She Power 4.0',
     subtitle: 'Inspire, Empower & Connect',
     archiveCardTagline: 'Inspire, Empower & Connect · One-Day Flagship Summit',
     theme: 'Upgrade Your Money, AI, Cyber Safety & Wellbeing in a Day',
+    heroChapterLabel: 'The National Stage',
     dates: '18 December 2025 (8:00 AM – 5:00 PM+)',
     venue: 'The Renai Cochin, Kochi, Kerala',
     shortDescription:

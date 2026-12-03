@@ -86,6 +86,8 @@ export interface EditionRecord {
   subtitle: string;
   archiveCardTagline: string;
   theme: string;
+  heroChapterLabel: string;
+  heroTag?: string;
   dates: string;
   venue: string;
   shortDescription: string;

@@ -13,7 +13,7 @@ const NAV_LABELS: Record<EditionSlug, string> = {
   'she-power-1-0': '1.0 · 2020',
   'she-power-2-0': '2.0 · 2021',
   'she-power-3-0': '3.0 · 2022',
-  'she-power-2025': '2025 Summit'
+  'she-power-2025': '4.0 · 2025'
 };
 
 export const GlobalHeader: React.FC<GlobalHeaderProps> = ({

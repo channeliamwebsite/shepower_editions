@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { Award, Calendar, Expand, MapPin } from 'lucide-react';
+import { Award, Expand } from 'lucide-react';
 import type { ArchiveVideo, EditionRecord, EditionSlug, GalleryPhoto } from '../../types/archive';
+import { EditionHero } from '../EditionHero';
 import { EditionNavigationFooter } from '../EditionNavigationFooter';
 import { PhotoLightboxModal, VideoPlayerModal } from '../MediaModals';
 import { PartnerShowcase } from '../PartnerShowcase';
@@ -18,80 +19,28 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
 
   return (
     <div className="bg-[#FAFCFE] text-[#173B68]">
-      {/* 1. Editorial Broadsheet Hero — Concept: THE BEGINNING */}
+      {/* 1. Standardized Hero (shared across all editions) */}
+      <EditionHero edition={edition} />
+
+      {/* Verified Dateline Figures Strip — carried over from the previous hero */}
       <section className="bg-[#FAFCFE] border-b border-[#A9C5DF]/40">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 lg:pt-14 lg:pb-20">
-          <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-[#A9C5DF]/40">
-            <div className="flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.22em] text-[#285A91]">
-              <span>Chapter 01</span>
-              <span aria-hidden="true">·</span>
-              <span>The Beginning</span>
-              <span aria-hidden="true">·</span>
-              <span>2020</span>
-            </div>
-            <div className="flex flex-wrap items-center gap-5 text-xs text-[#173B68]/75">
-              <span className="inline-flex items-center gap-1.5">
-                <Calendar className="w-3.5 h-3.5 text-[#285A91]" />
-                <span>{edition.dates}</span>
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5 text-[#285A91]" />
-                <span>{edition.venue}</span>
-              </span>
-            </div>
-          </div>
-
-          <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
-            <div className="lg:col-span-6 flex flex-col justify-between">
-              <div>
-                <p className="text-5xl sm:text-6xl font-light text-[#285A91] tabular-nums leading-none">
-                  01
-                </p>
-                <h1 className="mt-4 font-serif text-4xl sm:text-5xl lg:text-[62px] font-semibold text-[#173B68] leading-[1.03] tracking-tight text-balance">
-                  {edition.title}
-                </h1>
-                <p className="mt-3 font-serif italic text-xl sm:text-2xl text-[#285A91]">
-                  {edition.subtitle} — {edition.theme}
-                </p>
-                <p className="mt-6 text-base sm:text-lg text-[#173B68]/75 leading-relaxed max-w-xl">
-                  {edition.shortDescription}
-                </p>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <dl className="grid grid-cols-2 sm:grid-cols-3 gap-6">
+            {edition.highlights.slice(0, 6).map((stat, idx) => (
+              <div key={stat.label}>
+                <dt className="text-[11px] uppercase tracking-wider text-[#668BAF]">
+                  {stat.label}
+                </dt>
+                <dd
+                  className={`mt-1 text-xl sm:text-2xl font-semibold tabular-nums ${
+                    idx === 0 ? 'text-[#285A91]' : 'text-[#173B68]'
+                  }`}
+                >
+                  {stat.value}
+                </dd>
               </div>
-
-              {/* Crisp Verified Dateline Figures Strip */}
-              <dl className="mt-10 pt-6 border-t border-[#A9C5DF]/40 grid grid-cols-2 sm:grid-cols-3 gap-6">
-                {edition.highlights.slice(0, 6).map((stat, idx) => (
-                  <div key={stat.label}>
-                    <dt className="text-[11px] uppercase tracking-wider text-[#668BAF]">
-                      {stat.label}
-                    </dt>
-                    <dd
-                      className={`mt-1 text-xl sm:text-2xl font-semibold tabular-nums ${
-                        idx === 0 ? 'text-[#285A91]' : 'text-[#173B68]'
-                      }`}
-                    >
-                      {stat.value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-
-            <div className="lg:col-span-6">
-              <figure className="h-full border border-[#A9C5DF]/40 bg-[#E8F1F8] flex flex-col overflow-hidden">
-                <div className="flex-1 overflow-hidden">
-                  <img
-                    src={edition.heroImage}
-                    alt={edition.heroImageAlt}
-                    className="w-full h-full min-h-[300px] lg:min-h-[420px] object-cover object-top"
-                  />
-                </div>
-                <figcaption className="px-4 py-3 text-xs font-serif italic text-[#668BAF] border-t border-[#A9C5DF]/40 bg-[#FAFCFE]">
-                  Fig. 01 — Inaugural She Power 1.0 digital summit artwork (December 2020).
-                </figcaption>
-              </figure>
-            </div>
-          </div>
+            ))}
+          </dl>
         </div>
       </section>
 

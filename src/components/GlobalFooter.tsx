@@ -173,7 +173,7 @@ export const GlobalFooter: React.FC<GlobalFooterProps> = ({ onNavigateEdition })
                 onClick={() => onNavigateEdition('she-power-2025')}
                 className="hover:text-white transition-colors text-left cursor-pointer"
               >
-                She Power 2025
+                She Power 4.0
               </button>
             </li>
             <li>

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { Calendar, Expand, ExternalLink, MapPin, Play } from 'lucide-react';
+import { Expand, ExternalLink, Play } from 'lucide-react';
 import type { ArchiveVideo, EditionRecord, EditionSlug, GalleryPhoto } from '../../types/archive';
+import { EditionHero } from '../EditionHero';
 import { EditionNavigationFooter } from '../EditionNavigationFooter';
 import { PhotoLightboxModal, VideoPlayerModal } from '../MediaModals';
 import { PartnerShowcase } from '../PartnerShowcase';
@@ -23,53 +24,19 @@ export const EditionTwoPage: React.FC<EditionTwoPageProps> = ({ edition, onNavig
 
   return (
     <div className="bg-[#FAFCFE] text-[#173B68]">
-      {/* 1. Spacious Training-Program Hero — Concept: KNOWLEDGE IN MOTION */}
+      {/* 1. Standardized Hero (shared across all editions) */}
+      <EditionHero edition={edition} />
+
+      {/* Quick-stat line — carried over from the previous hero */}
       <section className="bg-[#FAFCFE] border-b border-[#A9C5DF]/40">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-12 lg:pt-16 lg:pb-16">
-          <div className="max-w-4xl">
-            <p className="text-xs uppercase tracking-[0.22em] text-[#285A91]">
-              Chapter 02 · Knowledge in Motion · {edition.year}
-            </p>
-            <h1 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-[60px] font-semibold text-[#173B68] leading-[1.05] text-balance">
-              {edition.title}: {edition.theme}
-            </h1>
-            <p className="mt-5 text-base sm:text-lg text-[#173B68]/75 leading-relaxed max-w-3xl">
-              {edition.shortDescription}
-            </p>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex justify-end">
+          <div className="flex items-center gap-6 text-xs text-[#668BAF] tabular-nums">
+            <span>{edition.speakerCount} Speakers</span>
+            <span aria-hidden="true">·</span>
+            <span>3 Cities</span>
+            <span aria-hidden="true">·</span>
+            <span>{edition.videos.length} Videos</span>
           </div>
-
-          <div className="mt-8 pt-6 border-t border-[#A9C5DF]/40 flex flex-wrap items-center justify-between gap-6 text-sm text-[#173B68]/85">
-            <div className="flex flex-wrap items-center gap-6">
-              <span className="inline-flex items-center gap-2">
-                <Calendar className="w-4 h-4 text-[#285A91]" />
-                <span className="font-medium">{edition.dates}</span>
-              </span>
-              <span className="inline-flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-[#285A91]" />
-                <span className="font-medium">{edition.venue}</span>
-              </span>
-            </div>
-            <div className="flex items-center gap-6 text-xs text-[#668BAF] tabular-nums">
-              <span>{edition.speakerCount} Speakers</span>
-              <span aria-hidden="true">·</span>
-              <span>3 Cities</span>
-              <span aria-hidden="true">·</span>
-              <span>{edition.videos.length} Videos</span>
-            </div>
-          </div>
-
-          {/* Uncropped Panoramic Campaign Visual */}
-          <figure className="mt-8 border border-[#A9C5DF]/40 bg-[#E8F1F8] overflow-hidden">
-            <img
-              src={edition.heroImage}
-              alt={edition.heroImageAlt}
-              className="w-full h-auto object-contain"
-            />
-            <figcaption className="px-5 py-3 text-xs font-serif italic text-[#173B68]/75 border-t border-[#A9C5DF]/40 bg-[#FAFCFE]">
-              Official She Power 2.0 hybrid workshop campaign visual across Kozhikode, Ernakulam,
-              and Thiruvananthapuram.
-            </figcaption>
-          </figure>
         </div>
       </section>
 

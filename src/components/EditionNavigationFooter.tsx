@@ -51,7 +51,7 @@ export const EditionNavigationFooter: React.FC<EditionNavigationFooterProps> = (
                     Jump to Latest Chapter
                   </span>
                   <div className="mt-1 font-serif text-xl font-semibold text-[#173B68]">
-                    She Power 2025 (2025)
+                    She Power 4.0 (2025)
                   </div>
                 </div>
                 <ArrowRight className="w-5 h-5 text-[#285A91] shrink-0" />
