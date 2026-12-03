@@ -1,8 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
   --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  /* Dedicated token for large statistical numbers only — matches the
+     Playfair Display treatment already applied to the homepage's stat
+     counters. Do not use for headings or body text (those stay on
+     --font-serif / --font-sans). */
+  --font-stat: "Playfair Display", "Cormorant Garamond", Georgia, serif;
 
   --color-ocean: #173B68;
   --color-royal: #285A91;

@@ -32,7 +32,7 @@ export const EditionOnePage: React.FC<EditionOnePageProps> = ({ edition, onNavig
                   {stat.label}
                 </dt>
                 <dd
-                  className={`mt-1 text-xl sm:text-2xl font-semibold tabular-nums ${
+                  className={`mt-1 font-stat text-xl sm:text-2xl font-semibold tabular-nums ${
                     idx === 0 ? 'text-[#285A91]' : 'text-[#173B68]'
                   }`}
                 >

@@ -49,7 +49,7 @@ export const EditionFourPage: React.FC<EditionFourPageProps> = ({
                   {stat.label}
                 </dt>
                 <dd
-                  className={`mt-2 text-2xl sm:text-3xl font-semibold tabular-nums ${
+                  className={`mt-2 font-stat text-2xl sm:text-3xl font-semibold tabular-nums ${
                     idx === 0 ? 'text-[#285A91]' : 'text-[#173B68]'
                   }`}
                 >

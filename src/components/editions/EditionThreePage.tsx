@@ -72,7 +72,7 @@ export const EditionThreePage: React.FC<EditionThreePageProps> = ({
                   <dt className="text-[11px] uppercase tracking-wider text-[#668BAF]">
                     {stat.label}
                   </dt>
-                  <dd className="mt-1 text-2xl font-semibold text-[#173B68] tabular-nums">
+                  <dd className="mt-1 font-stat text-2xl font-semibold text-[#173B68] tabular-nums">
                     {stat.value}
                   </dd>
                 </div>
