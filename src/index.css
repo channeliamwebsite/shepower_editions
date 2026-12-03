@@ -31,6 +31,34 @@
   }
 }
 
+/* WordPress host theme's reset.css sets a hardcoded pink border/text color
+   on `[type="button"], [type="submit"], button` and a pink background/white
+   text on their hover/focus states. Many buttons here use explicit
+   type="button", which the theme targets via an attribute selector of
+   higher specificity than a plain `button` type selector (Tailwind's own
+   preflight reset only covers the latter) — so each variant needs its own
+   matching selector here to win the tie (any button with its own explicit
+   color/border/hover utility classes still wins via higher specificity
+   than either of these). */
+button,
+[type='button'],
+[type='submit'] {
+  color: inherit;
+  border-width: 0;
+  border-style: solid;
+  border-color: inherit;
+}
+
+button:hover,
+button:focus,
+[type='button']:hover,
+[type='button']:focus,
+[type='submit']:hover,
+[type='submit']:focus {
+  background-color: transparent;
+  color: inherit;
+}
+
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
