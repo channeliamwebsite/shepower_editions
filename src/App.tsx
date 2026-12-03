@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { ArchiveSearchModal } from './components/ArchiveSearchModal';
+import { ShePowerAIWidget } from './components/chatbot/ShePowerAIWidget';
 import { EditionFourPage } from './components/editions/EditionFourPage';
 import { EditionOnePage } from './components/editions/EditionOnePage';
 import { EditionThreePage } from './components/editions/EditionThreePage';
@@ -75,6 +76,8 @@ export default function App() {
         onClose={() => setSearchOpen(false)}
         onSelectEdition={navigateEdition}
       />
+
+      <ShePowerAIWidget />
     </div>
   );
 }
