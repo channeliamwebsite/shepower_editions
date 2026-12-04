@@ -1,0 +1,66 @@
+[
+ {
+  "number": "01",
+  "title": "Women Entrepreneurs",
+  "subtitle": "Building enduring enterprises from regional roots to global markets",
+  "description": "Candid boardroom dialogues on scaling independent brands, navigating supply chains, protecting equity, and designing resilient founder-led organizations.",
+  "sessionCount": "4 Keynotes \u00b7 2 Roundtables",
+  "leadQuestion": "How do women-led enterprises expand across borders without losing cultural clarity?"
+ },
+ {
+  "number": "02",
+  "title": "Women in Technology",
+  "subtitle": "Engineering systems, AI architecture, and ethical product leadership",
+  "description": "Deep-dive perspectives from engineering VPs, deep-tech researchers, and SaaS founders shaping India\u2019s next decade of software and hardware innovation.",
+  "sessionCount": "3 Keynotes \u00b7 1 Architecture Lab",
+  "leadQuestion": "What changes when women architect the foundational algorithms of tomorrow?"
+ },
+ {
+  "number": "03",
+  "title": "Homemakers to Business Owners",
+  "subtitle": "Transforming household mastery and community trust into commercial ventures",
+  "description": "Practical pathways from kitchen tables and craft studios to registered companies\u2014covering formalization, digital commerce, working capital, and brand storytelling.",
+  "sessionCount": "2 Workshops \u00b7 3 Founder Stories",
+  "leadQuestion": "How does lived domestic discipline become an asymmetric entrepreneurial advantage?"
+ },
+ {
+  "number": "04",
+  "title": "Women in Government",
+  "subtitle": "Public administration, civic architecture, and institutional reform",
+  "description": "Conversations with civil servants, municipal leaders, and policy strategists driving inclusive infrastructure, digital governance, and regional economic equity.",
+  "sessionCount": "2 Policy Dialogues \u00b7 1 Fireside",
+  "leadQuestion": "How do civic institutions accelerate women-led economic participation at scale?"
+ },
+ {
+  "number": "05",
+  "title": "Women Startups",
+  "subtitle": "From zero-to-one conviction to institutional venture velocity",
+  "description": "High-candor sessions on product-market truth, early team design, unit economics, and pitching institutional seed and Series A capital across South India and beyond.",
+  "sessionCount": "4 Pitch Salons \u00b7 2 Panels",
+  "leadQuestion": "What unlocks venture velocity for first-time women founders outside metro hubs?"
+ },
+ {
+  "number": "06",
+  "title": "Women Writers",
+  "subtitle": "Literature, independent journalism, and cultural narrative authority",
+  "description": "Novelists, essayists, editors, and screenwriters reflect on voice, publishing autonomy, archival memory, and shaping modern South Asian discourse.",
+  "sessionCount": "2 Literary Readings \u00b7 1 Panel",
+  "leadQuestion": "Whose stories endure when women command the editorial lens?"
+ },
+ {
+  "number": "07",
+  "title": "Food & Restaurant Businesses",
+  "subtitle": "Culinary heritage, hospitality craft, and modern food enterprise",
+  "description": "Restaurateurs, artisanal food founders, and hospitality directors share blueprints on kitchen economics, farm-to-table sourcing, and enduring guest culture.",
+  "sessionCount": "2 Culinary Showcases \u00b7 1 Panel",
+  "leadQuestion": "How can regional culinary heritage scale with integrity and profitability?"
+ },
+ {
+  "number": "08",
+  "title": "Financial Growth & Empowerment",
+  "subtitle": "Capital literacy, angel investing, and intergenerational wealth stewardship",
+  "description": "Demystifying balance sheets, private wealth portfolios, institutional credit, and angel syndicates led by women investment partners and CFOs.",
+  "sessionCount": "3 Wealth Clinics \u00b7 1 Keynote",
+  "leadQuestion": "What happens when more women move from earners to capital allocators?"
+ }
+]
