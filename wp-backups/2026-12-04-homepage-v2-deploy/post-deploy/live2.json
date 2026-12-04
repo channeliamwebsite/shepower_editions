@@ -1,0 +1,658 @@
+{
+ "desktop": {
+  "heroBg": "linear-gradient(0deg, rgba(23, 59, 104, 0.95) 0%, rgba(23, 59, 104, 0.55) 60%, rgba(40, 90, 145, 0.3) 100%), url(\"https://shepower.in/wp-content/uploads/2026/11/mcp-upload.jpg\")",
+  "heroPos": "0% 0%, 54% 22%",
+  "heroSize": "auto, cover",
+  "secH": [
+   810,
+   294,
+   713,
+   962,
+   1335,
+   0,
+   914
+  ],
+  "faGap": 1,
+  "faTail": 0,
+  "cards": [
+   {
+    "img": "mcp-upload-3.jpg",
+    "nw": 1440,
+    "box": [
+     293,
+     220
+    ],
+    "h": "Women Entrepreneurs",
+    "texts": [
+     "Track 01",
+     "Building enduring enterprises from regional roots to global markets"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 58,
+    "y": 3184,
+    "hgt": 482
+   },
+   {
+    "img": "mcp-upload-9.jpg",
+    "nw": 1440,
+    "box": [
+     293,
+     220
+    ],
+    "h": "Women in Technology",
+    "texts": [
+     "Track 02",
+     "Engineering systems, AI architecture, and ethical product leadership"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 395,
+    "y": 3184,
+    "hgt": 482
+   },
+   {
+    "img": "mcp-upload-1.jpg",
+    "nw": 1440,
+    "box": [
+     293,
+     220
+    ],
+    "h": "Homemakers to Business Owners",
+    "texts": [
+     "Track 03",
+     "Transforming household mastery and community trust into commercial ventures"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 732,
+    "y": 3184,
+    "hgt": 482
+   },
+   {
+    "img": "mcp-upload-4.jpg",
+    "nw": 1440,
+    "box": [
+     293,
+     220
+    ],
+    "h": "Women in Government",
+    "texts": [
+     "Track 04",
+     "Public administration, civic architecture, and institutional reform"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 1069,
+    "y": 3184,
+    "hgt": 482
+   },
+   {
+    "img": "mcp-upload-5.jpg",
+    "nw": 1440,
+    "box": [
+     293,
+     220
+    ],
+    "h": "Women Startups",
+    "texts": [
+     "Track 05",
+     "From zero-to-one conviction to institutional venture velocity"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 58,
+    "y": 3690,
+    "hgt": 458
+   },
+   {
+    "img": "mcp-upload-6.jpg",
+    "nw": 1440,
+    "box": [
+     293,
+     220
+    ],
+    "h": "Women Writers",
+    "texts": [
+     "Track 06",
+     "Literature, independent journalism, and cultural narrative authority"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 395,
+    "y": 3690,
+    "hgt": 458
+   },
+   {
+    "img": "mcp-upload-7.jpg",
+    "nw": 1440,
+    "box": [
+     293,
+     220
+    ],
+    "h": "Food & Restaurant Businesses",
+    "texts": [
+     "Track 07",
+     "Culinary heritage, hospitality craft, and modern food enterprise"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 732,
+    "y": 3690,
+    "hgt": 458
+   },
+   {
+    "img": "mcp-upload-8.jpg",
+    "nw": 1440,
+    "box": [
+     293,
+     220
+    ],
+    "h": "Financial Growth & Empowerment",
+    "texts": [
+     "Track 08",
+     "Capital literacy, angel investing, and intergenerational wealth stewardship"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 1069,
+    "y": 3690,
+    "hgt": 458
+   }
+  ],
+  "overflow": 0,
+  "errs": []
+ },
+ "tablet": {
+  "heroBg": "linear-gradient(0deg, rgba(23, 59, 104, 0.95) 0%, rgba(23, 59, 104, 0.55) 60%, rgba(40, 90, 145, 0.3) 100%), url(\"https://shepower.in/wp-content/uploads/2026/11/mcp-upload.jpg\")",
+  "heroPos": "0% 0%, 54% 22%",
+  "heroSize": "auto, cover",
+  "secH": [
+   1062,
+   476,
+   1110,
+   1663,
+   2336,
+   0,
+   1443
+  ],
+  "faGap": 1,
+  "faTail": 0,
+  "cards": [
+   {
+    "img": "mcp-upload-3-1024x572.jpg",
+    "nw": 820,
+    "box": [
+     320,
+     240
+    ],
+    "h": "Women Entrepreneurs",
+    "texts": [
+     "Track 01",
+     "Building enduring enterprises from regional roots to global markets"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 58,
+    "y": 4767,
+    "hgt": 454
+   },
+   {
+    "img": "mcp-upload-9.jpg",
+    "nw": 820,
+    "box": [
+     320,
+     240
+    ],
+    "h": "Women in Technology",
+    "texts": [
+     "Track 02",
+     "Engineering systems, AI architecture, and ethical product leadership"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 422,
+    "y": 4767,
+    "hgt": 454
+   },
+   {
+    "img": "mcp-upload-1-1024x765.jpg",
+    "nw": 820,
+    "box": [
+     320,
+     240
+    ],
+    "h": "Homemakers to Business Owners",
+    "texts": [
+     "Track 03",
+     "Transforming household mastery and community trust into commercial ventures"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 58,
+    "y": 5244,
+    "hgt": 454
+   },
+   {
+    "img": "mcp-upload-4.jpg",
+    "nw": 820,
+    "box": [
+     320,
+     240
+    ],
+    "h": "Women in Government",
+    "texts": [
+     "Track 04",
+     "Public administration, civic architecture, and institutional reform"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 422,
+    "y": 5244,
+    "hgt": 454
+   },
+   {
+    "img": "mcp-upload-5.jpg",
+    "nw": 820,
+    "box": [
+     320,
+     240
+    ],
+    "h": "Women Startups",
+    "texts": [
+     "Track 05",
+     "From zero-to-one conviction to institutional venture velocity"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 58,
+    "y": 5722,
+    "hgt": 454
+   },
+   {
+    "img": "mcp-upload-6.jpg",
+    "nw": 820,
+    "box": [
+     320,
+     240
+    ],
+    "h": "Women Writers",
+    "texts": [
+     "Track 06",
+     "Literature, independent journalism, and cultural narrative authority"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 422,
+    "y": 5722,
+    "hgt": 454
+   },
+   {
+    "img": "mcp-upload-7-1024x765.jpg",
+    "nw": 820,
+    "box": [
+     320,
+     240
+    ],
+    "h": "Food & Restaurant Businesses",
+    "texts": [
+     "Track 07",
+     "Culinary heritage, hospitality craft, and modern food enterprise"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 58,
+    "y": 6200,
+    "hgt": 454
+   },
+   {
+    "img": "mcp-upload-8.jpg",
+    "nw": 820,
+    "box": [
+     320,
+     240
+    ],
+    "h": "Financial Growth & Empowerment",
+    "texts": [
+     "Track 08",
+     "Capital literacy, angel investing, and intergenerational wealth stewardship"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 422,
+    "y": 6200,
+    "hgt": 454
+   }
+  ],
+  "overflow": 0,
+  "errs": []
+ },
+ "m440": {
+  "heroBg": "linear-gradient(0deg, rgba(23, 59, 104, 0.95) 0%, rgba(23, 59, 104, 0.55) 60%, rgba(40, 90, 145, 0.3) 100%), url(\"https://shepower.in/wp-content/uploads/2026/11/mcp-upload.jpg\")",
+  "heroPos": "0% 0%, 54% 22%",
+  "heroSize": "auto, cover",
+  "secH": [
+   849,
+   1068,
+   1293,
+   1959,
+   4417,
+   0,
+   2338
+  ],
+  "faGap": 1,
+  "faTail": 0,
+  "cards": [
+   {
+    "img": "mcp-upload-3-768x429.jpg",
+    "nw": 440,
+    "box": [
+     352,
+     264
+    ],
+    "h": "Women Entrepreneurs",
+    "texts": [
+     "Track 01",
+     "Building enduring enterprises from regional roots to global markets"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 5627,
+    "hgt": 478
+   },
+   {
+    "img": "mcp-upload-9-765x1024.jpg",
+    "nw": 440,
+    "box": [
+     352,
+     264
+    ],
+    "h": "Women in Technology",
+    "texts": [
+     "Track 02",
+     "Engineering systems, AI architecture, and ethical product leadership"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 6128,
+    "hgt": 478
+   },
+   {
+    "img": "mcp-upload-1-768x573.jpg",
+    "nw": 440,
+    "box": [
+     352,
+     264
+    ],
+    "h": "Homemakers to Business Owners",
+    "texts": [
+     "Track 03",
+     "Transforming household mastery and community trust into commercial ventures"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 6630,
+    "hgt": 478
+   },
+   {
+    "img": "mcp-upload-4-765x1024.jpg",
+    "nw": 440,
+    "box": [
+     352,
+     264
+    ],
+    "h": "Women in Government",
+    "texts": [
+     "Track 04",
+     "Public administration, civic architecture, and institutional reform"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 7132,
+    "hgt": 478
+   },
+   {
+    "img": "mcp-upload-5-765x1024.jpg",
+    "nw": 440,
+    "box": [
+     352,
+     264
+    ],
+    "h": "Women Startups",
+    "texts": [
+     "Track 05",
+     "From zero-to-one conviction to institutional venture velocity"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 7634,
+    "hgt": 478
+   },
+   {
+    "img": "mcp-upload-6-765x1024.jpg",
+    "nw": 440,
+    "box": [
+     352,
+     264
+    ],
+    "h": "Women Writers",
+    "texts": [
+     "Track 06",
+     "Literature, independent journalism, and cultural narrative authority"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 8136,
+    "hgt": 478
+   },
+   {
+    "img": "mcp-upload-7-768x573.jpg",
+    "nw": 440,
+    "box": [
+     352,
+     264
+    ],
+    "h": "Food & Restaurant Businesses",
+    "texts": [
+     "Track 07",
+     "Culinary heritage, hospitality craft, and modern food enterprise"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 8637,
+    "hgt": 478
+   },
+   {
+    "img": "mcp-upload-8-765x1024.jpg",
+    "nw": 440,
+    "box": [
+     352,
+     264
+    ],
+    "h": "Financial Growth & Empowerment",
+    "texts": [
+     "Track 08",
+     "Capital literacy, angel investing, and intergenerational wealth stewardship"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 9139,
+    "hgt": 478
+   }
+  ],
+  "overflow": 0,
+  "errs": []
+ },
+ "mobile": {
+  "heroBg": "linear-gradient(0deg, rgba(23, 59, 104, 0.95) 0%, rgba(23, 59, 104, 0.55) 60%, rgba(40, 90, 145, 0.3) 100%), url(\"https://shepower.in/wp-content/uploads/2026/11/mcp-upload.jpg\")",
+  "heroPos": "0% 0%, 54% 22%",
+  "heroSize": "auto, cover",
+  "secH": [
+   897,
+   1068,
+   1379,
+   1997,
+   4209,
+   0,
+   2226
+  ],
+  "faGap": 1,
+  "faTail": 0,
+  "cards": [
+   {
+    "img": "mcp-upload-3-768x429.jpg",
+    "nw": 390,
+    "box": [
+     302,
+     227
+    ],
+    "h": "Women Entrepreneurs",
+    "texts": [
+     "Track 01",
+     "Building enduring enterprises from regional roots to global markets"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 5842,
+    "hgt": 440
+   },
+   {
+    "img": "mcp-upload-9-765x1024.jpg",
+    "nw": 390,
+    "box": [
+     302,
+     227
+    ],
+    "h": "Women in Technology",
+    "texts": [
+     "Track 02",
+     "Engineering systems, AI architecture, and ethical product leadership"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 6306,
+    "hgt": 440
+   },
+   {
+    "img": "mcp-upload-1-768x573.jpg",
+    "nw": 390,
+    "box": [
+     302,
+     227
+    ],
+    "h": "Homemakers to Business Owners",
+    "texts": [
+     "Track 03",
+     "Transforming household mastery and community trust into commercial ventures"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 6771,
+    "hgt": 464
+   },
+   {
+    "img": "mcp-upload-4-765x1024.jpg",
+    "nw": 390,
+    "box": [
+     302,
+     227
+    ],
+    "h": "Women in Government",
+    "texts": [
+     "Track 04",
+     "Public administration, civic architecture, and institutional reform"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 7259,
+    "hgt": 440
+   },
+   {
+    "img": "mcp-upload-5-765x1024.jpg",
+    "nw": 390,
+    "box": [
+     302,
+     227
+    ],
+    "h": "Women Startups",
+    "texts": [
+     "Track 05",
+     "From zero-to-one conviction to institutional venture velocity"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 7723,
+    "hgt": 440
+   },
+   {
+    "img": "mcp-upload-6-765x1024.jpg",
+    "nw": 390,
+    "box": [
+     302,
+     227
+    ],
+    "h": "Women Writers",
+    "texts": [
+     "Track 06",
+     "Literature, independent journalism, and cultural narrative authority"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 8187,
+    "hgt": 440
+   },
+   {
+    "img": "mcp-upload-7-768x573.jpg",
+    "nw": 390,
+    "box": [
+     302,
+     227
+    ],
+    "h": "Food & Restaurant Businesses",
+    "texts": [
+     "Track 07",
+     "Culinary heritage, hospitality craft, and modern food enterprise"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 8652,
+    "hgt": 440
+   },
+   {
+    "img": "mcp-upload-8-765x1024.jpg",
+    "nw": 390,
+    "box": [
+     302,
+     227
+    ],
+    "h": "Financial Growth & Empowerment",
+    "texts": [
+     "Track 08",
+     "Capital literacy, angel investing, and intergenerational wealth stewardship"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 34,
+    "y": 9116,
+    "hgt": 465
+   }
+  ],
+  "overflow": 0,
+  "errs": []
+ }
+}
