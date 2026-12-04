@@ -1,0 +1,182 @@
+{
+ "desktop": {
+  "initial": "10000000",
+  "hover": [
+   [
+    "10000000",
+    {
+     "h3": "Women Entrepreneurs",
+     "vis": "1",
+     "img": "mcp-upload-3.jpg",
+     "imgLoaded": true,
+     "x": 855,
+     "w": 537
+    }
+   ],
+   [
+    "01000000",
+    {
+     "h3": "Women in Technology",
+     "vis": "0.998031",
+     "img": "mcp-upload-9.jpg",
+     "imgLoaded": true,
+     "x": 855,
+     "w": 537
+    }
+   ],
+   [
+    "00100000",
+    {
+     "h3": "Homemakers to Business Owners",
+     "vis": "0.998031",
+     "img": "mcp-upload-1.jpg",
+     "imgLoaded": true,
+     "x": 855,
+     "w": 537
+    }
+   ],
+   [
+    "00010000",
+    {
+     "h3": "Women in Government",
+     "vis": "0.998032",
+     "img": "mcp-upload-4.jpg",
+     "imgLoaded": true,
+     "x": 855,
+     "w": 537
+    }
+   ],
+   [
+    "00001000",
+    {
+     "h3": "Women Startups",
+     "vis": "0.998031",
+     "img": "mcp-upload-5.jpg",
+     "imgLoaded": true,
+     "x": 855,
+     "w": 537
+    }
+   ],
+   [
+    "00000100",
+    {
+     "h3": "Women Writers",
+     "vis": "0.998033",
+     "img": "mcp-upload-6.jpg",
+     "imgLoaded": true,
+     "x": 855,
+     "w": 537
+    }
+   ],
+   [
+    "00000010",
+    {
+     "h3": "Food & Restaurant Businesses",
+     "vis": "0.998032",
+     "img": "mcp-upload-7.jpg",
+     "imgLoaded": true,
+     "x": 855,
+     "w": 537
+    }
+   ],
+   [
+    "00000001",
+    {
+     "h3": "Financial Growth & Empowerment",
+     "vis": "0.998033",
+     "img": "mcp-upload-8.jpg",
+     "imgLoaded": true,
+     "x": 855,
+     "w": 537
+    }
+   ]
+  ],
+  "clickOpenStays": "00000100",
+  "focus0": "10000000",
+  "tabSeq": [
+   "A:Register for this track",
+   "SUMMARY:02\n\t\t\n    \t\t\tWomen in Technolo"
+  ],
+  "tabTo": [
+   "SUMMARY",
+   "Women in Technology"
+  ],
+  "afterTab": "01000000",
+  "afterEnter": "01000000",
+  "afterShiftTab": "10000000",
+  "overflow": 0,
+  "errs": [],
+  "panelBeforeClick": "Homemakers to Business Owners",
+  "panelAtClick": "Homemakers to Business Owners",
+  "register": {
+   "popupVisible": true,
+   "selected": "03 — Homemakers to Business Owners"
+  }
+ },
+ "tablet": {
+  "initial": "10000000",
+  "hoverNoChange": "10000000",
+  "click4": "00010000",
+  "panel": {
+   "h3": "Women in Government",
+   "vis": "1",
+   "img": "mcp-upload-4.jpg",
+   "imgLoaded": true,
+   "x": 48,
+   "w": 724
+  },
+  "click4again": "00000000",
+  "keyEnter7": "00000010",
+  "keySpace7": "00000000",
+  "overflow": 0,
+  "secH": 1845,
+  "register": {
+   "selected": "01 — Women Entrepreneurs"
+  },
+  "errs": []
+ },
+ "m440": {
+  "initial": "10000000",
+  "hoverNoChange": "10000000",
+  "click4": "00010000",
+  "panel": {
+   "h3": "Women in Government",
+   "vis": "1",
+   "img": "mcp-upload-4-765x1024.",
+   "imgLoaded": true,
+   "x": 24,
+   "w": 392
+  },
+  "click4again": "00000000",
+  "keyEnter7": "00000010",
+  "keySpace7": "00000000",
+  "overflow": 0,
+  "secH": 1649,
+  "register": {
+   "selected": "01 — Women Entrepreneurs"
+  },
+  "errs": []
+ },
+ "mobile": {
+  "initial": "10000000",
+  "hoverNoChange": "10000000",
+  "click4": "00010000",
+  "panel": {
+   "h3": "Women in Government",
+   "vis": "1",
+   "img": "mcp-upload-4-765x1024.",
+   "imgLoaded": true,
+   "x": 24,
+   "w": 342
+  },
+  "click4again": "00000000",
+  "keyEnter7": "00000010",
+  "keySpace7": "00000000",
+  "overflow": 0,
+  "secH": 1682,
+  "register": {
+   "selected": "01 — Women Entrepreneurs"
+  },
+  "errs": []
+ }
+}

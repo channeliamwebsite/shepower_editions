@@ -1,0 +1,754 @@
+{
+ "desktop": {
+  "heroBg": "linear-gradient(0deg, rgba(23, 59, 104, 0.95) 0%, rgba(23, 59, 104, 0.55) 60%, rgba(40, 90, 145, 0.3) 100%), url(\"https://shepower.in/wp-content/uploads/2026/11/mcp-upload.jpg\")",
+  "heroPos": "0% 0%, 54% 22%",
+  "heroSize": "auto, cover",
+  "secH": [
+   810,
+   294,
+   713,
+   962,
+   1301,
+   0,
+   914
+  ],
+  "faGap": 24,
+  "faTail": -548,
+  "cards": [
+   {
+    "img": "mcp-upload-3.jpg",
+    "nw": 1440,
+    "box": [
+     471,
+     353
+    ],
+    "h": "Women Entrepreneurs",
+    "texts": [
+     "Building enduring enterprises from regional roots to global markets",
+     "Track 01",
+     "4 Keynotes · 2 Roundtables",
+     "“How do women-led enterprises expand across borders without losing cultural clarity?”",
+     "Building enduring enterprises from regional roots to global markets"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 3192,
+    "hgt": 117
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     224,
+     168
+    ],
+    "h": "Women in Technology",
+    "texts": [
+     "Engineering systems, AI architecture, and ethical product leadership",
+     "Track 02",
+     "3 Keynotes · 1 Architecture Lab",
+     "“What changes when women architect the foundational algorithms of tomorrow?”",
+     "Engineering systems, AI architecture, and ethical product leadership"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 3308,
+    "hgt": 117
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     224,
+     168
+    ],
+    "h": "Homemakers to Business Owners",
+    "texts": [
+     "Transforming household mastery and community trust into commercial ventures",
+     "Track 03",
+     "2 Workshops · 3 Founder Stories",
+     "“How does lived domestic discipline become an asymmetric entrepreneurial advantage?”",
+     "Transforming household mastery and community trust into commercial ventures"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 3425,
+    "hgt": 117
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     224,
+     168
+    ],
+    "h": "Women in Government",
+    "texts": [
+     "Public administration, civic architecture, and institutional reform",
+     "Track 04",
+     "2 Policy Dialogues · 1 Fireside",
+     "“How do civic institutions accelerate women-led economic participation at scale?”",
+     "Public administration, civic architecture, and institutional reform"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 3542,
+    "hgt": 117
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     224,
+     168
+    ],
+    "h": "Women Startups",
+    "texts": [
+     "From zero-to-one conviction to institutional venture velocity",
+     "Track 05",
+     "4 Pitch Salons · 2 Panels",
+     "“What unlocks venture velocity for first-time women founders outside metro hubs?”",
+     "From zero-to-one conviction to institutional venture velocity"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 3658,
+    "hgt": 117
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     224,
+     168
+    ],
+    "h": "Women Writers",
+    "texts": [
+     "Literature, independent journalism, and cultural narrative authority",
+     "Track 06",
+     "2 Literary Readings · 1 Panel",
+     "“Whose stories endure when women command the editorial lens?”",
+     "Literature, independent journalism, and cultural narrative authority"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 3775,
+    "hgt": 117
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     224,
+     168
+    ],
+    "h": "Food & Restaurant Businesses",
+    "texts": [
+     "Culinary heritage, hospitality craft, and modern food enterprise",
+     "Track 07",
+     "2 Culinary Showcases · 1 Panel",
+     "“How can regional culinary heritage scale with integrity and profitability?”",
+     "Culinary heritage, hospitality craft, and modern food enterprise"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 3891,
+    "hgt": 117
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     224,
+     168
+    ],
+    "h": "Financial Growth & Empowerment",
+    "texts": [
+     "Capital literacy, angel investing, and intergenerational wealth stewardship",
+     "Track 08",
+     "3 Wealth Clinics · 1 Keynote",
+     "“What happens when more women move from earners to capital allocators?”",
+     "Capital literacy, angel investing, and intergenerational wealth stewardship"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 4008,
+    "hgt": 117
+   }
+  ],
+  "overflow": 0,
+  "errs": []
+ },
+ "tablet": {
+  "heroBg": "linear-gradient(0deg, rgba(23, 59, 104, 0.95) 0%, rgba(23, 59, 104, 0.55) 60%, rgba(40, 90, 145, 0.3) 100%), url(\"https://shepower.in/wp-content/uploads/2026/11/mcp-upload.jpg\")",
+  "heroPos": "0% 0%, 54% 22%",
+  "heroSize": "auto, cover",
+  "secH": [
+   1062,
+   476,
+   1110,
+   1663,
+   1845,
+   0,
+   1443
+  ],
+  "faGap": 16,
+  "faTail": -680,
+  "cards": [
+   {
+    "img": "mcp-upload-3-1024x572.jpg",
+    "nw": 820,
+    "box": [
+     724,
+     543
+    ],
+    "h": "Women Entrepreneurs",
+    "texts": [
+     "Building enduring enterprises from regional roots to global markets",
+     "Track 01",
+     "4 Keynotes · 2 Roundtables",
+     "“How do women-led enterprises expand across borders without losing cultural clarity?”",
+     "Building enduring enterprises from regional roots to global markets"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 4792,
+    "hgt": 768
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     724,
+     543
+    ],
+    "h": "Women in Technology",
+    "texts": [
+     "Engineering systems, AI architecture, and ethical product leadership",
+     "Track 02",
+     "3 Keynotes · 1 Architecture Lab",
+     "“What changes when women architect the foundational algorithms of tomorrow?”",
+     "Engineering systems, AI architecture, and ethical product leadership"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 5561,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     724,
+     543
+    ],
+    "h": "Homemakers to Business Owners",
+    "texts": [
+     "Transforming household mastery and community trust into commercial ventures",
+     "Track 03",
+     "2 Workshops · 3 Founder Stories",
+     "“How does lived domestic discipline become an asymmetric entrepreneurial advantage?”",
+     "Transforming household mastery and community trust into commercial ventures"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 5648,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     724,
+     543
+    ],
+    "h": "Women in Government",
+    "texts": [
+     "Public administration, civic architecture, and institutional reform",
+     "Track 04",
+     "2 Policy Dialogues · 1 Fireside",
+     "“How do civic institutions accelerate women-led economic participation at scale?”",
+     "Public administration, civic architecture, and institutional reform"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 5735,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     724,
+     543
+    ],
+    "h": "Women Startups",
+    "texts": [
+     "From zero-to-one conviction to institutional venture velocity",
+     "Track 05",
+     "4 Pitch Salons · 2 Panels",
+     "“What unlocks venture velocity for first-time women founders outside metro hubs?”",
+     "From zero-to-one conviction to institutional venture velocity"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 5823,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     724,
+     543
+    ],
+    "h": "Women Writers",
+    "texts": [
+     "Literature, independent journalism, and cultural narrative authority",
+     "Track 06",
+     "2 Literary Readings · 1 Panel",
+     "“Whose stories endure when women command the editorial lens?”",
+     "Literature, independent journalism, and cultural narrative authority"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 5910,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     724,
+     543
+    ],
+    "h": "Food & Restaurant Businesses",
+    "texts": [
+     "Culinary heritage, hospitality craft, and modern food enterprise",
+     "Track 07",
+     "2 Culinary Showcases · 1 Panel",
+     "“How can regional culinary heritage scale with integrity and profitability?”",
+     "Culinary heritage, hospitality craft, and modern food enterprise"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 5998,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     724,
+     543
+    ],
+    "h": "Financial Growth & Empowerment",
+    "texts": [
+     "Capital literacy, angel investing, and intergenerational wealth stewardship",
+     "Track 08",
+     "3 Wealth Clinics · 1 Keynote",
+     "“What happens when more women move from earners to capital allocators?”",
+     "Capital literacy, angel investing, and intergenerational wealth stewardship"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 48,
+    "y": 6085,
+    "hgt": 87
+   }
+  ],
+  "overflow": 0,
+  "errs": []
+ },
+ "m440": {
+  "heroBg": "linear-gradient(0deg, rgba(23, 59, 104, 0.95) 0%, rgba(23, 59, 104, 0.55) 60%, rgba(40, 90, 145, 0.3) 100%), url(\"https://shepower.in/wp-content/uploads/2026/11/mcp-upload.jpg\")",
+  "heroPos": "0% 0%, 54% 22%",
+  "heroSize": "auto, cover",
+  "secH": [
+   849,
+   1068,
+   1293,
+   1959,
+   1649,
+   0,
+   2338
+  ],
+  "faGap": 16,
+  "faTail": -454,
+  "cards": [
+   {
+    "img": "mcp-upload-3-768x429.jpg",
+    "nw": 440,
+    "box": [
+     392,
+     294
+    ],
+    "h": "Women Entrepreneurs",
+    "texts": [
+     "Building enduring enterprises from regional roots to global markets",
+     "Track 01",
+     "4 Keynotes · 2 Roundtables",
+     "“How do women-led enterprises expand across borders without losing cultural clarity?”",
+     "Building enduring enterprises from regional roots to global markets"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 5652,
+    "hgt": 543
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     392,
+     294
+    ],
+    "h": "Women in Technology",
+    "texts": [
+     "Engineering systems, AI architecture, and ethical product leadership",
+     "Track 02",
+     "3 Keynotes · 1 Architecture Lab",
+     "“What changes when women architect the foundational algorithms of tomorrow?”",
+     "Engineering systems, AI architecture, and ethical product leadership"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6195,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     392,
+     294
+    ],
+    "h": "Homemakers to Business Owners",
+    "texts": [
+     "Transforming household mastery and community trust into commercial ventures",
+     "Track 03",
+     "2 Workshops · 3 Founder Stories",
+     "“How does lived domestic discipline become an asymmetric entrepreneurial advantage?”",
+     "Transforming household mastery and community trust into commercial ventures"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6282,
+    "hgt": 114
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     392,
+     294
+    ],
+    "h": "Women in Government",
+    "texts": [
+     "Public administration, civic architecture, and institutional reform",
+     "Track 04",
+     "2 Policy Dialogues · 1 Fireside",
+     "“How do civic institutions accelerate women-led economic participation at scale?”",
+     "Public administration, civic architecture, and institutional reform"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6396,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     392,
+     294
+    ],
+    "h": "Women Startups",
+    "texts": [
+     "From zero-to-one conviction to institutional venture velocity",
+     "Track 05",
+     "4 Pitch Salons · 2 Panels",
+     "“What unlocks venture velocity for first-time women founders outside metro hubs?”",
+     "From zero-to-one conviction to institutional venture velocity"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6483,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     392,
+     294
+    ],
+    "h": "Women Writers",
+    "texts": [
+     "Literature, independent journalism, and cultural narrative authority",
+     "Track 06",
+     "2 Literary Readings · 1 Panel",
+     "“Whose stories endure when women command the editorial lens?”",
+     "Literature, independent journalism, and cultural narrative authority"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6571,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     392,
+     294
+    ],
+    "h": "Food & Restaurant Businesses",
+    "texts": [
+     "Culinary heritage, hospitality craft, and modern food enterprise",
+     "Track 07",
+     "2 Culinary Showcases · 1 Panel",
+     "“How can regional culinary heritage scale with integrity and profitability?”",
+     "Culinary heritage, hospitality craft, and modern food enterprise"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6658,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     392,
+     294
+    ],
+    "h": "Financial Growth & Empowerment",
+    "texts": [
+     "Capital literacy, angel investing, and intergenerational wealth stewardship",
+     "Track 08",
+     "3 Wealth Clinics · 1 Keynote",
+     "“What happens when more women move from earners to capital allocators?”",
+     "Capital literacy, angel investing, and intergenerational wealth stewardship"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6746,
+    "hgt": 114
+   }
+  ],
+  "overflow": 0,
+  "errs": []
+ },
+ "mobile": {
+  "heroBg": "linear-gradient(0deg, rgba(23, 59, 104, 0.95) 0%, rgba(23, 59, 104, 0.55) 60%, rgba(40, 90, 145, 0.3) 100%), url(\"https://shepower.in/wp-content/uploads/2026/11/mcp-upload.jpg\")",
+  "heroPos": "0% 0%, 54% 22%",
+  "heroSize": "auto, cover",
+  "secH": [
+   897,
+   1068,
+   1379,
+   1997,
+   1682,
+   0,
+   2226
+  ],
+  "faGap": 16,
+  "faTail": -417,
+  "cards": [
+   {
+    "img": "mcp-upload-3-768x429.jpg",
+    "nw": 390,
+    "box": [
+     342,
+     257
+    ],
+    "h": "Women Entrepreneurs",
+    "texts": [
+     "Building enduring enterprises from regional roots to global markets",
+     "Track 01",
+     "4 Keynotes · 2 Roundtables",
+     "“How do women-led enterprises expand across borders without losing cultural clarity?”",
+     "Building enduring enterprises from regional roots to global markets"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 5868,
+    "hgt": 505
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     342,
+     257
+    ],
+    "h": "Women in Technology",
+    "texts": [
+     "Engineering systems, AI architecture, and ethical product leadership",
+     "Track 02",
+     "3 Keynotes · 1 Architecture Lab",
+     "“What changes when women architect the foundational algorithms of tomorrow?”",
+     "Engineering systems, AI architecture, and ethical product leadership"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6373,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     342,
+     257
+    ],
+    "h": "Homemakers to Business Owners",
+    "texts": [
+     "Transforming household mastery and community trust into commercial ventures",
+     "Track 03",
+     "2 Workshops · 3 Founder Stories",
+     "“How does lived domestic discipline become an asymmetric entrepreneurial advantage?”",
+     "Transforming household mastery and community trust into commercial ventures"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6460,
+    "hgt": 114
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     342,
+     257
+    ],
+    "h": "Women in Government",
+    "texts": [
+     "Public administration, civic architecture, and institutional reform",
+     "Track 04",
+     "2 Policy Dialogues · 1 Fireside",
+     "“How do civic institutions accelerate women-led economic participation at scale?”",
+     "Public administration, civic architecture, and institutional reform"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6574,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     342,
+     257
+    ],
+    "h": "Women Startups",
+    "texts": [
+     "From zero-to-one conviction to institutional venture velocity",
+     "Track 05",
+     "4 Pitch Salons · 2 Panels",
+     "“What unlocks venture velocity for first-time women founders outside metro hubs?”",
+     "From zero-to-one conviction to institutional venture velocity"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6661,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     342,
+     257
+    ],
+    "h": "Women Writers",
+    "texts": [
+     "Literature, independent journalism, and cultural narrative authority",
+     "Track 06",
+     "2 Literary Readings · 1 Panel",
+     "“Whose stories endure when women command the editorial lens?”",
+     "Literature, independent journalism, and cultural narrative authority"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6749,
+    "hgt": 87
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     342,
+     257
+    ],
+    "h": "Food & Restaurant Businesses",
+    "texts": [
+     "Culinary heritage, hospitality craft, and modern food enterprise",
+     "Track 07",
+     "2 Culinary Showcases · 1 Panel",
+     "“How can regional culinary heritage scale with integrity and profitability?”",
+     "Culinary heritage, hospitality craft, and modern food enterprise"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6836,
+    "hgt": 114
+   },
+   {
+    "img": "",
+    "nw": 0,
+    "box": [
+     342,
+     257
+    ],
+    "h": "Financial Growth & Empowerment",
+    "texts": [
+     "Capital literacy, angel investing, and intergenerational wealth stewardship",
+     "Track 08",
+     "3 Wealth Clinics · 1 Keynote",
+     "“What happens when more women move from earners to capital allocators?”",
+     "Capital literacy, angel investing, and intergenerational wealth stewardship"
+    ],
+    "link": "#elementor-action%3Aaction%3Dpopup%3Aope",
+    "btn": "Register for this track",
+    "x": 24,
+    "y": 6950,
+    "hgt": 114
+   }
+  ],
+  "overflow": 0,
+  "errs": []
+ }
+}

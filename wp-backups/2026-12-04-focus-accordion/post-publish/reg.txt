@@ -1,0 +1,24 @@
+{
+ "desktop": [
+  "OK Women Entrepreneurs -> Women Entrepreneurs",
+  "OK Women in Technology -> Women in Technology",
+  "OK Homemakers to Business Owners -> Homemakers to Business Owners",
+  "OK Women in Government -> Women in Government",
+  "OK Women Startups -> Women Startups",
+  "OK Women Writers -> Women Writers",
+  "OK Food & Restaurant Businesses -> Food & Restaurant Businesses",
+  "OK Financial Growth & Empowerment -> Financial Growth & Empowerment"
+ ],
+ "desktopErrs": [],
+ "mobile": [
+  "OK Women Entrepreneurs -> Women Entrepreneurs",
+  "OK Women in Technology -> Women in Technology",
+  "OK Homemakers to Business Owners -> Homemakers to Business Owners",
+  "OK Women in Government -> Women in Government",
+  "OK Women Startups -> Women Startups",
+  "OK Women Writers -> Women Writers",
+  "OK Food & Restaurant Businesses -> Food & Restaurant Businesses",
+  "OK Financial Growth & Empowerment -> Financial Growth & Empowerment"
+ ],
+ "mobileErrs": []
+}
