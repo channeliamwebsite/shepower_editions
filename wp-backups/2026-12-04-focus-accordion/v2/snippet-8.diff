@@ -1,0 +1,50 @@
+--- snippet-8-before
++++ snippet-8-live
+@@ -250,2 +250,37 @@
+ 
++  /* ===================== Focus Areas accordion (desktop hover / focus) =====================
++     Works on any native Elementor accordion carrying the js-focus-accordion class.
++     It reads no content and assumes no item order: it only opens the hovered/focused item. */
++  var faDesktop = window.matchMedia('(min-width: 1025px)');
++  document.querySelectorAll('.js-focus-accordion').forEach(function (acc) {
++    var items = Array.prototype.slice.call(acc.querySelectorAll(':scope > details'));
++    function openItem(item) {
++      if (item.open) return;
++      items.forEach(function (other) { if (other !== item) other.open = false; });
++      item.open = true;
++    }
++    function ensureOneOpen() {
++      if (faDesktop.matches && items.length && !items.some(function (i) { return i.open; })) openItem(items[0]);
++    }
++    items.forEach(function (item) {
++      var summary = item.querySelector(':scope > summary');
++      if (!summary) return;
++      // Short hover intent, so crossing other rows on the way to the panel does not switch tracks.
++      var hoverTimer = null;
++      summary.addEventListener('mouseenter', function () {
++        if (!faDesktop.matches) return;
++        clearTimeout(hoverTimer);
++        hoverTimer = setTimeout(function () { openItem(item); }, 150);
++      });
++      summary.addEventListener('mouseleave', function () { clearTimeout(hoverTimer); });
++      summary.addEventListener('focus', function () { if (faDesktop.matches) openItem(item); });
++      summary.addEventListener('click', function (e) {
++        // On desktop the open track stays open, so the right-hand panel is never empty.
++        if (faDesktop.matches && item.open) e.preventDefault();
++      });
++    });
++    ensureOneOpen();
++    if (faDesktop.addEventListener) faDesktop.addEventListener('change', ensureOneOpen);
++  });
++
+   /* ===================== Click delegation ===================== */
+@@ -278,3 +313,3 @@
+       // Use the clicked card's own heading (not a position) to pre-select the track.
+-      var activeRow = faRegisterBtn.parentElement;
++      var activeRow = faRegisterBtn.closest('details') || faRegisterBtn.parentElement;
+       var pendingTrack = null;
+@@ -291,3 +326,3 @@
+           Array.prototype.forEach.call(select.options, function (opt) {
+-            var optText = opt.textContent.toLowerCase().replace(/^\d+\s*[—-]\s*/, '').trim();
++            var optText = opt.textContent.toLowerCase().replace(/&amp;/g, '&').replace(/^\d+\s*[—-]\s*/, '').trim();
+             if (optText === pendingTrack || optText.indexOf(pendingTrack) !== -1 || pendingTrack.indexOf(optText) !== -1) {
