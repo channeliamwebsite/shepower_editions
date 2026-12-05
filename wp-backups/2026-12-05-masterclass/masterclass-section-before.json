@@ -1,0 +1,2759 @@
+{
+ "id": "4e527456",
+ "elType": "e-flexbox",
+ "settings": {
+  "classes": {
+   "$$type": "classes",
+   "value": [
+    "e-52c92422-6834"
+   ]
+  },
+  "tag": {
+   "$$type": "string",
+   "value": "section"
+  }
+ },
+ "elements": [
+  {
+   "id": "3c4e8da6",
+   "elType": "e-flexbox",
+   "settings": {
+    "classes": {
+     "$$type": "classes",
+     "value": [
+      "e-7c68485b-4277"
+     ]
+    }
+   },
+   "elements": [
+    {
+     "id": "2ad4aaf",
+     "elType": "e-flexbox",
+     "settings": {
+      "classes": {
+       "$$type": "classes",
+       "value": [
+        "e-22ba1bf2-a270"
+       ]
+      }
+     },
+     "elements": [
+      {
+       "id": "14e00854",
+       "elType": "widget",
+       "settings": {
+        "classes": {
+         "$$type": "classes",
+         "value": [
+          "e-49e0a253-f09f"
+         ]
+        },
+        "tag": {
+         "$$type": "string",
+         "value": "span"
+        },
+        "title": {
+         "$$type": "escaped-html",
+         "value": "03 \u00b7 She Power Masterclasses"
+        }
+       },
+       "elements": [],
+       "widgetType": "e-heading",
+       "styles": {
+        "e-49e0a253-f09f": {
+         "id": "e-49e0a253-f09f",
+         "label": "local",
+         "type": "class",
+         "variants": [
+          {
+           "meta": {
+            "breakpoint": "desktop",
+            "state": null
+           },
+           "props": {
+            "font-family": {
+             "$$type": "global-font-variable",
+             "value": "e-gv-dbc468a"
+            },
+            "font-size": {
+             "$$type": "size",
+             "value": {
+              "size": 0.75,
+              "unit": "rem"
+             }
+            },
+            "color": {
+             "$$type": "global-color-variable",
+             "value": "e-gv-ca2d591"
+            },
+            "letter-spacing": {
+             "$$type": "size",
+             "value": {
+              "size": 0.22,
+              "unit": "em"
+             }
+            },
+            "text-transform": {
+             "$$type": "string",
+             "value": "uppercase"
+            },
+            "display": {
+             "$$type": "string",
+             "value": "block"
+            }
+           },
+           "custom_css": null
+          }
+         ]
+        }
+       },
+       "editor_settings": {
+        "title": "mc-eyebrow"
+       },
+       "version": "0.0"
+      },
+      {
+       "id": "3346c27",
+       "elType": "widget",
+       "settings": {
+        "classes": {
+         "$$type": "classes",
+         "value": [
+          "e-5f0b2a18-a3e7"
+         ]
+        },
+        "tag": {
+         "$$type": "string",
+         "value": "h2"
+        },
+        "title": {
+         "$$type": "escaped-html",
+         "value": "Three Cities. One Curriculum of Ambition."
+        }
+       },
+       "elements": [],
+       "widgetType": "e-heading",
+       "styles": {
+        "e-5f0b2a18-a3e7": {
+         "id": "e-5f0b2a18-a3e7",
+         "label": "local",
+         "type": "class",
+         "variants": [
+          {
+           "meta": {
+            "breakpoint": "desktop",
+            "state": null
+           },
+           "props": {
+            "font-family": {
+             "$$type": "global-font-variable",
+             "value": "e-gv-3e4dfb1"
+            },
+            "font-size": {
+             "$$type": "size",
+             "value": {
+              "size": "clamp(2rem, 3.5vw, 3rem)",
+              "unit": "custom"
+             }
+            },
+            "color": {
+             "$$type": "global-color-variable",
+             "value": "e-gv-ca62bea"
+            },
+            "line-height": {
+             "$$type": "size",
+             "value": {
+              "size": "1.1",
+              "unit": "custom"
+             }
+            },
+            "display": {
+             "$$type": "string",
+             "value": "block"
+            }
+           },
+           "custom_css": null
+          }
+         ]
+        }
+       },
+       "editor_settings": {
+        "title": "mc-heading"
+       },
+       "version": "0.0"
+      }
+     ],
+     "isInner": false,
+     "styles": {
+      "e-22ba1bf2-a270": {
+       "id": "e-22ba1bf2-a270",
+       "label": "local",
+       "type": "class",
+       "variants": [
+        {
+         "meta": {
+          "breakpoint": "desktop",
+          "state": null
+         },
+         "props": {
+          "max-width": {
+           "$$type": "size",
+           "value": {
+            "size": 640,
+            "unit": "px"
+           }
+          },
+          "display": {
+           "$$type": "string",
+           "value": "flex"
+          },
+          "flex-direction": {
+           "$$type": "string",
+           "value": "column"
+          },
+          "gap": {
+           "$$type": "size",
+           "value": {
+            "size": 0.75,
+            "unit": "rem"
+           }
+          }
+         },
+         "custom_css": null
+        }
+       ]
+      }
+     },
+     "editor_settings": {
+      "title": "mc-header-left"
+     },
+     "version": "0.0"
+    },
+    {
+     "id": "5ed5bf4b",
+     "elType": "e-flexbox",
+     "settings": {
+      "classes": {
+       "$$type": "classes",
+       "value": [
+        "e-23c13cd6-6b5a"
+       ]
+      }
+     },
+     "elements": [
+      {
+       "id": "2146e257",
+       "elType": "widget",
+       "settings": {
+        "classes": {
+         "$$type": "classes",
+         "value": [
+          "e-118101f-3c52"
+         ]
+        },
+        "paragraph": {
+         "$$type": "escaped-html",
+         "value": "Hands-on leadership masterclasses bringing the She Power curriculum directly to Trivandrum, Kochi, and Calicut ahead of the 2027 summit."
+        },
+        "tag": {
+         "$$type": "string",
+         "value": "p"
+        }
+       },
+       "elements": [],
+       "widgetType": "e-paragraph",
+       "styles": {
+        "e-118101f-3c52": {
+         "id": "e-118101f-3c52",
+         "label": "local",
+         "type": "class",
+         "variants": [
+          {
+           "meta": {
+            "breakpoint": "desktop",
+            "state": null
+           },
+           "props": {
+            "font-size": {
+             "$$type": "size",
+             "value": {
+              "size": 0.9375,
+              "unit": "rem"
+             }
+            },
+            "color": {
+             "$$type": "global-color-variable",
+             "value": "e-gv-f307b36"
+            },
+            "line-height": {
+             "$$type": "size",
+             "value": {
+              "size": "1.6",
+              "unit": "custom"
+             }
+            }
+           },
+           "custom_css": null
+          }
+         ]
+        }
+       },
+       "editor_settings": {
+        "title": "mc-intro"
+       },
+       "version": "0.0"
+      }
+     ],
+     "isInner": false,
+     "styles": {
+      "e-23c13cd6-6b5a": {
+       "id": "e-23c13cd6-6b5a",
+       "label": "local",
+       "type": "class",
+       "variants": [
+        {
+         "meta": {
+          "breakpoint": "desktop",
+          "state": null
+         },
+         "props": {
+          "max-width": {
+           "$$type": "size",
+           "value": {
+            "size": 380,
+            "unit": "px"
+           }
+          },
+          "display": {
+           "$$type": "string",
+           "value": "flex"
+          },
+          "flex-direction": {
+           "$$type": "string",
+           "value": "column"
+          }
+         },
+         "custom_css": null
+        }
+       ]
+      }
+     },
+     "editor_settings": {
+      "title": "mc-header-right"
+     },
+     "version": "0.0"
+    }
+   ],
+   "isInner": false,
+   "styles": {
+    "e-7c68485b-4277": {
+     "id": "e-7c68485b-4277",
+     "label": "local",
+     "type": "class",
+     "variants": [
+      {
+       "meta": {
+        "breakpoint": "desktop",
+        "state": null
+       },
+       "props": {
+        "padding": {
+         "$$type": "dimensions",
+         "value": {
+          "block-end": {
+           "$$type": "size",
+           "value": {
+            "size": 2,
+            "unit": "rem"
+           }
+          }
+         }
+        },
+        "border-width": {
+         "$$type": "border-width-v2",
+         "value": {
+          "block-end": {
+           "$$type": "size",
+           "value": {
+            "size": 1,
+            "unit": "px"
+           }
+          }
+         }
+        },
+        "display": {
+         "$$type": "string",
+         "value": "flex"
+        },
+        "flex-direction": {
+         "$$type": "string",
+         "value": "row"
+        },
+        "gap": {
+         "$$type": "size",
+         "value": {
+          "size": 2,
+          "unit": "rem"
+         }
+        },
+        "flex-wrap": {
+         "$$type": "string",
+         "value": "wrap"
+        },
+        "justify-content": {
+         "$$type": "string",
+         "value": "space-between"
+        },
+        "align-items": {
+         "$$type": "string",
+         "value": "flex-end"
+        }
+       },
+       "custom_css": {
+        "raw": "Ym9yZGVyLWJvdHRvbS1zdHlsZTogc29saWQ7IGJvcmRlci1ib3R0b20tY29sb3I6IHZhcigtLXBvd2Rlcik7"
+       }
+      }
+     ]
+    }
+   },
+   "editor_settings": {
+    "title": "mc-header-row"
+   },
+   "version": "0.0"
+  },
+  {
+   "id": "751ee7a1",
+   "elType": "e-flexbox",
+   "settings": {
+    "classes": {
+     "$$type": "classes",
+     "value": [
+      "e-3fac577c-2a17"
+     ]
+    }
+   },
+   "elements": [
+    {
+     "id": "44e0faf2",
+     "elType": "e-flexbox",
+     "settings": {
+      "classes": {
+       "$$type": "classes",
+       "value": [
+        "e-71fdc607-1dd7"
+       ]
+      }
+     },
+     "elements": [
+      {
+       "id": "18c2291",
+       "elType": "e-flexbox",
+       "settings": {
+        "classes": {
+         "$$type": "classes",
+         "value": [
+          "e-3b3ea90b-bf0c"
+         ]
+        }
+       },
+       "elements": [
+        {
+         "id": "1afb5178",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-79b0b561-d098"
+           ]
+          },
+          "svg": {
+           "$$type": "icon",
+           "value": {
+            "value": {
+             "$$type": "string",
+             "value": "fa-solid fa-location-dot"
+            },
+            "library": {
+             "$$type": "string",
+             "value": "fa-solid"
+            }
+           }
+          }
+         },
+         "elements": [],
+         "widgetType": "e-svg",
+         "styles": {
+          "e-79b0b561-d098": {
+           "id": "e-79b0b561-d098",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "width": {
+               "$$type": "size",
+               "value": {
+                "size": 32,
+                "unit": "px"
+               }
+              },
+              "height": {
+               "$$type": "size",
+               "value": {
+                "size": 32,
+                "unit": "px"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-77e2a20"
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-1-pin"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "9e12beb",
+         "elType": "widget",
+         "settings": {
+          "image": {
+           "$$type": "image",
+           "value": {
+            "src": {
+             "$$type": "image-src",
+             "value": {
+              "id": {
+               "$$type": "image-attachment-id",
+               "value": 879
+              },
+              "url": null
+             }
+            }
+           }
+          },
+          "link": {
+           "$$type": "link",
+           "value": {
+            "isTargetBlank": null
+           }
+          }
+         },
+         "elements": [],
+         "widgetType": "e-image",
+         "editor_settings": {
+          "title": "mc-card-1-img"
+         },
+         "version": "0.0"
+        }
+       ],
+       "isInner": false,
+       "styles": {
+        "e-3b3ea90b-bf0c": {
+         "id": "e-3b3ea90b-bf0c",
+         "label": "local",
+         "type": "class",
+         "variants": [
+          {
+           "meta": {
+            "breakpoint": "desktop",
+            "state": null
+           },
+           "props": {
+            "width": {
+             "$$type": "size",
+             "value": {
+              "size": 100,
+              "unit": "%"
+             }
+            },
+            "aspect-ratio": {
+             "$$type": "string",
+             "value": "16/9"
+            },
+            "background": {
+             "$$type": "background",
+             "value": {
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-ed7865d"
+              }
+             }
+            },
+            "display": {
+             "$$type": "string",
+             "value": "flex"
+            },
+            "justify-content": {
+             "$$type": "string",
+             "value": "center"
+            },
+            "align-items": {
+             "$$type": "string",
+             "value": "center"
+            }
+           },
+           "custom_css": null
+          }
+         ]
+        }
+       },
+       "editor_settings": {
+        "title": "mc-card-1-image"
+       },
+       "version": "0.0"
+      },
+      {
+       "id": "748b7cf5",
+       "elType": "e-flexbox",
+       "settings": {
+        "classes": {
+         "$$type": "classes",
+         "value": [
+          "e-2b0943d3-1595"
+         ]
+        }
+       },
+       "elements": [
+        {
+         "id": "12bb500c",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-94bb6dd-63cf"
+           ]
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "h3"
+          },
+          "title": {
+           "$$type": "escaped-html",
+           "value": "Trivandrum"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-heading",
+         "styles": {
+          "e-94bb6dd-63cf": {
+           "id": "e-94bb6dd-63cf",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-family": {
+               "$$type": "global-font-variable",
+               "value": "e-gv-3e4dfb1"
+              },
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 1.5,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-ca62bea"
+              },
+              "display": {
+               "$$type": "string",
+               "value": "block"
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-1-city"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "e714d4",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-202bb694-c3ba"
+           ]
+          },
+          "paragraph": {
+           "$$type": "escaped-html",
+           "value": "A She Power Masterclass session bringing curated leadership mentorship to Trivandrum ahead of the 2027 summit."
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "p"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-paragraph",
+         "styles": {
+          "e-202bb694-c3ba": {
+           "id": "e-202bb694-c3ba",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 0.875,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-f307b36"
+              },
+              "line-height": {
+               "$$type": "size",
+               "value": {
+                "size": "1.5",
+                "unit": "custom"
+               }
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-1-info"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "25d69284",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-11f7c0bd-72e9"
+           ]
+          },
+          "paragraph": {
+           "$$type": "escaped-html",
+           "value": "Date &amp; Time: To be announced"
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "p"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-paragraph",
+         "styles": {
+          "e-11f7c0bd-72e9": {
+           "id": "e-11f7c0bd-72e9",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-family": {
+               "$$type": "global-font-variable",
+               "value": "e-gv-dbc468a"
+              },
+              "font-weight": {
+               "$$type": "string",
+               "value": "700"
+              },
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 0.75,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-ca2d591"
+              },
+              "letter-spacing": {
+               "$$type": "size",
+               "value": {
+                "size": 0.12,
+                "unit": "em"
+               }
+              },
+              "text-transform": {
+               "$$type": "string",
+               "value": "uppercase"
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-1-datetime"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "1adcc017",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-3c399415-13fe"
+           ]
+          },
+          "text": {
+           "$$type": "escaped-html",
+           "value": "Register Now"
+          },
+          "link": {
+           "$$type": "link",
+           "value": {
+            "destination": {
+             "$$type": "dynamic",
+             "value": {
+              "name": "popup",
+              "group": "action",
+              "settings": {
+               "action": {
+                "$$type": "string",
+                "value": "open"
+               },
+               "popup": {
+                "$$type": "query",
+                "value": {
+                 "id": {
+                  "$$type": "number",
+                  "value": 286
+                 },
+                 "label": {
+                  "$$type": "string",
+                  "value": "Masterclass Register - Trivandrum"
+                 }
+                }
+               },
+               "do_not_show_again": {
+                "$$type": "boolean",
+                "value": false
+               }
+              }
+             }
+            },
+            "tag": {
+             "$$type": "string",
+             "value": "a"
+            }
+           }
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "a"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-button",
+         "styles": {
+          "e-3c399415-13fe": {
+           "id": "e-3c399415-13fe",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": "hover"
+             },
+             "props": {
+              "background": {
+               "$$type": "background",
+               "value": {
+                "color": {
+                 "$$type": "global-color-variable",
+                 "value": "e-gv-ca2d591"
+                }
+               }
+              }
+             },
+             "custom_css": null
+            },
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-family": {
+               "$$type": "global-font-variable",
+               "value": "e-gv-dbc468a"
+              },
+              "font-weight": {
+               "$$type": "string",
+               "value": "600"
+              },
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 0.75,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-77e2a20"
+              },
+              "letter-spacing": {
+               "$$type": "size",
+               "value": {
+                "size": 0.16,
+                "unit": "em"
+               }
+              },
+              "text-align": {
+               "$$type": "string",
+               "value": "center"
+              },
+              "text-transform": {
+               "$$type": "string",
+               "value": "uppercase"
+              },
+              "padding": {
+               "$$type": "dimensions",
+               "value": {
+                "block-start": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 0.85,
+                  "unit": "rem"
+                 }
+                },
+                "block-end": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 0.85,
+                  "unit": "rem"
+                 }
+                },
+                "inline-start": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 1.5,
+                  "unit": "rem"
+                 }
+                },
+                "inline-end": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 1.5,
+                  "unit": "rem"
+                 }
+                }
+               }
+              },
+              "margin": {
+               "$$type": "dimensions",
+               "value": {
+                "block-start": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 0.5,
+                  "unit": "rem"
+                 }
+                }
+               }
+              },
+              "border-radius": {
+               "$$type": "size",
+               "value": {
+                "size": 0,
+                "unit": "px"
+               }
+              },
+              "background": {
+               "$$type": "background",
+               "value": {
+                "color": {
+                 "$$type": "global-color-variable",
+                 "value": "e-gv-ca62bea"
+                }
+               }
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-1-btn"
+         },
+         "version": "0.0"
+        }
+       ],
+       "isInner": false,
+       "styles": {
+        "e-2b0943d3-1595": {
+         "id": "e-2b0943d3-1595",
+         "label": "local",
+         "type": "class",
+         "variants": [
+          {
+           "meta": {
+            "breakpoint": "desktop",
+            "state": null
+           },
+           "props": {
+            "padding": {
+             "$$type": "size",
+             "value": {
+              "size": 1.75,
+              "unit": "rem"
+             }
+            },
+            "display": {
+             "$$type": "string",
+             "value": "flex"
+            },
+            "flex-direction": {
+             "$$type": "string",
+             "value": "column"
+            },
+            "gap": {
+             "$$type": "size",
+             "value": {
+              "size": 0.6,
+              "unit": "rem"
+             }
+            }
+           },
+           "custom_css": null
+          }
+         ]
+        }
+       },
+       "editor_settings": {
+        "title": "mc-card-1-body"
+       },
+       "version": "0.0"
+      }
+     ],
+     "isInner": false,
+     "styles": {
+      "e-71fdc607-1dd7": {
+       "id": "e-71fdc607-1dd7",
+       "label": "local",
+       "type": "class",
+       "variants": [
+        {
+         "meta": {
+          "breakpoint": "desktop",
+          "state": null
+         },
+         "props": {
+          "border-width": {
+           "$$type": "size",
+           "value": {
+            "size": 1,
+            "unit": "px"
+           }
+          },
+          "border-color": {
+           "$$type": "global-color-variable",
+           "value": "e-gv-ed7865d"
+          },
+          "border-style": {
+           "$$type": "string",
+           "value": "solid"
+          },
+          "background": {
+           "$$type": "background",
+           "value": {
+            "color": {
+             "$$type": "global-color-variable",
+             "value": "e-gv-e1f6047"
+            }
+           }
+          },
+          "display": {
+           "$$type": "string",
+           "value": "flex"
+          },
+          "flex-direction": {
+           "$$type": "string",
+           "value": "column"
+          },
+          "flex": {
+           "$$type": "flex",
+           "value": {
+            "flexGrow": {
+             "$$type": "number",
+             "value": 1
+            },
+            "flexShrink": {
+             "$$type": "number",
+             "value": 1
+            },
+            "flexBasis": {
+             "$$type": "size",
+             "value": {
+              "size": 300,
+              "unit": "px"
+             }
+            }
+           }
+          }
+         },
+         "custom_css": null
+        }
+       ]
+      }
+     },
+     "editor_settings": {
+      "title": "mc-card-1"
+     },
+     "version": "0.0"
+    },
+    {
+     "id": "63123677",
+     "elType": "e-flexbox",
+     "settings": {
+      "classes": {
+       "$$type": "classes",
+       "value": [
+        "e-1c7115bd-88fa"
+       ]
+      }
+     },
+     "elements": [
+      {
+       "id": "56561246",
+       "elType": "e-flexbox",
+       "settings": {
+        "classes": {
+         "$$type": "classes",
+         "value": [
+          "e-3cb9ea71-8c2b"
+         ]
+        }
+       },
+       "elements": [
+        {
+         "id": "6ce994ed",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-773a7163-4a00"
+           ]
+          },
+          "svg": {
+           "$$type": "icon",
+           "value": {
+            "value": {
+             "$$type": "string",
+             "value": "fa-solid fa-location-dot"
+            },
+            "library": {
+             "$$type": "string",
+             "value": "fa-solid"
+            }
+           }
+          }
+         },
+         "elements": [],
+         "widgetType": "e-svg",
+         "styles": {
+          "e-773a7163-4a00": {
+           "id": "e-773a7163-4a00",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "width": {
+               "$$type": "size",
+               "value": {
+                "size": 32,
+                "unit": "px"
+               }
+              },
+              "height": {
+               "$$type": "size",
+               "value": {
+                "size": 32,
+                "unit": "px"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-77e2a20"
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-2-pin"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "2e2e77a",
+         "elType": "widget",
+         "settings": {
+          "image": {
+           "$$type": "image",
+           "value": {
+            "src": {
+             "$$type": "image-src",
+             "value": {
+              "id": {
+               "$$type": "image-attachment-id",
+               "value": 880
+              },
+              "url": null
+             }
+            }
+           }
+          },
+          "link": {
+           "$$type": "link",
+           "value": {
+            "isTargetBlank": null
+           }
+          }
+         },
+         "elements": [],
+         "widgetType": "e-image",
+         "editor_settings": {
+          "title": "mc-card-2-img"
+         },
+         "version": "0.0"
+        }
+       ],
+       "isInner": false,
+       "styles": {
+        "e-3cb9ea71-8c2b": {
+         "id": "e-3cb9ea71-8c2b",
+         "label": "local",
+         "type": "class",
+         "variants": [
+          {
+           "meta": {
+            "breakpoint": "desktop",
+            "state": null
+           },
+           "props": {
+            "width": {
+             "$$type": "size",
+             "value": {
+              "size": 100,
+              "unit": "%"
+             }
+            },
+            "aspect-ratio": {
+             "$$type": "string",
+             "value": "16/9"
+            },
+            "background": {
+             "$$type": "background",
+             "value": {
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-ed7865d"
+              }
+             }
+            },
+            "display": {
+             "$$type": "string",
+             "value": "flex"
+            },
+            "justify-content": {
+             "$$type": "string",
+             "value": "center"
+            },
+            "align-items": {
+             "$$type": "string",
+             "value": "center"
+            }
+           },
+           "custom_css": null
+          }
+         ]
+        }
+       },
+       "editor_settings": {
+        "title": "mc-card-2-image"
+       },
+       "version": "0.0"
+      },
+      {
+       "id": "11e7c9d8",
+       "elType": "e-flexbox",
+       "settings": {
+        "classes": {
+         "$$type": "classes",
+         "value": [
+          "e-3d61c878-12b6"
+         ]
+        }
+       },
+       "elements": [
+        {
+         "id": "49cf043c",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-6fb5c3c5-10d4"
+           ]
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "h3"
+          },
+          "title": {
+           "$$type": "escaped-html",
+           "value": "Kochi"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-heading",
+         "styles": {
+          "e-6fb5c3c5-10d4": {
+           "id": "e-6fb5c3c5-10d4",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-family": {
+               "$$type": "global-font-variable",
+               "value": "e-gv-3e4dfb1"
+              },
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 1.5,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-ca62bea"
+              },
+              "display": {
+               "$$type": "string",
+               "value": "block"
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-2-city"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "2facc7b7",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-565f2586-c06d"
+           ]
+          },
+          "paragraph": {
+           "$$type": "escaped-html",
+           "value": "A She Power Masterclass session bringing curated leadership mentorship to Kochi ahead of the 2027 summit."
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "p"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-paragraph",
+         "styles": {
+          "e-565f2586-c06d": {
+           "id": "e-565f2586-c06d",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 0.875,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-f307b36"
+              },
+              "line-height": {
+               "$$type": "size",
+               "value": {
+                "size": "1.5",
+                "unit": "custom"
+               }
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-2-info"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "3e7f506d",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-25cd22cb-b777"
+           ]
+          },
+          "paragraph": {
+           "$$type": "escaped-html",
+           "value": "Date &amp; Time: To be announced"
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "p"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-paragraph",
+         "styles": {
+          "e-25cd22cb-b777": {
+           "id": "e-25cd22cb-b777",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-family": {
+               "$$type": "global-font-variable",
+               "value": "e-gv-dbc468a"
+              },
+              "font-weight": {
+               "$$type": "string",
+               "value": "700"
+              },
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 0.75,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-ca2d591"
+              },
+              "letter-spacing": {
+               "$$type": "size",
+               "value": {
+                "size": 0.12,
+                "unit": "em"
+               }
+              },
+              "text-transform": {
+               "$$type": "string",
+               "value": "uppercase"
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-2-datetime"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "df3af9",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-3562ff3c-69ea"
+           ]
+          },
+          "text": {
+           "$$type": "escaped-html",
+           "value": "Register Now"
+          },
+          "link": {
+           "$$type": "link",
+           "value": {
+            "destination": {
+             "$$type": "dynamic",
+             "value": {
+              "name": "popup",
+              "group": "action",
+              "settings": {
+               "action": {
+                "$$type": "string",
+                "value": "open"
+               },
+               "popup": {
+                "$$type": "query",
+                "value": {
+                 "id": {
+                  "$$type": "number",
+                  "value": 287
+                 },
+                 "label": {
+                  "$$type": "string",
+                  "value": "Masterclass Register - Kochi"
+                 }
+                }
+               },
+               "do_not_show_again": {
+                "$$type": "boolean",
+                "value": false
+               }
+              }
+             }
+            },
+            "tag": {
+             "$$type": "string",
+             "value": "a"
+            }
+           }
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "a"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-button",
+         "styles": {
+          "e-3562ff3c-69ea": {
+           "id": "e-3562ff3c-69ea",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": "hover"
+             },
+             "props": {
+              "background": {
+               "$$type": "background",
+               "value": {
+                "color": {
+                 "$$type": "global-color-variable",
+                 "value": "e-gv-ca2d591"
+                }
+               }
+              }
+             },
+             "custom_css": null
+            },
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-family": {
+               "$$type": "global-font-variable",
+               "value": "e-gv-dbc468a"
+              },
+              "font-weight": {
+               "$$type": "string",
+               "value": "600"
+              },
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 0.75,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-77e2a20"
+              },
+              "letter-spacing": {
+               "$$type": "size",
+               "value": {
+                "size": 0.16,
+                "unit": "em"
+               }
+              },
+              "text-align": {
+               "$$type": "string",
+               "value": "center"
+              },
+              "text-transform": {
+               "$$type": "string",
+               "value": "uppercase"
+              },
+              "padding": {
+               "$$type": "dimensions",
+               "value": {
+                "block-start": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 0.85,
+                  "unit": "rem"
+                 }
+                },
+                "block-end": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 0.85,
+                  "unit": "rem"
+                 }
+                },
+                "inline-start": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 1.5,
+                  "unit": "rem"
+                 }
+                },
+                "inline-end": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 1.5,
+                  "unit": "rem"
+                 }
+                }
+               }
+              },
+              "margin": {
+               "$$type": "dimensions",
+               "value": {
+                "block-start": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 0.5,
+                  "unit": "rem"
+                 }
+                }
+               }
+              },
+              "border-radius": {
+               "$$type": "size",
+               "value": {
+                "size": 0,
+                "unit": "px"
+               }
+              },
+              "background": {
+               "$$type": "background",
+               "value": {
+                "color": {
+                 "$$type": "global-color-variable",
+                 "value": "e-gv-ca62bea"
+                }
+               }
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-2-btn"
+         },
+         "version": "0.0"
+        }
+       ],
+       "isInner": false,
+       "styles": {
+        "e-3d61c878-12b6": {
+         "id": "e-3d61c878-12b6",
+         "label": "local",
+         "type": "class",
+         "variants": [
+          {
+           "meta": {
+            "breakpoint": "desktop",
+            "state": null
+           },
+           "props": {
+            "padding": {
+             "$$type": "size",
+             "value": {
+              "size": 1.75,
+              "unit": "rem"
+             }
+            },
+            "display": {
+             "$$type": "string",
+             "value": "flex"
+            },
+            "flex-direction": {
+             "$$type": "string",
+             "value": "column"
+            },
+            "gap": {
+             "$$type": "size",
+             "value": {
+              "size": 0.6,
+              "unit": "rem"
+             }
+            }
+           },
+           "custom_css": null
+          }
+         ]
+        }
+       },
+       "editor_settings": {
+        "title": "mc-card-2-body"
+       },
+       "version": "0.0"
+      }
+     ],
+     "isInner": false,
+     "styles": {
+      "e-1c7115bd-88fa": {
+       "id": "e-1c7115bd-88fa",
+       "label": "local",
+       "type": "class",
+       "variants": [
+        {
+         "meta": {
+          "breakpoint": "desktop",
+          "state": null
+         },
+         "props": {
+          "border-width": {
+           "$$type": "size",
+           "value": {
+            "size": 1,
+            "unit": "px"
+           }
+          },
+          "border-color": {
+           "$$type": "global-color-variable",
+           "value": "e-gv-ed7865d"
+          },
+          "border-style": {
+           "$$type": "string",
+           "value": "solid"
+          },
+          "background": {
+           "$$type": "background",
+           "value": {
+            "color": {
+             "$$type": "global-color-variable",
+             "value": "e-gv-e1f6047"
+            }
+           }
+          },
+          "display": {
+           "$$type": "string",
+           "value": "flex"
+          },
+          "flex-direction": {
+           "$$type": "string",
+           "value": "column"
+          },
+          "flex": {
+           "$$type": "flex",
+           "value": {
+            "flexGrow": {
+             "$$type": "number",
+             "value": 1
+            },
+            "flexShrink": {
+             "$$type": "number",
+             "value": 1
+            },
+            "flexBasis": {
+             "$$type": "size",
+             "value": {
+              "size": 300,
+              "unit": "px"
+             }
+            }
+           }
+          }
+         },
+         "custom_css": null
+        }
+       ]
+      }
+     },
+     "editor_settings": {
+      "title": "mc-card-2"
+     },
+     "version": "0.0"
+    },
+    {
+     "id": "17a8ec01",
+     "elType": "e-flexbox",
+     "settings": {
+      "classes": {
+       "$$type": "classes",
+       "value": [
+        "e-3f4152a1-1ee8"
+       ]
+      }
+     },
+     "elements": [
+      {
+       "id": "3b4f4ea9",
+       "elType": "e-flexbox",
+       "settings": {
+        "classes": {
+         "$$type": "classes",
+         "value": [
+          "e-4b5e568a-d42a"
+         ]
+        }
+       },
+       "elements": [
+        {
+         "id": "55ee0f2b",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-4e46f999-bfa9"
+           ]
+          },
+          "svg": {
+           "$$type": "icon",
+           "value": {
+            "value": {
+             "$$type": "string",
+             "value": "fa-solid fa-location-dot"
+            },
+            "library": {
+             "$$type": "string",
+             "value": "fa-solid"
+            }
+           }
+          }
+         },
+         "elements": [],
+         "widgetType": "e-svg",
+         "styles": {
+          "e-4e46f999-bfa9": {
+           "id": "e-4e46f999-bfa9",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "width": {
+               "$$type": "size",
+               "value": {
+                "size": 32,
+                "unit": "px"
+               }
+              },
+              "height": {
+               "$$type": "size",
+               "value": {
+                "size": 32,
+                "unit": "px"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-77e2a20"
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-3-pin"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "5f365fb",
+         "elType": "widget",
+         "settings": {
+          "image": {
+           "$$type": "image",
+           "value": {
+            "src": {
+             "$$type": "image-src",
+             "value": {
+              "id": {
+               "$$type": "image-attachment-id",
+               "value": 881
+              },
+              "url": null
+             }
+            }
+           }
+          },
+          "link": {
+           "$$type": "link",
+           "value": {
+            "isTargetBlank": null
+           }
+          }
+         },
+         "elements": [],
+         "widgetType": "e-image",
+         "editor_settings": {
+          "title": "mc-card-3-img"
+         },
+         "version": "0.0"
+        }
+       ],
+       "isInner": false,
+       "styles": {
+        "e-4b5e568a-d42a": {
+         "id": "e-4b5e568a-d42a",
+         "label": "local",
+         "type": "class",
+         "variants": [
+          {
+           "meta": {
+            "breakpoint": "desktop",
+            "state": null
+           },
+           "props": {
+            "width": {
+             "$$type": "size",
+             "value": {
+              "size": 100,
+              "unit": "%"
+             }
+            },
+            "aspect-ratio": {
+             "$$type": "string",
+             "value": "16/9"
+            },
+            "background": {
+             "$$type": "background",
+             "value": {
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-ed7865d"
+              }
+             }
+            },
+            "display": {
+             "$$type": "string",
+             "value": "flex"
+            },
+            "justify-content": {
+             "$$type": "string",
+             "value": "center"
+            },
+            "align-items": {
+             "$$type": "string",
+             "value": "center"
+            }
+           },
+           "custom_css": null
+          }
+         ]
+        }
+       },
+       "editor_settings": {
+        "title": "mc-card-3-image"
+       },
+       "version": "0.0"
+      },
+      {
+       "id": "8af1853",
+       "elType": "e-flexbox",
+       "settings": {
+        "classes": {
+         "$$type": "classes",
+         "value": [
+          "e-39e0cdfd-158b"
+         ]
+        }
+       },
+       "elements": [
+        {
+         "id": "4cf82519",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-77195b26-d556"
+           ]
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "h3"
+          },
+          "title": {
+           "$$type": "escaped-html",
+           "value": "Calicut"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-heading",
+         "styles": {
+          "e-77195b26-d556": {
+           "id": "e-77195b26-d556",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-family": {
+               "$$type": "global-font-variable",
+               "value": "e-gv-3e4dfb1"
+              },
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 1.5,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-ca62bea"
+              },
+              "display": {
+               "$$type": "string",
+               "value": "block"
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-3-city"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "314d1d9b",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-7bbbff47-f45e"
+           ]
+          },
+          "paragraph": {
+           "$$type": "escaped-html",
+           "value": "A She Power Masterclass session bringing curated leadership mentorship to Calicut ahead of the 2027 summit."
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "p"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-paragraph",
+         "styles": {
+          "e-7bbbff47-f45e": {
+           "id": "e-7bbbff47-f45e",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 0.875,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-f307b36"
+              },
+              "line-height": {
+               "$$type": "size",
+               "value": {
+                "size": "1.5",
+                "unit": "custom"
+               }
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-3-info"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "9df49f4",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-48176b7c-d1e1"
+           ]
+          },
+          "paragraph": {
+           "$$type": "escaped-html",
+           "value": "Date &amp; Time: To be announced"
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "p"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-paragraph",
+         "styles": {
+          "e-48176b7c-d1e1": {
+           "id": "e-48176b7c-d1e1",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-family": {
+               "$$type": "global-font-variable",
+               "value": "e-gv-dbc468a"
+              },
+              "font-weight": {
+               "$$type": "string",
+               "value": "700"
+              },
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 0.75,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-ca2d591"
+              },
+              "letter-spacing": {
+               "$$type": "size",
+               "value": {
+                "size": 0.12,
+                "unit": "em"
+               }
+              },
+              "text-transform": {
+               "$$type": "string",
+               "value": "uppercase"
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-3-datetime"
+         },
+         "version": "0.0"
+        },
+        {
+         "id": "38155b5",
+         "elType": "widget",
+         "settings": {
+          "classes": {
+           "$$type": "classes",
+           "value": [
+            "e-1da1413-4baa"
+           ]
+          },
+          "text": {
+           "$$type": "escaped-html",
+           "value": "Register Now"
+          },
+          "link": {
+           "$$type": "link",
+           "value": {
+            "destination": {
+             "$$type": "dynamic",
+             "value": {
+              "name": "popup",
+              "group": "action",
+              "settings": {
+               "action": {
+                "$$type": "string",
+                "value": "open"
+               },
+               "popup": {
+                "$$type": "query",
+                "value": {
+                 "id": {
+                  "$$type": "number",
+                  "value": 288
+                 },
+                 "label": {
+                  "$$type": "string",
+                  "value": "Masterclass Register - Calicut"
+                 }
+                }
+               },
+               "do_not_show_again": {
+                "$$type": "boolean",
+                "value": false
+               }
+              }
+             }
+            },
+            "tag": {
+             "$$type": "string",
+             "value": "a"
+            }
+           }
+          },
+          "tag": {
+           "$$type": "string",
+           "value": "a"
+          }
+         },
+         "elements": [],
+         "widgetType": "e-button",
+         "styles": {
+          "e-1da1413-4baa": {
+           "id": "e-1da1413-4baa",
+           "label": "local",
+           "type": "class",
+           "variants": [
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": "hover"
+             },
+             "props": {
+              "background": {
+               "$$type": "background",
+               "value": {
+                "color": {
+                 "$$type": "global-color-variable",
+                 "value": "e-gv-ca2d591"
+                }
+               }
+              }
+             },
+             "custom_css": null
+            },
+            {
+             "meta": {
+              "breakpoint": "desktop",
+              "state": null
+             },
+             "props": {
+              "font-family": {
+               "$$type": "global-font-variable",
+               "value": "e-gv-dbc468a"
+              },
+              "font-weight": {
+               "$$type": "string",
+               "value": "600"
+              },
+              "font-size": {
+               "$$type": "size",
+               "value": {
+                "size": 0.75,
+                "unit": "rem"
+               }
+              },
+              "color": {
+               "$$type": "global-color-variable",
+               "value": "e-gv-77e2a20"
+              },
+              "letter-spacing": {
+               "$$type": "size",
+               "value": {
+                "size": 0.16,
+                "unit": "em"
+               }
+              },
+              "text-align": {
+               "$$type": "string",
+               "value": "center"
+              },
+              "text-transform": {
+               "$$type": "string",
+               "value": "uppercase"
+              },
+              "padding": {
+               "$$type": "dimensions",
+               "value": {
+                "block-start": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 0.85,
+                  "unit": "rem"
+                 }
+                },
+                "block-end": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 0.85,
+                  "unit": "rem"
+                 }
+                },
+                "inline-start": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 1.5,
+                  "unit": "rem"
+                 }
+                },
+                "inline-end": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 1.5,
+                  "unit": "rem"
+                 }
+                }
+               }
+              },
+              "margin": {
+               "$$type": "dimensions",
+               "value": {
+                "block-start": {
+                 "$$type": "size",
+                 "value": {
+                  "size": 0.5,
+                  "unit": "rem"
+                 }
+                }
+               }
+              },
+              "border-radius": {
+               "$$type": "size",
+               "value": {
+                "size": 0,
+                "unit": "px"
+               }
+              },
+              "background": {
+               "$$type": "background",
+               "value": {
+                "color": {
+                 "$$type": "global-color-variable",
+                 "value": "e-gv-ca62bea"
+                }
+               }
+              }
+             },
+             "custom_css": null
+            }
+           ]
+          }
+         },
+         "editor_settings": {
+          "title": "mc-card-3-btn"
+         },
+         "version": "0.0"
+        }
+       ],
+       "isInner": false,
+       "styles": {
+        "e-39e0cdfd-158b": {
+         "id": "e-39e0cdfd-158b",
+         "label": "local",
+         "type": "class",
+         "variants": [
+          {
+           "meta": {
+            "breakpoint": "desktop",
+            "state": null
+           },
+           "props": {
+            "padding": {
+             "$$type": "size",
+             "value": {
+              "size": 1.75,
+              "unit": "rem"
+             }
+            },
+            "display": {
+             "$$type": "string",
+             "value": "flex"
+            },
+            "flex-direction": {
+             "$$type": "string",
+             "value": "column"
+            },
+            "gap": {
+             "$$type": "size",
+             "value": {
+              "size": 0.6,
+              "unit": "rem"
+             }
+            }
+           },
+           "custom_css": null
+          }
+         ]
+        }
+       },
+       "editor_settings": {
+        "title": "mc-card-3-body"
+       },
+       "version": "0.0"
+      }
+     ],
+     "isInner": false,
+     "styles": {
+      "e-3f4152a1-1ee8": {
+       "id": "e-3f4152a1-1ee8",
+       "label": "local",
+       "type": "class",
+       "variants": [
+        {
+         "meta": {
+          "breakpoint": "desktop",
+          "state": null
+         },
+         "props": {
+          "border-width": {
+           "$$type": "size",
+           "value": {
+            "size": 1,
+            "unit": "px"
+           }
+          },
+          "border-color": {
+           "$$type": "global-color-variable",
+           "value": "e-gv-ed7865d"
+          },
+          "border-style": {
+           "$$type": "string",
+           "value": "solid"
+          },
+          "background": {
+           "$$type": "background",
+           "value": {
+            "color": {
+             "$$type": "global-color-variable",
+             "value": "e-gv-e1f6047"
+            }
+           }
+          },
+          "display": {
+           "$$type": "string",
+           "value": "flex"
+          },
+          "flex-direction": {
+           "$$type": "string",
+           "value": "column"
+          },
+          "flex": {
+           "$$type": "flex",
+           "value": {
+            "flexGrow": {
+             "$$type": "number",
+             "value": 1
+            },
+            "flexShrink": {
+             "$$type": "number",
+             "value": 1
+            },
+            "flexBasis": {
+             "$$type": "size",
+             "value": {
+              "size": 300,
+              "unit": "px"
+             }
+            }
+           }
+          }
+         },
+         "custom_css": null
+        }
+       ]
+      }
+     },
+     "editor_settings": {
+      "title": "mc-card-3"
+     },
+     "version": "0.0"
+    }
+   ],
+   "isInner": false,
+   "styles": {
+    "e-3fac577c-2a17": {
+     "id": "e-3fac577c-2a17",
+     "label": "local",
+     "type": "class",
+     "variants": [
+      {
+       "meta": {
+        "breakpoint": "mobile",
+        "state": null
+       },
+       "props": {
+        "flex-direction": {
+         "$$type": "string",
+         "value": "column"
+        }
+       },
+       "custom_css": null
+      },
+      {
+       "meta": {
+        "breakpoint": "desktop",
+        "state": null
+       },
+       "props": {
+        "display": {
+         "$$type": "string",
+         "value": "flex"
+        },
+        "flex-direction": {
+         "$$type": "string",
+         "value": "row"
+        },
+        "gap": {
+         "$$type": "size",
+         "value": {
+          "size": 2,
+          "unit": "rem"
+         }
+        },
+        "flex-wrap": {
+         "$$type": "string",
+         "value": "wrap"
+        }
+       },
+       "custom_css": null
+      }
+     ]
+    }
+   },
+   "editor_settings": {
+    "title": "mc-cards-row"
+   },
+   "version": "0.0"
+  }
+ ],
+ "isInner": false,
+ "styles": {
+  "e-52c92422-6834": {
+   "id": "e-52c92422-6834",
+   "label": "local",
+   "type": "class",
+   "variants": [
+    {
+     "meta": {
+      "breakpoint": "mobile",
+      "state": null
+     },
+     "props": {
+      "padding": {
+       "$$type": "dimensions",
+       "value": {
+        "block-start": {
+         "$$type": "size",
+         "value": {
+          "size": 3.5,
+          "unit": "rem"
+         }
+        },
+        "block-end": {
+         "$$type": "size",
+         "value": {
+          "size": 3.5,
+          "unit": "rem"
+         }
+        },
+        "inline-start": {
+         "$$type": "size",
+         "value": {
+          "size": 1.5,
+          "unit": "rem"
+         }
+        },
+        "inline-end": {
+         "$$type": "size",
+         "value": {
+          "size": 1.5,
+          "unit": "rem"
+         }
+        }
+       }
+      }
+     },
+     "custom_css": null
+    },
+    {
+     "meta": {
+      "breakpoint": "desktop",
+      "state": null
+     },
+     "props": {
+      "width": {
+       "$$type": "size",
+       "value": {
+        "size": 100,
+        "unit": "%"
+       }
+      },
+      "padding": {
+       "$$type": "dimensions",
+       "value": {
+        "block-start": {
+         "$$type": "size",
+         "value": {
+          "size": 6,
+          "unit": "rem"
+         }
+        },
+        "block-end": {
+         "$$type": "size",
+         "value": {
+          "size": 6,
+          "unit": "rem"
+         }
+        },
+        "inline-start": {
+         "$$type": "size",
+         "value": {
+          "size": 3,
+          "unit": "rem"
+         }
+        },
+        "inline-end": {
+         "$$type": "size",
+         "value": {
+          "size": 3,
+          "unit": "rem"
+         }
+        }
+       }
+      },
+      "background": {
+       "$$type": "background",
+       "value": {
+        "color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-77e2a20"
+        }
+       }
+      },
+      "display": {
+       "$$type": "string",
+       "value": "flex"
+      },
+      "flex-direction": {
+       "$$type": "string",
+       "value": "column"
+      },
+      "gap": {
+       "$$type": "size",
+       "value": {
+        "size": 3,
+        "unit": "rem"
+       }
+      }
+     },
+     "custom_css": null
+    }
+   ]
+  }
+ },
+ "editor_settings": {
+  "title": "04 Masterclasses"
+ },
+ "version": "0.0"
+}
