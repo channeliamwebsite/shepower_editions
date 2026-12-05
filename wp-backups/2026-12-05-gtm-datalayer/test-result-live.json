@@ -1,0 +1,509 @@
+[
+ {
+  "label": "desktop 1440",
+  "errs": [],
+  "ajaxCalls": [
+   "error",
+   "abort",
+   "success",
+   "success"
+  ],
+  "piiLeak": [],
+  "steps": {
+   "load": [],
+   "scroll x2": [
+    {
+     "event": "scroll_depth",
+     "page_location": "https://shepower.in/?",
+     "percent_scrolled": 25
+    },
+    {
+     "event": "scroll_depth",
+     "page_location": "https://shepower.in/?",
+     "percent_scrolled": 50
+    },
+    {
+     "event": "scroll_depth",
+     "page_location": "https://shepower.in/?",
+     "percent_scrolled": 75
+    },
+    {
+     "event": "scroll_depth",
+     "page_location": "https://shepower.in/?",
+     "percent_scrolled": 90
+    }
+   ],
+   "focus scrolled": [],
+   "focus hover track3 (twice)": [
+    {
+     "event": "focus_area_select",
+     "page_location": "https://shepower.in/?",
+     "focus_area": "Homemakers to Business Owners",
+     "interaction": "hover"
+    }
+   ],
+   "focus click track5": [
+    {
+     "event": "focus_area_select",
+     "page_location": "https://shepower.in/?",
+     "focus_area": "Women Startups",
+     "interaction": "click"
+    }
+   ],
+   "open track7": [
+    {
+     "event": "focus_area_select",
+     "page_location": "https://shepower.in/?",
+     "focus_area": "Food & Restaurant Businesses",
+     "interaction": "click"
+    }
+   ],
+   "track7 register click": [
+    {
+     "event": "registration_cta_click",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "popup_id": 69,
+     "focus_area": "Food & Restaurant Businesses",
+     "cta_text": "Register for this track",
+     "cta_location": "3e927bd9"
+    },
+    {
+     "event": "registration_popup_open",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    }
+   ],
+   "partner tab x2": [
+    {
+     "event": "registration_type_select",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "popup_id": 69,
+     "registration_category": "Partner"
+    }
+   ],
+   "delegate tab": [
+    {
+     "event": "registration_type_select",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "popup_id": 69,
+     "registration_category": "Delegate"
+    }
+   ],
+   "invalid submit (empty)": [],
+   "typing name": [
+    {
+     "event": "registration_form_start",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    }
+   ],
+   "fill rest": [],
+   "submit -> server error": [
+    {
+     "event": "registration_form_submit",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    },
+    {
+     "event": "registration_error",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses",
+     "error_type": "submission_failed"
+    }
+   ],
+   "submit -> network failure": [
+    {
+     "event": "registration_form_submit",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    },
+    {
+     "event": "registration_error",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses",
+     "error_type": "submission_failed"
+    }
+   ],
+   "submit -> success": [
+    {
+     "event": "registration_form_submit",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    },
+    {
+     "event": "registration_success",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    }
+   ],
+   "masterclass card 2 click": [
+    {
+     "event": "registration_cta_click",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur",
+     "cta_text": "Register Now",
+     "cta_location": "4e527456"
+    },
+    {
+     "event": "registration_popup_open",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur"
+    },
+    {
+     "event": "masterclass_city_select",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur"
+    }
+   ],
+   "mc typing": [
+    {
+     "event": "registration_form_start",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "form_name": "She Power Masterclass - Kochi",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur"
+    }
+   ],
+   "mc submit -> success": [
+    {
+     "event": "registration_form_submit",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "form_name": "She Power Masterclass - Kochi",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur"
+    },
+    {
+     "event": "registration_success",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "form_name": "She Power Masterclass - Kochi",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur"
+    }
+   ],
+   "header CTA": [
+    {
+     "event": "registration_cta_click",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "popup_id": 69,
+     "cta_text": "Register Interest",
+     "cta_location": "header"
+    },
+    {
+     "event": "registration_popup_open",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "popup_id": 69,
+     "registration_category": "Delegate"
+    }
+   ],
+   "footer linkedin click": [
+    {
+     "event": "outbound_link_click",
+     "page_location": "https://shepower.in/?",
+     "link_url": "https://www.linkedin.com/showcase/she-power",
+     "link_domain": "www.linkedin.com"
+    }
+   ],
+   "whatsapp test link": [
+    {
+     "event": "whatsapp_click",
+     "page_location": "https://shepower.in/?",
+     "link_url": "https://wa.me/910000000000",
+     "link_domain": "wa.me",
+     "link_text": "WA test"
+    }
+   ]
+  }
+ },
+ {
+  "label": "mobile 390",
+  "errs": [],
+  "ajaxCalls": [
+   "error",
+   "abort",
+   "success",
+   "success"
+  ],
+  "piiLeak": [],
+  "steps": {
+   "load": [],
+   "scroll x2": [
+    {
+     "event": "scroll_depth",
+     "page_location": "https://shepower.in/?",
+     "percent_scrolled": 25
+    },
+    {
+     "event": "scroll_depth",
+     "page_location": "https://shepower.in/?",
+     "percent_scrolled": 50
+    },
+    {
+     "event": "scroll_depth",
+     "page_location": "https://shepower.in/?",
+     "percent_scrolled": 75
+    },
+    {
+     "event": "scroll_depth",
+     "page_location": "https://shepower.in/?",
+     "percent_scrolled": 90
+    }
+   ],
+   "focus scrolled": [],
+   "focus click track5": [
+    {
+     "event": "focus_area_select",
+     "page_location": "https://shepower.in/?",
+     "focus_area": "Women Startups",
+     "interaction": "click"
+    }
+   ],
+   "open track7": [
+    {
+     "event": "focus_area_select",
+     "page_location": "https://shepower.in/?",
+     "focus_area": "Food & Restaurant Businesses",
+     "interaction": "click"
+    }
+   ],
+   "track7 register click": [
+    {
+     "event": "registration_cta_click",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "popup_id": 69,
+     "focus_area": "Food & Restaurant Businesses",
+     "cta_text": "Register for this track",
+     "cta_location": "3e927bd9"
+    },
+    {
+     "event": "registration_popup_open",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    }
+   ],
+   "partner tab x2": [
+    {
+     "event": "registration_type_select",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "popup_id": 69,
+     "registration_category": "Partner"
+    }
+   ],
+   "delegate tab": [
+    {
+     "event": "registration_type_select",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "popup_id": 69,
+     "registration_category": "Delegate"
+    }
+   ],
+   "invalid submit (empty)": [],
+   "typing name": [
+    {
+     "event": "registration_form_start",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    }
+   ],
+   "fill rest": [],
+   "submit -> server error": [
+    {
+     "event": "registration_form_submit",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    },
+    {
+     "event": "registration_error",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses",
+     "error_type": "submission_failed"
+    }
+   ],
+   "submit -> network failure": [
+    {
+     "event": "registration_form_submit",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    },
+    {
+     "event": "registration_error",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses",
+     "error_type": "submission_failed"
+    }
+   ],
+   "submit -> success": [
+    {
+     "event": "registration_form_submit",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    },
+    {
+     "event": "registration_success",
+     "page_location": "https://shepower.in/?",
+     "form_type": "summit_registration",
+     "form_name": "She Power 2027 - Delegate Registration",
+     "popup_id": 69,
+     "registration_category": "Delegate",
+     "focus_area": "Food & Restaurant Businesses"
+    }
+   ],
+   "masterclass card 2 click": [
+    {
+     "event": "registration_cta_click",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur",
+     "cta_text": "Register Now",
+     "cta_location": "4e527456"
+    },
+    {
+     "event": "registration_popup_open",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur"
+    },
+    {
+     "event": "masterclass_city_select",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur"
+    }
+   ],
+   "mc typing": [
+    {
+     "event": "registration_form_start",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "form_name": "She Power Masterclass - Kochi",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur"
+    }
+   ],
+   "mc submit -> success": [
+    {
+     "event": "registration_form_submit",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "form_name": "She Power Masterclass - Kochi",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur"
+    },
+    {
+     "event": "registration_success",
+     "page_location": "https://shepower.in/?",
+     "form_type": "masterclass_registration",
+     "form_name": "She Power Masterclass - Kochi",
+     "popup_id": 287,
+     "registration_category": "Masterclass",
+     "masterclass_city": "Thrissur"
+    }
+   ],
+   "footer linkedin click": [
+    {
+     "event": "outbound_link_click",
+     "page_location": "https://shepower.in/?",
+     "link_url": "https://www.linkedin.com/showcase/she-power",
+     "link_domain": "www.linkedin.com"
+    }
+   ],
+   "whatsapp test link": [
+    {
+     "event": "whatsapp_click",
+     "page_location": "https://shepower.in/?",
+     "link_url": "https://wa.me/910000000000",
+     "link_domain": "wa.me",
+     "link_text": "WA test"
+    }
+   ]
+  }
+ }
+]
