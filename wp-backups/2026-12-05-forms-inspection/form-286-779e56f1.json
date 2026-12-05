@@ -1,0 +1,1081 @@
+{
+ "id": "779e56f1",
+ "elType": "e-form",
+ "settings": {
+  "classes": {
+   "$$type": "classes",
+   "value": [
+    "e-2f91e862-3ba9"
+   ]
+  },
+  "form-name": {
+   "$$type": "string",
+   "value": "She Power Masterclass - Trivandrum"
+  },
+  "actions-after-submit": {
+   "$$type": "string-array",
+   "value": [
+    {
+     "$$type": "string",
+     "value": "collect-submissions"
+    }
+   ]
+  }
+ },
+ "elements": [
+  {
+   "id": "66c913dd",
+   "elType": "widget",
+   "settings": {
+    "tag": {
+     "$$type": "string",
+     "value": "label"
+    },
+    "classes": {
+     "$$type": "classes",
+     "value": [
+      "e-49db6f14-8192"
+     ]
+    },
+    "text": {
+     "$$type": "escaped-html",
+     "value": "Full Name *"
+    },
+    "input-id": {
+     "$$type": "string",
+     "value": "m-name-input"
+    }
+   },
+   "elements": [],
+   "widgetType": "e-form-label",
+   "styles": {
+    "e-49db6f14-8192": {
+     "id": "e-49db6f14-8192",
+     "label": "local",
+     "type": "class",
+     "variants": [
+      {
+       "meta": {
+        "breakpoint": "desktop",
+        "state": null
+       },
+       "props": {
+        "font-family": {
+         "$$type": "global-font-variable",
+         "value": "e-gv-dbc468a"
+        },
+        "font-weight": {
+         "$$type": "string",
+         "value": "700"
+        },
+        "font-size": {
+         "$$type": "size",
+         "value": {
+          "size": 0.7,
+          "unit": "rem"
+         }
+        },
+        "color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-ca2d591"
+        },
+        "letter-spacing": {
+         "$$type": "size",
+         "value": {
+          "size": 0.12,
+          "unit": "em"
+         }
+        },
+        "text-transform": {
+         "$$type": "string",
+         "value": "uppercase"
+        }
+       },
+       "custom_css": null
+      }
+     ]
+    }
+   },
+   "editor_settings": {
+    "title": "m-name-label"
+   },
+   "version": "0.0"
+  },
+  {
+   "id": "41521f2b",
+   "elType": "widget",
+   "settings": {
+    "classes": {
+     "$$type": "classes",
+     "value": [
+      "e-8023259-5571"
+     ]
+    },
+    "placeholder": {
+     "$$type": "string",
+     "value": "Your full name"
+    },
+    "type": {
+     "$$type": "string",
+     "value": "text"
+    },
+    "required": {
+     "$$type": "boolean",
+     "value": true
+    },
+    "_cssid": {
+     "$$type": "string",
+     "value": "m-name-input"
+    },
+    "webmcp-param-description": {
+     "$$type": "string",
+     "value": "Full name of the registrant"
+    }
+   },
+   "elements": [],
+   "widgetType": "e-form-input",
+   "styles": {
+    "e-8023259-5571": {
+     "id": "e-8023259-5571",
+     "label": "local",
+     "type": "class",
+     "variants": [
+      {
+       "meta": {
+        "breakpoint": "desktop",
+        "state": null
+       },
+       "props": {
+        "width": {
+         "$$type": "size",
+         "value": {
+          "size": 100,
+          "unit": "%"
+         }
+        },
+        "font-family": {
+         "$$type": "global-font-variable",
+         "value": "e-gv-dbc468a"
+        },
+        "font-size": {
+         "$$type": "size",
+         "value": {
+          "size": 0.875,
+          "unit": "rem"
+         }
+        },
+        "color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-ca62bea"
+        },
+        "padding": {
+         "$$type": "dimensions",
+         "value": {
+          "block-start": {
+           "$$type": "size",
+           "value": {
+            "size": 0.75,
+            "unit": "rem"
+           }
+          },
+          "block-end": {
+           "$$type": "size",
+           "value": {
+            "size": 0.75,
+            "unit": "rem"
+           }
+          },
+          "inline-start": {
+           "$$type": "size",
+           "value": {
+            "size": 1,
+            "unit": "rem"
+           }
+          },
+          "inline-end": {
+           "$$type": "size",
+           "value": {
+            "size": 1,
+            "unit": "rem"
+           }
+          }
+         }
+        },
+        "border-width": {
+         "$$type": "size",
+         "value": {
+          "size": 1,
+          "unit": "px"
+         }
+        },
+        "border-color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-ed7865d"
+        },
+        "border-style": {
+         "$$type": "string",
+         "value": "solid"
+        },
+        "background": {
+         "$$type": "background",
+         "value": {
+          "color": {
+           "$$type": "global-color-variable",
+           "value": "e-gv-77e2a20"
+          }
+         }
+        }
+       },
+       "custom_css": null
+      }
+     ]
+    }
+   },
+   "editor_settings": {
+    "title": "m-name-input"
+   },
+   "version": "0.0"
+  },
+  {
+   "id": "252fe179",
+   "elType": "widget",
+   "settings": {
+    "tag": {
+     "$$type": "string",
+     "value": "label"
+    },
+    "classes": {
+     "$$type": "classes",
+     "value": [
+      "e-3177ddb4-aa1b"
+     ]
+    },
+    "text": {
+     "$$type": "escaped-html",
+     "value": "Mobile Number *"
+    },
+    "input-id": {
+     "$$type": "string",
+     "value": "m-phone-input"
+    }
+   },
+   "elements": [],
+   "widgetType": "e-form-label",
+   "styles": {
+    "e-3177ddb4-aa1b": {
+     "id": "e-3177ddb4-aa1b",
+     "label": "local",
+     "type": "class",
+     "variants": [
+      {
+       "meta": {
+        "breakpoint": "desktop",
+        "state": null
+       },
+       "props": {
+        "font-family": {
+         "$$type": "global-font-variable",
+         "value": "e-gv-dbc468a"
+        },
+        "font-weight": {
+         "$$type": "string",
+         "value": "700"
+        },
+        "font-size": {
+         "$$type": "size",
+         "value": {
+          "size": 0.7,
+          "unit": "rem"
+         }
+        },
+        "color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-ca2d591"
+        },
+        "letter-spacing": {
+         "$$type": "size",
+         "value": {
+          "size": 0.12,
+          "unit": "em"
+         }
+        },
+        "text-transform": {
+         "$$type": "string",
+         "value": "uppercase"
+        }
+       },
+       "custom_css": null
+      }
+     ]
+    }
+   },
+   "editor_settings": {
+    "title": "m-phone-label"
+   },
+   "version": "0.0"
+  },
+  {
+   "id": "5159ea61",
+   "elType": "widget",
+   "settings": {
+    "classes": {
+     "$$type": "classes",
+     "value": [
+      "e-1d990508-5736"
+     ]
+    },
+    "placeholder": {
+     "$$type": "string",
+     "value": "+91 98470 00000"
+    },
+    "type": {
+     "$$type": "string",
+     "value": "tel"
+    },
+    "required": {
+     "$$type": "boolean",
+     "value": true
+    },
+    "_cssid": {
+     "$$type": "string",
+     "value": "m-phone-input"
+    },
+    "webmcp-param-description": {
+     "$$type": "string",
+     "value": "Mobile number with country code"
+    }
+   },
+   "elements": [],
+   "widgetType": "e-form-input",
+   "styles": {
+    "e-1d990508-5736": {
+     "id": "e-1d990508-5736",
+     "label": "local",
+     "type": "class",
+     "variants": [
+      {
+       "meta": {
+        "breakpoint": "desktop",
+        "state": null
+       },
+       "props": {
+        "width": {
+         "$$type": "size",
+         "value": {
+          "size": 100,
+          "unit": "%"
+         }
+        },
+        "font-family": {
+         "$$type": "global-font-variable",
+         "value": "e-gv-dbc468a"
+        },
+        "font-size": {
+         "$$type": "size",
+         "value": {
+          "size": 0.875,
+          "unit": "rem"
+         }
+        },
+        "color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-ca62bea"
+        },
+        "padding": {
+         "$$type": "dimensions",
+         "value": {
+          "block-start": {
+           "$$type": "size",
+           "value": {
+            "size": 0.75,
+            "unit": "rem"
+           }
+          },
+          "block-end": {
+           "$$type": "size",
+           "value": {
+            "size": 0.75,
+            "unit": "rem"
+           }
+          },
+          "inline-start": {
+           "$$type": "size",
+           "value": {
+            "size": 1,
+            "unit": "rem"
+           }
+          },
+          "inline-end": {
+           "$$type": "size",
+           "value": {
+            "size": 1,
+            "unit": "rem"
+           }
+          }
+         }
+        },
+        "border-width": {
+         "$$type": "size",
+         "value": {
+          "size": 1,
+          "unit": "px"
+         }
+        },
+        "border-color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-ed7865d"
+        },
+        "border-style": {
+         "$$type": "string",
+         "value": "solid"
+        },
+        "background": {
+         "$$type": "background",
+         "value": {
+          "color": {
+           "$$type": "global-color-variable",
+           "value": "e-gv-77e2a20"
+          }
+         }
+        }
+       },
+       "custom_css": null
+      }
+     ]
+    }
+   },
+   "editor_settings": {
+    "title": "m-phone-input"
+   },
+   "version": "0.0"
+  },
+  {
+   "id": "3660bc08",
+   "elType": "widget",
+   "settings": {
+    "tag": {
+     "$$type": "string",
+     "value": "label"
+    },
+    "classes": {
+     "$$type": "classes",
+     "value": [
+      "e-465e82a-a887"
+     ]
+    },
+    "text": {
+     "$$type": "escaped-html",
+     "value": "Email Address *"
+    },
+    "input-id": {
+     "$$type": "string",
+     "value": "m-email-input"
+    }
+   },
+   "elements": [],
+   "widgetType": "e-form-label",
+   "styles": {
+    "e-465e82a-a887": {
+     "id": "e-465e82a-a887",
+     "label": "local",
+     "type": "class",
+     "variants": [
+      {
+       "meta": {
+        "breakpoint": "desktop",
+        "state": null
+       },
+       "props": {
+        "font-family": {
+         "$$type": "global-font-variable",
+         "value": "e-gv-dbc468a"
+        },
+        "font-weight": {
+         "$$type": "string",
+         "value": "700"
+        },
+        "font-size": {
+         "$$type": "size",
+         "value": {
+          "size": 0.7,
+          "unit": "rem"
+         }
+        },
+        "color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-ca2d591"
+        },
+        "letter-spacing": {
+         "$$type": "size",
+         "value": {
+          "size": 0.12,
+          "unit": "em"
+         }
+        },
+        "text-transform": {
+         "$$type": "string",
+         "value": "uppercase"
+        }
+       },
+       "custom_css": null
+      }
+     ]
+    }
+   },
+   "editor_settings": {
+    "title": "m-email-label"
+   },
+   "version": "0.0"
+  },
+  {
+   "id": "a2d5b55",
+   "elType": "widget",
+   "settings": {
+    "classes": {
+     "$$type": "classes",
+     "value": [
+      "e-46de7b51-229a"
+     ]
+    },
+    "placeholder": {
+     "$$type": "string",
+     "value": "you@email.com"
+    },
+    "type": {
+     "$$type": "string",
+     "value": "email"
+    },
+    "required": {
+     "$$type": "boolean",
+     "value": true
+    },
+    "_cssid": {
+     "$$type": "string",
+     "value": "m-email-input"
+    },
+    "webmcp-param-description": {
+     "$$type": "string",
+     "value": "A valid email address"
+    }
+   },
+   "elements": [],
+   "widgetType": "e-form-input",
+   "styles": {
+    "e-46de7b51-229a": {
+     "id": "e-46de7b51-229a",
+     "label": "local",
+     "type": "class",
+     "variants": [
+      {
+       "meta": {
+        "breakpoint": "desktop",
+        "state": null
+       },
+       "props": {
+        "width": {
+         "$$type": "size",
+         "value": {
+          "size": 100,
+          "unit": "%"
+         }
+        },
+        "font-family": {
+         "$$type": "global-font-variable",
+         "value": "e-gv-dbc468a"
+        },
+        "font-size": {
+         "$$type": "size",
+         "value": {
+          "size": 0.875,
+          "unit": "rem"
+         }
+        },
+        "color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-ca62bea"
+        },
+        "padding": {
+         "$$type": "dimensions",
+         "value": {
+          "block-start": {
+           "$$type": "size",
+           "value": {
+            "size": 0.75,
+            "unit": "rem"
+           }
+          },
+          "block-end": {
+           "$$type": "size",
+           "value": {
+            "size": 0.75,
+            "unit": "rem"
+           }
+          },
+          "inline-start": {
+           "$$type": "size",
+           "value": {
+            "size": 1,
+            "unit": "rem"
+           }
+          },
+          "inline-end": {
+           "$$type": "size",
+           "value": {
+            "size": 1,
+            "unit": "rem"
+           }
+          }
+         }
+        },
+        "border-width": {
+         "$$type": "size",
+         "value": {
+          "size": 1,
+          "unit": "px"
+         }
+        },
+        "border-color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-ed7865d"
+        },
+        "border-style": {
+         "$$type": "string",
+         "value": "solid"
+        },
+        "background": {
+         "$$type": "background",
+         "value": {
+          "color": {
+           "$$type": "global-color-variable",
+           "value": "e-gv-77e2a20"
+          }
+         }
+        }
+       },
+       "custom_css": null
+      }
+     ]
+    }
+   },
+   "editor_settings": {
+    "title": "m-email-input"
+   },
+   "version": "0.0"
+  },
+  {
+   "id": "76289653",
+   "elType": "widget",
+   "settings": {
+    "label": {
+     "$$type": "string",
+     "value": "Location"
+    },
+    "value": {
+     "$$type": "string",
+     "value": "Trivandrum"
+    },
+    "_cssid": {
+     "$$type": "string",
+     "value": "m-location-hidden"
+    }
+   },
+   "elements": [],
+   "widgetType": "e-form-hidden",
+   "editor_settings": {
+    "title": "m-location-hidden"
+   },
+   "version": "0.0"
+  },
+  {
+   "id": "44524d16",
+   "elType": "widget",
+   "settings": {
+    "classes": {
+     "$$type": "classes",
+     "value": [
+      "e-366920fd-5885"
+     ]
+    },
+    "text": {
+     "$$type": "escaped-html",
+     "value": "Register Now"
+    }
+   },
+   "elements": [],
+   "widgetType": "e-form-submit-button",
+   "styles": {
+    "e-366920fd-5885": {
+     "id": "e-366920fd-5885",
+     "label": "local",
+     "type": "class",
+     "variants": [
+      {
+       "meta": {
+        "breakpoint": "desktop",
+        "state": "hover"
+       },
+       "props": {
+        "background": {
+         "$$type": "background",
+         "value": {
+          "color": {
+           "$$type": "global-color-variable",
+           "value": "e-gv-ca2d591"
+          }
+         }
+        }
+       },
+       "custom_css": null
+      },
+      {
+       "meta": {
+        "breakpoint": "desktop",
+        "state": null
+       },
+       "props": {
+        "font-family": {
+         "$$type": "global-font-variable",
+         "value": "e-gv-dbc468a"
+        },
+        "font-weight": {
+         "$$type": "string",
+         "value": "600"
+        },
+        "font-size": {
+         "$$type": "size",
+         "value": {
+          "size": 0.75,
+          "unit": "rem"
+         }
+        },
+        "color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-77e2a20"
+        },
+        "letter-spacing": {
+         "$$type": "size",
+         "value": {
+          "size": 0.16,
+          "unit": "em"
+         }
+        },
+        "text-transform": {
+         "$$type": "string",
+         "value": "uppercase"
+        },
+        "padding": {
+         "$$type": "dimensions",
+         "value": {
+          "block-start": {
+           "$$type": "size",
+           "value": {
+            "size": 0.9,
+            "unit": "rem"
+           }
+          },
+          "block-end": {
+           "$$type": "size",
+           "value": {
+            "size": 0.9,
+            "unit": "rem"
+           }
+          },
+          "inline-start": {
+           "$$type": "size",
+           "value": {
+            "size": 1.75,
+            "unit": "rem"
+           }
+          },
+          "inline-end": {
+           "$$type": "size",
+           "value": {
+            "size": 1.75,
+            "unit": "rem"
+           }
+          }
+         }
+        },
+        "margin": {
+         "$$type": "dimensions",
+         "value": {
+          "block-start": {
+           "$$type": "size",
+           "value": {
+            "size": 0.5,
+            "unit": "rem"
+           }
+          }
+         }
+        },
+        "border-radius": {
+         "$$type": "size",
+         "value": {
+          "size": 0,
+          "unit": "px"
+         }
+        },
+        "background": {
+         "$$type": "background",
+         "value": {
+          "color": {
+           "$$type": "global-color-variable",
+           "value": "e-gv-ca62bea"
+          }
+         }
+        }
+       },
+       "custom_css": null
+      }
+     ]
+    }
+   },
+   "editor_settings": {
+    "title": "m-submit"
+   },
+   "version": "0.0"
+  },
+  {
+   "id": "1716f4fd",
+   "elType": "e-form-success-message",
+   "settings": {
+    "classes": {
+     "$$type": "classes",
+     "value": [
+      "e-5fbd94c8-a805"
+     ]
+    }
+   },
+   "elements": [
+    {
+     "id": "445a1fb3",
+     "elType": "widget",
+     "settings": {
+      "classes": {
+       "$$type": "classes",
+       "value": [
+        "e-bbc258c-37dc"
+       ]
+      },
+      "paragraph": {
+       "$$type": "escaped-html",
+       "value": "Thank you. Your registration for the Trivandrum masterclass has been received \u2014 our team will share venue and schedule details shortly."
+      },
+      "tag": {
+       "$$type": "string",
+       "value": "p"
+      }
+     },
+     "elements": [],
+     "widgetType": "e-paragraph",
+     "styles": {
+      "e-bbc258c-37dc": {
+       "id": "e-bbc258c-37dc",
+       "label": "local",
+       "type": "class",
+       "variants": [
+        {
+         "meta": {
+          "breakpoint": "desktop",
+          "state": null
+         },
+         "props": {
+          "font-family": {
+           "$$type": "global-font-variable",
+           "value": "e-gv-dbc468a"
+          },
+          "font-size": {
+           "$$type": "size",
+           "value": {
+            "size": 0.875,
+            "unit": "rem"
+           }
+          },
+          "color": {
+           "$$type": "global-color-variable",
+           "value": "e-gv-ca62bea"
+          }
+         },
+         "custom_css": null
+        }
+       ]
+      }
+     },
+     "editor_settings": {
+      "title": "m-success-text"
+     },
+     "version": "0.0"
+    }
+   ],
+   "isInner": false,
+   "styles": {
+    "e-5fbd94c8-a805": {
+     "id": "e-5fbd94c8-a805",
+     "label": "local",
+     "type": "class",
+     "variants": [
+      {
+       "meta": {
+        "breakpoint": "desktop",
+        "state": null
+       },
+       "props": {
+        "padding": {
+         "$$type": "size",
+         "value": {
+          "size": 1,
+          "unit": "rem"
+         }
+        },
+        "border-width": {
+         "$$type": "size",
+         "value": {
+          "size": 1,
+          "unit": "px"
+         }
+        },
+        "border-color": {
+         "$$type": "global-color-variable",
+         "value": "e-gv-ed7865d"
+        },
+        "border-style": {
+         "$$type": "string",
+         "value": "solid"
+        },
+        "background": {
+         "$$type": "background",
+         "value": {
+          "color": {
+           "$$type": "global-color-variable",
+           "value": "e-gv-e1f6047"
+          }
+         }
+        }
+       },
+       "custom_css": null
+      }
+     ]
+    }
+   },
+   "editor_settings": {
+    "title": "m-success"
+   },
+   "version": "0.0"
+  },
+  {
+   "id": "28c24224",
+   "elType": "e-form-error-message",
+   "elements": [
+    {
+     "id": "111efc67",
+     "elType": "widget",
+     "settings": {
+      "classes": {
+       "$$type": "classes",
+       "value": [
+        "e-413d5e5e-1897"
+       ]
+      },
+      "paragraph": {
+       "$$type": "escaped-html",
+       "value": "Something went wrong submitting your registration. Please try again."
+      },
+      "tag": {
+       "$$type": "string",
+       "value": "p"
+      }
+     },
+     "elements": [],
+     "widgetType": "e-paragraph",
+     "styles": {
+      "e-413d5e5e-1897": {
+       "id": "e-413d5e5e-1897",
+       "label": "local",
+       "type": "class",
+       "variants": [
+        {
+         "meta": {
+          "breakpoint": "desktop",
+          "state": null
+         },
+         "props": {
+          "font-family": {
+           "$$type": "global-font-variable",
+           "value": "e-gv-dbc468a"
+          },
+          "font-size": {
+           "$$type": "size",
+           "value": {
+            "size": 0.875,
+            "unit": "rem"
+           }
+          },
+          "color": {
+           "$$type": "color",
+           "value": "#b42318"
+          }
+         },
+         "custom_css": null
+        }
+       ]
+      }
+     },
+     "editor_settings": {
+      "title": "m-error-text"
+     },
+     "version": "0.0"
+    }
+   ],
+   "isInner": false,
+   "editor_settings": {
+    "title": "m-error"
+   },
+   "version": "0.0"
+  }
+ ],
+ "isInner": false,
+ "styles": {
+  "e-2f91e862-3ba9": {
+   "id": "e-2f91e862-3ba9",
+   "label": "local",
+   "type": "class",
+   "variants": [
+    {
+     "meta": {
+      "breakpoint": "desktop",
+      "state": null
+     },
+     "props": {
+      "width": {
+       "$$type": "size",
+       "value": {
+        "size": 100,
+        "unit": "%"
+       }
+      },
+      "display": {
+       "$$type": "string",
+       "value": "flex"
+      },
+      "flex-direction": {
+       "$$type": "string",
+       "value": "column"
+      },
+      "gap": {
+       "$$type": "size",
+       "value": {
+        "size": 1,
+        "unit": "rem"
+       }
+      }
+     },
+     "custom_css": null
+    }
+   ]
+  }
+ },
+ "editor_settings": {
+  "title": "m-form"
+ },
+ "version": "0.0"
+}
