@@ -1,0 +1,74 @@
+{
+ "390": {
+  "livePage": "7",
+  "overflow": 0,
+  "errs": [],
+  "brokenImgs": [],
+  "draftErrs": [],
+  "imgsSameAsLive": true,
+  "linksSameAsLive": true,
+  "headerFooter": [
+   true,
+   true
+  ],
+  "sectionsDiffering": [],
+  "speakersShown": false,
+  "intro": true,
+  "card2": true,
+  "kochiInMasterclass": false
+ },
+ "440": {
+  "livePage": "7",
+  "overflow": 0,
+  "errs": [],
+  "brokenImgs": [],
+  "draftErrs": [],
+  "imgsSameAsLive": true,
+  "linksSameAsLive": true,
+  "headerFooter": [
+   true,
+   true
+  ],
+  "sectionsDiffering": [],
+  "speakersShown": false,
+  "intro": true,
+  "card2": true,
+  "kochiInMasterclass": false
+ },
+ "820": {
+  "livePage": "7",
+  "overflow": 0,
+  "errs": [],
+  "brokenImgs": [],
+  "draftErrs": [],
+  "imgsSameAsLive": true,
+  "linksSameAsLive": true,
+  "headerFooter": [
+   true,
+   true
+  ],
+  "sectionsDiffering": [],
+  "speakersShown": false,
+  "intro": true,
+  "card2": true,
+  "kochiInMasterclass": false
+ },
+ "1440": {
+  "livePage": "7",
+  "overflow": 0,
+  "errs": [],
+  "brokenImgs": [],
+  "draftErrs": [],
+  "imgsSameAsLive": true,
+  "linksSameAsLive": true,
+  "headerFooter": [
+   true,
+   true
+  ],
+  "sectionsDiffering": [],
+  "speakersShown": false,
+  "intro": true,
+  "card2": true,
+  "kochiInMasterclass": false
+ }
+}
