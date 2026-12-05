@@ -1,0 +1,98 @@
+{
+ "390": {
+  "draftPage": "948",
+  "overflow": 0,
+  "errs": [],
+  "brokenImgs": [],
+  "imgsSameAsLive": true,
+  "linksSameAsLive": true,
+  "headerFooter": [
+   true,
+   true
+  ],
+  "sectionsDiffering": [
+   {
+    "id": "4e527456",
+    "liveH": 1997,
+    "draftH": 1997,
+    "textSame": false
+   }
+  ],
+  "speakersShown": false,
+  "intro": true,
+  "card2": true,
+  "kochiInMasterclass": false
+ },
+ "440": {
+  "draftPage": "948",
+  "overflow": 0,
+  "errs": [],
+  "brokenImgs": [],
+  "imgsSameAsLive": true,
+  "linksSameAsLive": true,
+  "headerFooter": [
+   true,
+   true
+  ],
+  "sectionsDiffering": [
+   {
+    "id": "4e527456",
+    "liveH": 1959,
+    "draftH": 1959,
+    "textSame": false
+   }
+  ],
+  "speakersShown": false,
+  "intro": true,
+  "card2": true,
+  "kochiInMasterclass": false
+ },
+ "820": {
+  "draftPage": "948",
+  "overflow": 0,
+  "errs": [],
+  "brokenImgs": [],
+  "imgsSameAsLive": true,
+  "linksSameAsLive": true,
+  "headerFooter": [
+   true,
+   true
+  ],
+  "sectionsDiffering": [
+   {
+    "id": "4e527456",
+    "liveH": 1663,
+    "draftH": 1663,
+    "textSame": false
+   }
+  ],
+  "speakersShown": false,
+  "intro": true,
+  "card2": true,
+  "kochiInMasterclass": false
+ },
+ "1440": {
+  "draftPage": "948",
+  "overflow": 0,
+  "errs": [],
+  "brokenImgs": [],
+  "imgsSameAsLive": true,
+  "linksSameAsLive": true,
+  "headerFooter": [
+   true,
+   true
+  ],
+  "sectionsDiffering": [
+   {
+    "id": "4e527456",
+    "liveH": 962,
+    "draftH": 962,
+    "textSame": false
+   }
+  ],
+  "speakersShown": false,
+  "intro": true,
+  "card2": true,
+  "kochiInMasterclass": false
+ }
+}
