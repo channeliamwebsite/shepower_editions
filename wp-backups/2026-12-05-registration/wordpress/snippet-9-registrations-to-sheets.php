@@ -349,11 +349,22 @@ if ( ! class_exists( 'ShePower_Sheets' ) ) {
 				$s['url'],
 				array(
 					'timeout'     => $timeout,
-					'redirection' => 5,
+					'redirection' => 0, // Apps Script answers with a 302; see below.
 					'headers'     => array( 'Content-Type' => 'application/json' ),
 					'body'        => wp_json_encode( array( 'body' => $body, 'sig' => $sig ) ),
 				)
 			);
+			// Apps Script runs the POST, then redirects (302) to script.googleusercontent.com, where the
+			// result must be fetched with GET. WordPress would re-send the POST there (Google answers 400),
+			// so follow the redirect by hand, and only to Google's own result host.
+			if ( ! is_wp_error( $resp ) && in_array( (int) wp_remote_retrieve_response_code( $resp ), array( 301, 302, 303, 307, 308 ), true ) ) {
+				$loc  = (string) wp_remote_retrieve_header( $resp, 'location' );
+				$host = strtolower( (string) wp_parse_url( $loc, PHP_URL_HOST ) );
+				if ( 'https' !== wp_parse_url( $loc, PHP_URL_SCHEME ) || ! preg_match( '/(^|\.)(googleusercontent\.com|google\.com)$/', $host ) ) {
+					return array( 'ok' => false, 'status' => '', 'error' => 'bad-redirect', 'data' => null );
+				}
+				$resp = wp_remote_get( $loc, array( 'timeout' => $timeout, 'redirection' => 2 ) );
+			}
 			if ( is_wp_error( $resp ) ) {
 				return array( 'ok' => false, 'status' => '', 'error' => 'http:' . $resp->get_error_code(), 'data' => null );
 			}
