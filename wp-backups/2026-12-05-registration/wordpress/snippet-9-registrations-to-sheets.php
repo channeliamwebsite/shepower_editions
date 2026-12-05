@@ -30,6 +30,11 @@ if ( ! class_exists( 'ShePower_Sheets' ) ) {
 		const CRON     = 'shepower_sheets_retry';
 		const ROUTE_NS = 'shepower/v1';
 
+		// Value of a "Select …" first option in a required dropdown. Elementor cannot store an empty
+		// option value, so the browser script below blanks it (making "required" block the submit),
+		// and the server rejects it if it ever arrives (e.g. JavaScript disabled).
+		const PLACEHOLDER = '__placeholder';
+
 		/** Registration types → spreadsheet tab. Payment fields will be added here later, per type. */
 		const TYPES = array(
 			'Delegate'    => array( 'tab' => 'Delegate' ),
@@ -79,6 +84,8 @@ if ( ! class_exists( 'ShePower_Sheets' ) ) {
 			add_action( 'init', array( __CLASS__, 'schedule' ) );
 			add_action( 'admin_menu', array( __CLASS__, 'admin_menu' ) );
 			add_action( 'rest_api_init', array( __CLASS__, 'routes' ) );
+			add_filter( 'elementor_pro/atomic_forms/spam_check', array( __CLASS__, 'reject_placeholder' ), 10, 5 );
+			add_action( 'wp_footer', array( __CLASS__, 'placeholder_script' ), 99 );
 		}
 
 		public static function intake_url() {
@@ -112,6 +119,63 @@ if ( ! class_exists( 'ShePower_Sheets' ) ) {
 			update_option( self::OPT, $s, false );
 		}
 
+		private static function in_scope( $post_id ) {
+			$s = self::settings();
+			return 'live' === $s['mode'] || in_array( (int) $post_id, array_map( 'intval', (array) $s['test_post_ids'] ), true );
+		}
+
+		/* ---------------------------------------------------------------- required dropdown placeholder */
+
+		/** Runs before any form action, so a submission with an unselected dropdown is never saved. */
+		public static function reject_placeholder( $is_spam, $form_fields, $widget_settings, $post_id, $form_data ) {
+			if ( $is_spam || ! self::in_scope( $post_id ) ) {
+				return $is_spam;
+			}
+			foreach ( (array) $form_data as $v ) {
+				$vals = is_array( $v ) ? $v : array( $v );
+				if ( in_array( self::PLACEHOLDER, array_map( 'strval', $vals ), true ) ) {
+					// Elementor shows its spam text for a rejected check; swap it for a useful one, this request only.
+					add_filter( 'gettext', function ( $t, $orig, $domain ) {
+						return ( 'elementor-pro' === $domain && 0 === strpos( $orig, 'Your submission was flagged as spam' ) )
+							? 'Please choose an option in every required dropdown and submit again.' : $t;
+					}, 10, 3 );
+					return true;
+				}
+			}
+			return $is_spam;
+		}
+
+		/** Blanks the placeholder option so the browser's own "required" check asks for a choice. */
+		public static function placeholder_script() {
+			if ( is_admin() ) {
+				return;
+			}
+			// Test mode: only on the test drafts and on preview requests (draft popups are previewed on a
+			// normal page URL). Live pages are untouched until mode is switched to live.
+			$preview = is_preview() || isset( $_GET['elementor_preview_token'] ) || isset( $_GET['elementor-preview'] ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+			if ( ! $preview && ! self::in_scope( get_queried_object_id() ) ) {
+				return;
+			}
+			?>
+<script id="shepower-select-placeholder">
+(function () {
+	var V = <?php echo wp_json_encode( self::PLACEHOLDER ); ?>;
+	function fix(root) {
+		(root || document).querySelectorAll('select option[value="' + V + '"]').forEach(function (o) {
+			var sel = o.parentNode, chosen = sel.selectedIndex === o.index;
+			o.value = '';
+			if (chosen) sel.selectedIndex = o.index;
+		});
+	}
+	fix();
+	document.addEventListener('DOMContentLoaded', function () { fix(); });
+	document.addEventListener('focusin', function (e) { if (e.target && e.target.tagName === 'SELECT') fix(e.target); }, true);
+	if (window.jQuery) jQuery(document).on('elementor/popup/show', function () { fix(); });
+})();
+</script>
+			<?php
+		}
+
 		/* ---------------------------------------------------------------- build the row */
 
 		public static function build_request( $args, $form_data, $widget_settings, $context ) {
@@ -124,7 +188,7 @@ if ( ! class_exists( 'ShePower_Sheets' ) ) {
 			$post_id = (int) ( $context['post_id'] ?? 0 );
 			$form_id = (string) ( $context['form_id'] ?? '' );
 
-			if ( 'live' !== $s['mode'] && ! in_array( $post_id, array_map( 'intval', (array) $s['test_post_ids'] ), true ) ) {
+			if ( ! self::in_scope( $post_id ) ) {
 				$args['shepower_sheets'] = array( 'skip' => 'test-mode' );
 				return $args;
 			}
